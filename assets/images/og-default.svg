@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F19"/>
+      <stop offset="100%" stop-color="#172033"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="20%" r="60%">
+      <stop offset="0%" stop-color="#635BFF" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#635BFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <rect x="64" y="64" width="1072" height="502" rx="28" fill="none" stroke="#334155" stroke-width="2"/>
+  <rect x="112" y="130" width="68" height="68" rx="16" fill="#635BFF"/>
+  <path d="M146 144l-18 10.5v21L146 186l18-10.5v-21L146 144z" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M146 186v-21m18-10.5L146 165l-18-10.5" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linejoin="round"/>
+  <text x="200" y="177" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700">ToolJiva</text>
+  <text x="112" y="290" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="60" font-weight="700">50 Free Online Tools.</text>
+  <text x="112" y="362" fill="#A5B4FC" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700">100% Client-Side Privacy.</text>
+  <text x="112" y="438" fill="#94A3B8" font-family="Arial, Helvetica, sans-serif" font-size="26">Format JSON, decode JWT, compress images, test regex, generate passwords &amp; SEO tags.</text>
+  <rect x="112" y="486" width="248" height="44" rx="22" fill="#1E293B" stroke="#475569"/>
+  <text x="236" y="515" fill="#22C55E" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="600" text-anchor="middle">Zero Uploads · Instant</text>
+</svg>
