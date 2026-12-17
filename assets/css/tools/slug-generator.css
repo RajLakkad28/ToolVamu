@@ -1,0 +1,4 @@
+/* slug-generator: flow layout */
+body[data-tool-slug="slug-generator"] .tool-panes{grid-template-columns:1fr}body[data-tool-slug="slug-generator"] .tool-body{display:flex;flex-direction:column;gap:14px}body[data-tool-slug="slug-generator"] .tool-workspace{border-radius:18px}body[data-tool-slug="slug-generator"] .tool-pane:last-child .tool-output-box{background:var(--color-primary-soft);border:2px solid var(--color-primary-border)}body[data-tool-slug="slug-generator"] .tool-output-box{border-radius:99px;font-family:monospace}
+body[data-tool-slug="slug-generator"]{--a:#16a34a}
+body[data-tool-slug="slug-generator"] .tool-page-header h1::before{content:"/-/";display:inline-grid;place-items:center;min-width:2.2em;height:2.2em;margin-right:.5em;vertical-align:middle;border-radius:.5em;background:#16a34a;color:#fff;font:700 .6em monospace}

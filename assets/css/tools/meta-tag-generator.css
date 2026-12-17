@@ -1,0 +1,4 @@
+/* meta-tag-generator: serp layout */
+body[data-tool-slug="meta-tag-generator"] .tool-workspace{border-radius:14px}body[data-tool-slug="meta-tag-generator"] .tool-input{border-radius:8px}@media(min-width:900px){body[data-tool-slug="meta-tag-generator"] .tool-panes{grid-template-columns:5fr 6fr}body[data-tool-slug="meta-tag-generator"] .tool-pane:last-child{position:sticky;top:80px;align-self:start}}
+body[data-tool-slug="meta-tag-generator"]{--a:#1a73e8}
+body[data-tool-slug="meta-tag-generator"] .tool-page-header h1::before{content:"<m>";display:inline-grid;place-items:center;min-width:2.2em;height:2.2em;margin-right:.5em;vertical-align:middle;border-radius:.5em;background:#1a73e8;color:#fff;font:700 .6em monospace}

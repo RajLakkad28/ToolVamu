@@ -1,0 +1,4 @@
+/* word-counter: sheet layout */
+body[data-tool-slug="word-counter"] .tool-panes{grid-template-columns:1fr}body[data-tool-slug="word-counter"] .tool-body{display:flex;flex-direction:column;gap:14px}body[data-tool-slug="word-counter"] .tool-workspace{max-width:900px;margin-inline:auto;border-radius:4px;box-shadow:0 2px 0 var(--color-border),0 18px 40px -24px var(--a)}body[data-tool-slug="word-counter"] .tool-stats-grid{order:-1}body[data-tool-slug="word-counter"] .tool-workspace textarea{border:0;border-left:4px solid var(--color-primary);border-radius:0}body[data-tool-slug="word-counter"] textarea{font-family:Georgia,serif;min-height:420px}
+body[data-tool-slug="word-counter"]{--a:#0f766e}
+body[data-tool-slug="word-counter"] .tool-page-header h1::before{content:"¶";display:inline-grid;place-items:center;min-width:2.2em;height:2.2em;margin-right:.5em;vertical-align:middle;border-radius:.5em;background:#0f766e;color:#fff;font:700 .6em monospace}

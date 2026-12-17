@@ -1,0 +1,4 @@
+/* csv-viewer: flow layout */
+body[data-tool-slug="csv-viewer"] .tool-panes{grid-template-columns:1fr}body[data-tool-slug="csv-viewer"] .tool-body{display:flex;flex-direction:column;gap:14px}body[data-tool-slug="csv-viewer"] .tool-workspace{border-radius:18px}body[data-tool-slug="csv-viewer"] .tool-pane:last-child .tool-output-box{background:var(--color-primary-soft);border:2px solid var(--color-primary-border)}
+body[data-tool-slug="csv-viewer"]{--a:#15803d}
+body[data-tool-slug="csv-viewer"] .tool-page-header h1::before{content:"▦";display:inline-grid;place-items:center;min-width:2.2em;height:2.2em;margin-right:.5em;vertical-align:middle;border-radius:.5em;background:#15803d;color:#fff;font:700 .6em monospace}

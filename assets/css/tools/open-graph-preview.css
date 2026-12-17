@@ -1,0 +1,4 @@
+/* open-graph-preview: serp layout */
+body[data-tool-slug="open-graph-preview"] .tool-workspace{border-radius:14px}body[data-tool-slug="open-graph-preview"] .tool-input{border-radius:8px}@media(min-width:900px){body[data-tool-slug="open-graph-preview"] .tool-panes{grid-template-columns:5fr 6fr}body[data-tool-slug="open-graph-preview"] .tool-pane:last-child{position:sticky;top:80px;align-self:start}}
+body[data-tool-slug="open-graph-preview"]{--a:#1877f2}
+body[data-tool-slug="open-graph-preview"] .tool-page-header h1::before{content:"OG";display:inline-grid;place-items:center;min-width:2.2em;height:2.2em;margin-right:.5em;vertical-align:middle;border-radius:.5em;background:#1877f2;color:#fff;font:700 .6em monospace}

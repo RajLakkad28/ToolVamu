@@ -1,0 +1,4 @@
+/* base64-encoder: flow layout */
+body[data-tool-slug="base64-encoder"] .tool-panes{grid-template-columns:1fr}body[data-tool-slug="base64-encoder"] .tool-body{display:flex;flex-direction:column;gap:14px}body[data-tool-slug="base64-encoder"] .tool-workspace{border-radius:18px}body[data-tool-slug="base64-encoder"] .tool-pane:last-child .tool-output-box{background:var(--color-primary-soft);border:2px solid var(--color-primary-border)}
+body[data-tool-slug="base64-encoder"]{--a:#7c3aed}
+body[data-tool-slug="base64-encoder"] .tool-page-header h1::before{content:"64";display:inline-grid;place-items:center;min-width:2.2em;height:2.2em;margin-right:.5em;vertical-align:middle;border-radius:.5em;background:#7c3aed;color:#fff;font:700 .6em monospace}

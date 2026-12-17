@@ -1,0 +1,4 @@
+/* markdown-previewer: flow layout */
+body[data-tool-slug="markdown-previewer"] .tool-panes{grid-template-columns:1fr}body[data-tool-slug="markdown-previewer"] .tool-body{display:flex;flex-direction:column;gap:14px}body[data-tool-slug="markdown-previewer"] .tool-workspace{border-radius:18px}body[data-tool-slug="markdown-previewer"] .tool-pane:last-child .tool-output-box{background:var(--color-primary-soft);border:2px solid var(--color-primary-border)}body[data-tool-slug="markdown-previewer"] #md-preview{font:1.08rem/1.75 Georgia,serif;padding:32px;background:var(--color-surface)}
+body[data-tool-slug="markdown-previewer"]{--a:#475569}
+body[data-tool-slug="markdown-previewer"] .tool-page-header h1::before{content:"M↓";display:inline-grid;place-items:center;min-width:2.2em;height:2.2em;margin-right:.5em;vertical-align:middle;border-radius:.5em;background:#475569;color:#fff;font:700 .6em monospace}

@@ -1,0 +1,4 @@
+/* time-zone-converter: calc layout */
+body[data-tool-slug="time-zone-converter"] .tool-workspace{max-width:780px;margin-inline:auto;border-radius:24px}body[data-tool-slug="time-zone-converter"] .tool-body input:not([type=checkbox]){font:700 1.6rem monospace;min-height:64px;border-radius:14px;text-align:center}
+body[data-tool-slug="time-zone-converter"]{--a:#0891b2}
+body[data-tool-slug="time-zone-converter"] .tool-page-header h1::before{content:"🌐";display:inline-grid;place-items:center;min-width:2.2em;height:2.2em;margin-right:.5em;vertical-align:middle;border-radius:.5em;background:#0891b2;color:#fff;font:700 .6em monospace}

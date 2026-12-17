@@ -1,0 +1,4 @@
+/* unit-converter: calc layout */
+body[data-tool-slug="unit-converter"] .tool-workspace{max-width:780px;margin-inline:auto;border-radius:24px}body[data-tool-slug="unit-converter"] .tool-body input:not([type=checkbox]){font:700 1.6rem monospace;min-height:64px;border-radius:14px;text-align:center}body[data-tool-slug="unit-converter"] #uc-out{font-size:2.8rem;text-align:center;padding:22px;background:var(--color-primary-soft);border-radius:16px}
+body[data-tool-slug="unit-converter"]{--a:#ea580c}
+body[data-tool-slug="unit-converter"] .tool-page-header h1::before{content:"⚖";display:inline-grid;place-items:center;min-width:2.2em;height:2.2em;margin-right:.5em;vertical-align:middle;border-radius:.5em;background:#ea580c;color:#fff;font:700 .6em monospace}

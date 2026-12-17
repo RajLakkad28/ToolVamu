@@ -1,0 +1,4 @@
+/* timestamp-converter: calc layout */
+body[data-tool-slug="timestamp-converter"] .tool-workspace{max-width:780px;margin-inline:auto;border-radius:24px}body[data-tool-slug="timestamp-converter"] .tool-body input:not([type=checkbox]){font:700 1.6rem monospace;min-height:64px;border-radius:14px;text-align:center}body[data-tool-slug="timestamp-converter"] :is(#ts-now-sec,#ts-now-ms){font:700 2.2rem monospace;color:var(--color-primary)}
+body[data-tool-slug="timestamp-converter"]{--a:#4338ca}
+body[data-tool-slug="timestamp-converter"] .tool-page-header h1::before{content:"⌚";display:inline-grid;place-items:center;min-width:2.2em;height:2.2em;margin-right:.5em;vertical-align:middle;border-radius:.5em;background:#4338ca;color:#fff;font:700 .6em monospace}
