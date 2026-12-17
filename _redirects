@@ -1,0 +1,4 @@
+# ToolJiva clean URL & fallback rules for Cloudflare Pages / Netlify
+/category        /tools/    301
+/category/       /tools/    301
+/*               /404.html  404

@@ -1,0 +1,20 @@
+User-agent: *
+Allow: /
+
+# Explicitly welcome AI search & answer engine crawlers
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://tooljiva.com/sitemap.xml

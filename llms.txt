@@ -1,0 +1,85 @@
+# ToolJiva
+
+> ToolJiva is a free, fast, privacy-first suite of 50 browser-based online tools for developers, writers, SEO specialists, designers, and everyday workflows. All processing happens locally inside the user's browser with zero server uploads.
+
+## Key Pages
+- [Home](https://tooljiva.com/): Overview and global search across all 50 online tools.
+- [All Tools Directory](https://tooljiva.com/tools/): Filterable catalog of all 50 browser-based utilities.
+- [Educational Blog](https://tooljiva.com/blog/): 12 practical guides on JSON, JWT, Base64, regex, image optimization, and technical SEO.
+- [About](https://tooljiva.com/about): Mission and client-side privacy architecture.
+- [Editorial Guidelines](https://tooljiva.com/editorial-guidelines): How ToolJiva verifies and maintains content.
+- [Privacy Policy](https://tooljiva.com/privacy-policy): Local browser processing and data handling policy.
+
+## Categories
+- [Developer Tools](https://tooljiva.com/category/developer-tools): Format, validate, encode, decode, and debug JSON, JWT, URLs, UUIDs, regex, and code right in your browser.
+- [Text Tools](https://tooljiva.com/category/text-tools): Count words and characters, transform letter casing, clean up whitespace, sort lines, and compare text.
+- [Image Tools](https://tooljiva.com/category/image-tools): Compress, resize, crop, convert formats, encode to Base64, and inspect colors without uploading images.
+- [Web & SEO Tools](https://tooljiva.com/category/web-seo-tools): Generate meta tags, robots.txt, sitemaps, Open Graph previews, parse URLs, and encode HTML entities.
+- [Security & Privacy Tools](https://tooljiva.com/category/security-tools): Generate strong passwords, cryptographic hashes, random strings, secure tokens, and QR codes locally.
+- [Productivity Tools](https://tooljiva.com/category/productivity-tools): Convert Unix timestamps, calculate date differences, compare time zones, convert units, and view CSVs.
+
+## All 50 Live Tools
+- [JSON Formatter & Validator](https://tooljiva.com/tools/json-formatter): Beautify, indent, validate, and catch syntax errors in JSON with line-level feedback.
+- [JSON Minifier](https://tooljiva.com/tools/json-minifier): Compress JSON payloads by stripping whitespace and line breaks while checking validity.
+- [XML Formatter](https://tooljiva.com/tools/xml-formatter): Format and indent XML documents for readable debugging and structure inspection.
+- [HTML Formatter](https://tooljiva.com/tools/html-formatter): Clean up messy HTML markup with consistent indentation and nesting.
+- [CSS Formatter & Minifier](https://tooljiva.com/tools/css-formatter): Beautify stylesheets for editing or minify CSS rules for faster page loads.
+- [JavaScript Formatter & Minifier](https://tooljiva.com/tools/js-formatter): Format JavaScript snippets for readability or reduce whitespace for compact output.
+- [SQL Formatter](https://tooljiva.com/tools/sql-formatter): Organize complex SQL queries with clean line breaks and uppercase keywords.
+- [Base64 Encoder & Decoder](https://tooljiva.com/tools/base64-encoder): Encode UTF-8 text to Base64 or decode Base64 strings safely with URL-safe option.
+- [URL Encoder & Decoder](https://tooljiva.com/tools/url-encoder): Percent-encode query parameters and full URLs or decode encoded strings accurately.
+- [JWT Decoder](https://tooljiva.com/tools/jwt-decoder): Inspect JSON Web Token headers, payloads, and expiration claims locally without uploading tokens.
+- [UUID Generator](https://tooljiva.com/tools/uuid-generator): Generate cryptographically random UUID v4 identifiers in bulk with uppercase and hyphen toggles.
+- [Lorem Ipsum Generator](https://tooljiva.com/tools/lorem-ipsum-generator): Generate placeholder paragraphs, sentences, or words for design mockups and layouts.
+- [Regex Tester](https://tooljiva.com/tools/regex-tester): Test JavaScript regular expressions with live match highlighting, flags, and capture groups.
+- [Cron Expression Generator](https://tooljiva.com/tools/cron-expression-generator): Build and explain standard cron schedules for Linux jobs and cloud automation.
+- [Markdown Previewer](https://tooljiva.com/tools/markdown-previewer): Write Markdown and preview rendered HTML side by side with instant export.
+- [Word Counter](https://tooljiva.com/tools/word-counter): Count words, characters, sentences, paragraphs, and estimated reading and speaking time.
+- [Character Counter](https://tooljiva.com/tools/character-counter): Measure characters with and without spaces for SEO titles, meta descriptions, and social posts.
+- [Case Converter](https://tooljiva.com/tools/case-converter): Convert text between UPPERCASE, lowercase, Title Case, Sentence case, camelCase, snake_case, and kebab-case.
+- [Remove Duplicate Lines](https://tooljiva.com/tools/remove-duplicate-lines): Deduplicate lists and log files while optionally trimming whitespace and ignoring case.
+- [Text Diff Checker](https://tooljiva.com/tools/text-diff-checker): Compare two blocks of text line by line to spot additions, removals, and edits.
+- [Text Sorter](https://tooljiva.com/tools/text-sorter): Sort lines alphabetically, numerically, by length, or in reverse order.
+- [Find & Replace](https://tooljiva.com/tools/find-and-replace): Search and replace plain text or regex patterns across large snippets instantly.
+- [Remove Extra Spaces](https://tooljiva.com/tools/remove-extra-spaces): Strip duplicate spaces, trailing whitespace, and blank lines from copied text.
+- [Text Reverser](https://tooljiva.com/tools/text-reverser): Reverse characters, word order, or individual lines in a single click.
+- [Slug Generator](https://tooljiva.com/tools/slug-generator): Turn article titles and product names into clean, SEO-friendly URL slugs.
+- [Image Compressor](https://tooljiva.com/tools/image-compressor): Compress JPEG, PNG, and WebP images client-side using HTML5 Canvas quality controls.
+- [Image Resizer](https://tooljiva.com/tools/image-resizer): Resize photos by exact pixel dimensions or aspect ratio presets without leaving your browser.
+- [Image to Base64 Converter](https://tooljiva.com/tools/image-to-base64): Convert local image files into Base64 Data URLs for HTML and CSS embedding.
+- [Image Format Converter](https://tooljiva.com/tools/image-format-converter): Convert images between PNG, JPEG, and WebP formats directly in your browser.
+- [Image Cropper](https://tooljiva.com/tools/image-cropper): Crop images to custom areas or standard aspect ratios like 1:1, 4:3, and 16:9.
+- [Color Picker from Image](https://tooljiva.com/tools/color-picker-from-image): Sample HEX, RGB, and HSL color values directly from any image pixel.
+- [Meta Tag Generator](https://tooljiva.com/tools/meta-tag-generator): Build clean SEO meta tags, Open Graph cards, and Twitter Card markup with live length counters.
+- [Robots.txt Generator](https://tooljiva.com/tools/robots-txt-generator): Create valid robots.txt crawl rules with user-agent directives and sitemap URLs.
+- [Sitemap XML Generator](https://tooljiva.com/tools/sitemap-xml-generator): Generate properly formatted XML sitemaps for search engines from a list of URLs.
+- [Open Graph Preview](https://tooljiva.com/tools/open-graph-preview): Preview how page titles, descriptions, and images appear when shared on social networks.
+- [URL Parser](https://tooljiva.com/tools/url-parser): Break any URL into protocol, host, port, pathname, query parameters, and hash fragment.
+- [HTTP Header Analyzer](https://tooljiva.com/tools/http-header-analyzer): Inspect pasted HTTP response headers for security, caching, and content-type issues.
+- [HTML Entity Encoder & Decoder](https://tooljiva.com/tools/html-entity-encoder): Escape special HTML characters into safe entities or decode entities back to readable text.
+- [Password Generator](https://tooljiva.com/tools/password-generator): Create strong, customizable passwords using cryptographically secure browser randomness.
+- [Password Strength Checker](https://tooljiva.com/tools/password-strength-checker): Estimate password entropy and spot common weaknesses entirely offline in your browser.
+- [Hash Generator (SHA-256, 384, 512)](https://tooljiva.com/tools/hash-generator): Compute SHA-256, SHA-384, SHA-512, and SHA-1 digests locally using the Web Crypto API.
+- [Random String Generator](https://tooljiva.com/tools/random-string-generator): Generate random alphanumeric, hex, or custom-alphabet strings for IDs and test fixtures.
+- [Secure Token Generator](https://tooljiva.com/tools/secure-token-generator): Generate API keys, CSRF tokens, and session secrets using crypto.getRandomValues.
+- [QR Code Generator](https://tooljiva.com/tools/qr-code-generator): Generate downloadable QR codes for URLs, Wi-Fi credentials, and plain text locally.
+- [Timestamp Converter](https://tooljiva.com/tools/timestamp-converter): Convert Unix epoch timestamps (seconds or milliseconds) to human-readable UTC and local dates.
+- [Date Difference Calculator](https://tooljiva.com/tools/date-difference-calculator): Calculate exact years, months, days, weeks, and hours between any two dates.
+- [Time Zone Converter](https://tooljiva.com/tools/time-zone-converter): Compare meeting times across major global time zones with DST awareness.
+- [Unit Converter](https://tooljiva.com/tools/unit-converter): Convert length, weight, temperature, area, speed, and volume units quickly.
+- [File Size Converter](https://tooljiva.com/tools/file-size-converter): Convert between bytes, KB, MB, GB, TB and binary IEC units (KiB, MiB, GiB).
+- [CSV Viewer](https://tooljiva.com/tools/csv-viewer): Paste or open local CSV files to inspect rows in a clean, searchable table.
+
+## Educational Guides
+- [Base64 Encoding Explained (With UTF-8 Examples)](https://tooljiva.com/blog/base64-encoding-explained): Understand how Base64 converts binary bytes into safe ASCII text, why output grows by 33%, and when to use URL-safe Base64.
+- [Common JSON Errors and How to Fix Them](https://tooljiva.com/blog/common-json-errors-and-fixes): Fix the most frequent JSON syntax errors including trailing commas, single quotes, unescaped quotes, and stray comments.
+- [How to Compress Images Online Without Losing Quality](https://tooljiva.com/blog/how-to-compress-images-online): Shrink JPEG, PNG, and WebP photos locally inside your browser using HTML5 Canvas quality and max-width controls.
+- [How to Create SEO-Friendly Meta Tags & Open Graph Cards](https://tooljiva.com/blog/how-to-create-seo-meta-tags): Write unique page titles, concise meta descriptions, canonical tags, and Open Graph markup that look great in search and social feeds.
+- [How to Decode JWT Tokens and Read Claims Safely](https://tooljiva.com/blog/how-to-decode-jwt-tokens): Learn how JSON Web Token headers, payloads, and signatures work, how to inspect expiration claims, and why decoding is not verification.
+- [How to Format JSON Online Safely (Without Leaking Data)](https://tooljiva.com/blog/how-to-format-json-online): Learn how browser-side JSON formatting works, how to fix common syntax errors, and why keeping sensitive API payloads local matters.
+- [How to Generate Secure Random Tokens in JavaScript](https://tooljiva.com/blog/how-to-generate-secure-random-tokens): Learn why crypto.getRandomValues() replaces Math.random() for API keys, CSRF tokens, and session secrets.
+- [How to Generate UUIDs (v4) in Modern Browsers](https://tooljiva.com/blog/how-to-generate-uuids): Generate collision-resistant 128-bit UUID v4 identifiers natively using crypto.randomUUID() without external packages.
+- [How to Test Regular Expressions Step by Step](https://tooljiva.com/blog/how-to-test-regular-expressions): Debug JavaScript regex patterns cleanly using visual match highlighting, flags (g, i, m), and capture groups.
+- [JSON Formatter vs JSON Minifier: When to Use Each](https://tooljiva.com/blog/json-formatter-vs-json-minifier): Understand the exact difference between formatting (pretty-printing) and minifying JSON, including byte savings and real-world API workflows.
+- [How to Optimize Images for Faster Websites (Core Web Vitals)](https://tooljiva.com/blog/optimize-images-faster-websites): Improve Largest Contentful Paint (LCP) and Cumulative Layout Shift (CLS) by resizing, compressing, and converting images to WebP.
+- [URL Encoding and Decoding Explained (encodeURI vs encodeURIComponent)](https://tooljiva.com/blog/url-encoding-decoding-explained): Understand percent-encoding (%20, %26, %3F) and the exact difference between encodeURI and encodeURIComponent in JavaScript.
