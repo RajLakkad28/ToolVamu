@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to Generate Secure Random Tokens in JavaScript | ToolJiva</title>
+  <meta name="description" content="Learn why crypto.getRandomValues() replaces Math.random() for API keys, CSRF tokens, and session secrets.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tooljiva.com/blog/how-to-generate-secure-random-tokens">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ToolJiva">
+  <meta property="og:title" content="How to Generate Secure Random Tokens in JavaScript | ToolJiva">
+  <meta property="og:description" content="Learn why crypto.getRandomValues() replaces Math.random() for API keys, CSRF tokens, and session secrets.">
+  <meta property="og:url" content="https://tooljiva.com/blog/how-to-generate-secure-random-tokens">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to Generate Secure Random Tokens in JavaScript | ToolJiva">
+  <meta name="twitter:description" content="Learn why crypto.getRandomValues() replaces Math.random() for API keys, CSRF tokens, and session secrets.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/themes.css">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <script>(function(){try{var t=localStorage.getItem('tooljiva-theme');if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)t='dark';document.documentElement.setAttribute('data-theme',t||'light');}catch(e){}})();</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How to Generate Secure Random Tokens in JavaScript", "description": "Learn why crypto.getRandomValues() replaces Math.random() for API keys, CSRF tokens, and session secrets.", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "author": {"@type": "Organization", "name": "ToolJiva Editorial Team"}, "publisher": {"@type": "Organization", "name": "ToolJiva"}, "mainEntityOfPage": "https://tooljiva.com/blog/how-to-generate-secure-random-tokens"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tooljiva.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://tooljiva.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "How to Generate Secure Random Tokens in JavaScript", "item": "https://tooljiva.com/blog/how-to-generate-secure-random-tokens"}]}</script>
+
+  <meta property="og:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ToolJiva — 50 Free Client-Side Online Tools">
+  <meta name="twitter:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta name="author" content="ToolJiva">
+  <meta name="theme-color" content="#635BFF">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="/" aria-label="ToolJiva Home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+        <span>ToolJiva</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/tools/">All Tools</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">
+            Categories
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a class="dropdown-item" href="/category/developer-tools"><div><strong>Developer Tools</strong><span>Format, validate, encode, decode, and debug JSON, JWT, URLs, U…</span></div></a><a class="dropdown-item" href="/category/text-tools"><div><strong>Text Tools</strong><span>Count words and characters, convert letter casing, clean up wh…</span></div></a><a class="dropdown-item" href="/category/image-tools"><div><strong>Image Tools</strong><span>Compress, resize, crop, convert formats, encode to Base64, and…</span></div></a><a class="dropdown-item" href="/category/web-seo-tools"><div><strong>Web & SEO Tools</strong><span>Generate meta tags, robots.txt, sitemaps, Open Graph previews,…</span></div></a><a class="dropdown-item" href="/category/security-tools"><div><strong>Security & Privacy Tools</strong><span>Generate strong passwords, cryptographic hashes, random string…</span></div></a><a class="dropdown-item" href="/category/productivity-tools"><div><strong>Productivity Tools</strong><span>Convert Unix timestamps, calculate date differences, compare t…</span></div></a>
+          </div>
+        </div>
+        <a class="nav-link" href="/category/developer-tools">Developer</a>
+        <a class="nav-link" href="/category/text-tools">Text</a>
+        <a class="nav-link" href="/category/web-seo-tools">SEO</a>
+        <a class="nav-link" href="/category/security-tools">Security</a>
+        <a class="nav-link" href="/blog/" aria-current="page">Blog</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Search tools">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+          <span class="search-label">Search</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme"></button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <nav class="mobile-nav-list">
+      <a class="mobile-nav-link" href="/">Home</a>
+      <a class="mobile-nav-link" href="/tools/">All Tools (50)</a>
+      <a class="mobile-nav-link" href="/blog/">Educational Blog</a>
+      <div class="mobile-nav-section-label">Categories</div>
+      <a class="mobile-nav-link" href="/category/developer-tools">Developer Tools</a><a class="mobile-nav-link" href="/category/text-tools">Text Tools</a><a class="mobile-nav-link" href="/category/image-tools">Image Tools</a><a class="mobile-nav-link" href="/category/web-seo-tools">Web & SEO Tools</a><a class="mobile-nav-link" href="/category/security-tools">Security & Privacy Tools</a><a class="mobile-nav-link" href="/category/productivity-tools">Productivity Tools</a>
+      <div class="mobile-nav-section-label">Company</div>
+      <a class="mobile-nav-link" href="/about">About Us</a>
+      <a class="mobile-nav-link" href="/contact">Contact</a>
+      <a class="mobile-nav-link" href="/privacy-policy">Privacy Policy</a>
+    </nav>
+  </div>
+  <div class="search-modal-backdrop" id="search-modal-backdrop" role="dialog" aria-modal="true" aria-label="Search ToolJiva">
+    <div class="search-modal">
+      <div class="search-modal-input-wrap">
+        <svg class="hero-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input class="search-modal-input" id="search-modal-input" type="search" placeholder="Search 50 tools (JSON, Base64, JWT, Regex, Password…)" autocomplete="off">
+        <span class="hero-search-kbd">Esc</span>
+      </div>
+      <div class="search-modal-list" id="search-modal-list"></div>
+    </div>
+  </div>
+  <main id="main-content">
+
+    <section class="tool-page-header">
+      <div class="container-narrow">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/blog/">Blog</a><span aria-hidden="true">/</span><span aria-current="page">How to Generate Secure Random Tokens in JavaScript</span></nav>
+        <span class="badge badge-category" style="margin-bottom:var(--space-3);">Web Security</span>
+        <h1>How to Generate Secure Random Tokens in JavaScript</h1>
+        <p class="tool-page-intro">Learn why crypto.getRandomValues() replaces Math.random() for API keys, CSRF tokens, and session secrets.</p>
+        <div class="tool-meta-bar">
+          <span>By ToolJiva Editorial Team</span>
+          <span>·</span>
+          <span>Published 2026-12-16</span>
+          <span>·</span>
+          <span>7 min read</span>
+        </div>
+      </div>
+    </section>
+    <div class="container">
+      <div class="ad-slot" data-ad-slot="belowIntro" aria-label="Advertisement placeholder">
+  <span class="ad-slot-label">Advertisement Placeholder</span>
+  <span>AdSense placeholder — disabled until publisher approval. Never placed inside tool inputs.</span>
+</div>
+    </div>
+    <article class="section">
+      <div class="container-narrow prose">
+<div class="quick-answer-box">
+  <strong>Quick Answer</strong>
+  <p>To generate secure random API keys, session IDs, or secrets, always use a <strong>Cryptographically Secure Pseudorandom Number Generator (CSPRNG)</strong>—such as <code>crypto.getRandomValues()</code> in browsers or <code>crypto.randomBytes()</code> in Node.js—with at least <strong>128–256 bits of entropy</strong>. Never use <code>Math.random()</code> for security tokens.</p>
+</div>
+
+<h2>Why <code>Math.random()</code> Is Dangerous for Security Tokens</h2>
+<p>Standard pseudorandom functions like JavaScript's <code>Math.random()</code> or C's <code>rand()</code> are designed for statistical simulation, animations, and games—not security. Most JavaScript engines implement <code>Math.random()</code> with Xorshift128+, which is fast but deterministic: after observing a small sequence of outputs, an attacker can reconstruct the internal PRNG state and predict past and future tokens.</p>
+<p>By contrast, the Web Crypto API's <code>crypto.getRandomValues()</code> pulls randomness from the operating system's cryptographic entropy pool (such as <code>getrandom()</code> on Linux or <code>BCryptGenRandom</code> on Windows), making outputs computationally unpredictable.</p>
+
+<h2>How Much Entropy Do Different Token Types Need?</h2>
+<table>
+  <thead>
+    <tr><th>Use Case</th><th>Recommended Bits</th><th>Hex Length</th><th>Base64URL Length</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>CSRF token / OAuth <code>state</code></td><td>128 bits (16 bytes)</td><td>32 chars</td><td>22 chars</td></tr>
+    <tr><td>Session ID / Password reset token</td><td>192–256 bits (24–32 bytes)</td><td>48–64 chars</td><td>32–43 chars</td></tr>
+    <tr><td>API secret key / Webhook signing secret</td><td>256 bits (32 bytes)</td><td>64 chars</td><td>43 chars</td></tr>
+    <tr><td>256-bit AES / HMAC-SHA256 key</td><td>256 bits (32 bytes)</td><td>64 chars</td><td>43 chars</td></tr>
+  </tbody>
+</table>
+
+<h2>Avoiding Modulo Bias When Mapping Random Bytes to Custom Alphabets</h2>
+<p>If you generate a random byte (<code>0–255</code>) and map it to a 62-character alphanumeric alphabet using <code>byte % 62</code>, characters <code>0–7</code> appear slightly more often than <code>8–61</code> because <code>256</code> is not evenly divisible by <code>62</code>. Good generators eliminate modulo bias using <strong>rejection sampling</strong>:</p>
+<pre><code>function secureToken(length = 32, alphabet = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789') {
+  const maxValid = 256 - (256 % alphabet.length);
+  const out = [];
+  const buf = new Uint8Array(length * 2);
+  while (out.length &lt; length) {
+    crypto.getRandomValues(buf);
+    for (let i = 0; i &lt; buf.length &amp;&amp; out.length &lt; length; i++) {
+      if (buf[i] &lt; maxValid) out.push(alphabet[buf[i] % alphabet.length]);
+    }
+  }
+  return out.join('');
+}</code></pre>
+<p>ToolJiva's <a href="/tools/secure-token-generator">Secure Token Generator</a> and <a href="/tools/random-string-generator">Random String Generator</a> use <code>crypto.getRandomValues()</code> with rejection sampling directly in your browser so generated secrets never cross the network.</p>
+
+<h2>Storage &amp; Lifecycle Best Practices</h2>
+<ul>
+  <li><strong>Hash long-lived API keys before storing:</strong> Store only a SHA-256 (or HMAC) digest of an API token in your database—use our <a href="/tools/hash-generator">Hash Generator</a> to inspect SHA-256/384/512 behavior—and display the raw token to the user only once at creation time.</li>
+  <li><strong>Add a recognizable prefix:</strong> Prefixes like <code>tj_live_...</code> make secret-scanning tools catch accidental commits to Git repositories immediately.</li>
+  <li><strong>Use constant-time comparison:</strong> On your backend, compare token hashes with <code>crypto.timingSafeEqual()</code> to prevent timing side-channel leaks.</li>
+  <li><strong>Set expiration and rotation policies:</strong> Short-lived tokens with clean revocation limit blast radius if a credential leaks.</li>
+</ul>
+
+<h2>Frequently Asked Questions</h2>
+<h3>Is a UUID v4 good enough as an API secret?</h3>
+<p>A cryptographically random UUID v4 has 122 random bits, which is strong enough against brute force if generated via CSPRNG, though 256-bit hex or Base64URL tokens are preferred for signing keys and high-value API secrets.</p>
+<h3>Are tokens generated in ToolJiva saved anywhere?</h3>
+<p>No. Generation happens purely in client-side memory via <code>window.crypto.getRandomValues()</code> with zero server requests.</p>
+
+<h2>Comparing Token Formats: Hex, Base64URL, and Alphanumeric</h2>
+<p>Choosing the right encoding determines how compact and URL-friendly your token is for a given security level (measured in bits of entropy):</p>
+<table>
+  <thead>
+    <tr><th>Encoding</th><th>Bits per Character</th><th>Chars Needed for 256 Bits</th><th>Best Used For</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Hexadecimal (0–9, a–f)</strong></td><td>4.0 bits</td><td>64 chars</td><td>SHA-256 digests, webhook signing secrets, CLI configs</td></tr>
+    <tr><td><strong>Base64URL (A–Z, a–z, 0–9, -, _)</strong></td><td>6.0 bits</td><td>43 chars</td><td>OAuth tokens, JWT secrets, URL-safe session IDs</td></tr>
+    <tr><td><strong>Alphanumeric (62 chars)</strong></td><td>~5.95 bits</td><td>44 chars</td><td>API keys with vendor prefixes (<code>tj_live_...</code>)</td></tr>
+  </tbody>
+</table>
+<h2>Practical Security Checklist for Production Keys</h2>
+<ol>
+  <li><strong>Never commit secrets to Git:</strong> Store keys in environment variables or a secret manager (e.g., Cloudflare Secrets, AWS Secrets Manager, Vault).</li>
+  <li><strong>Separate test and production keys:</strong> Use distinct prefixes (<code>pk_test_</code> vs <code>sk_live_</code>) so developers immediately see which environment a credential belongs to.</li>
+  <li><strong>Pair with Password &amp; Strength Tools:</strong> For human-memorized credentials rather than machine API keys, use our <a href="/tools/password-generator">Password Generator</a> and evaluate patterns with the <a href="/tools/password-strength-checker">Password Strength Checker</a>.</li>
+  <li><strong>Log key IDs, never key values:</strong> Audit logs should record a non-secret key ID or last-4 characters, never the full bearer secret.</li>
+</ol>
+
+<h2>Related Tools &amp; Further Reading</h2>
+<ul>
+  <li><a href="/tools/secure-token-generator">Secure Token Generator</a></li>
+  <li><a href="/tools/password-generator">Password Generator</a></li>
+  <li><a href="/tools/hash-generator">Hash Generator (SHA-256/384/512)</a></li>
+  <li><a href="/blog/how-to-generate-uuids">How to Generate UUIDs</a></li>
+</ul>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-logo" href="/">
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+            <span>ToolJiva</span>
+          </a>
+          <p>Fast, free, privacy-first online tools for developers, writers, SEO specialists, and everyday tasks. Processing happens locally inside your browser.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="/category/developer-tools">Developer Tools</a></li>
+            <li><a href="/category/text-tools">Text Tools</a></li>
+            <li><a href="/category/image-tools">Image Tools</a></li>
+            <li><a href="/category/web-seo-tools">Web &amp; SEO Tools</a></li>
+            <li><a href="/category/security-tools">Security Tools</a></li>
+            <li><a href="/category/productivity-tools">Productivity Tools</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Popular Tools</h4>
+          <ul>
+            <li><a href="/tools/json-formatter">JSON Formatter</a></li>
+            <li><a href="/tools/jwt-decoder">JWT Decoder</a></li>
+            <li><a href="/tools/base64-encoder">Base64 Encoder</a></li>
+            <li><a href="/tools/regex-tester">Regex Tester</a></li>
+            <li><a href="/tools/password-generator">Password Generator</a></li>
+            <li><a href="/tools/meta-tag-generator">Meta Tag Generator</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="/tools/">All Tools Directory</a></li>
+            <li><a href="/blog/">Educational Blog</a></li>
+            <li><a href="/blog/how-to-format-json-online">Format JSON Guide</a></li>
+            <li><a href="/blog/json-formatter-vs-json-minifier">Formatter vs Minifier</a></li>
+            <li><a href="/blog/how-to-decode-jwt-tokens">JWT Decoding Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Trust &amp; Legal</h4>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+            <li><a href="/editorial-guidelines">Editorial Guidelines</a></li>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms &amp; Conditions</a></li>
+            <li><a href="/disclaimer">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-current-year>2026</span> ToolJiva. All rights reserved.</span>
+        <span>Built with pure HTML5, CSS3 &amp; Vanilla JavaScript · Client-side privacy by default.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/tools-data.js"></script>
+  <script src="/assets/js/theme.js"></script>
+  <script src="/assets/js/favorites.js"></script>
+  <script src="/assets/js/analytics.js"></script>
+  <script src="/assets/js/ads-config.js"></script>
+  <script src="/assets/js/search.js"></script>
+  <script src="/assets/js/app.js"></script>
+</body>
+</html>

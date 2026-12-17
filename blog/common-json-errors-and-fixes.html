@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Common JSON Errors and How to Fix Them | ToolJiva Blog</title>
+  <meta name="description" content="Fix the most frequent JSON syntax errors including trailing commas, single quotes, unescaped quotes, and stray comments.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tooljiva.com/blog/common-json-errors-and-fixes">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ToolJiva">
+  <meta property="og:title" content="Common JSON Errors and How to Fix Them | ToolJiva Blog">
+  <meta property="og:description" content="Fix the most frequent JSON syntax errors including trailing commas, single quotes, unescaped quotes, and stray comments.">
+  <meta property="og:url" content="https://tooljiva.com/blog/common-json-errors-and-fixes">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Common JSON Errors and How to Fix Them | ToolJiva Blog">
+  <meta name="twitter:description" content="Fix the most frequent JSON syntax errors including trailing commas, single quotes, unescaped quotes, and stray comments.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/themes.css">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <script>(function(){try{var t=localStorage.getItem('tooljiva-theme');if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)t='dark';document.documentElement.setAttribute('data-theme',t||'light');}catch(e){}})();</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Common JSON Errors and How to Fix Them", "description": "Fix the most frequent JSON syntax errors including trailing commas, single quotes, unescaped quotes, and stray comments.", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "author": {"@type": "Organization", "name": "ToolJiva Editorial Team"}, "publisher": {"@type": "Organization", "name": "ToolJiva"}, "mainEntityOfPage": "https://tooljiva.com/blog/common-json-errors-and-fixes"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tooljiva.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://tooljiva.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Common JSON Errors and How to Fix Them", "item": "https://tooljiva.com/blog/common-json-errors-and-fixes"}]}</script>
+
+  <meta property="og:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ToolJiva — 50 Free Client-Side Online Tools">
+  <meta name="twitter:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta name="author" content="ToolJiva">
+  <meta name="theme-color" content="#635BFF">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="/" aria-label="ToolJiva Home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+        <span>ToolJiva</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/tools/">All Tools</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">
+            Categories
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a class="dropdown-item" href="/category/developer-tools"><div><strong>Developer Tools</strong><span>Format, validate, encode, decode, and debug JSON, JWT, URLs, U…</span></div></a><a class="dropdown-item" href="/category/text-tools"><div><strong>Text Tools</strong><span>Count words and characters, convert letter casing, clean up wh…</span></div></a><a class="dropdown-item" href="/category/image-tools"><div><strong>Image Tools</strong><span>Compress, resize, crop, convert formats, encode to Base64, and…</span></div></a><a class="dropdown-item" href="/category/web-seo-tools"><div><strong>Web & SEO Tools</strong><span>Generate meta tags, robots.txt, sitemaps, Open Graph previews,…</span></div></a><a class="dropdown-item" href="/category/security-tools"><div><strong>Security & Privacy Tools</strong><span>Generate strong passwords, cryptographic hashes, random string…</span></div></a><a class="dropdown-item" href="/category/productivity-tools"><div><strong>Productivity Tools</strong><span>Convert Unix timestamps, calculate date differences, compare t…</span></div></a>
+          </div>
+        </div>
+        <a class="nav-link" href="/category/developer-tools">Developer</a>
+        <a class="nav-link" href="/category/text-tools">Text</a>
+        <a class="nav-link" href="/category/web-seo-tools">SEO</a>
+        <a class="nav-link" href="/category/security-tools">Security</a>
+        <a class="nav-link" href="/blog/" aria-current="page">Blog</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Search tools">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+          <span class="search-label">Search</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme"></button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <nav class="mobile-nav-list">
+      <a class="mobile-nav-link" href="/">Home</a>
+      <a class="mobile-nav-link" href="/tools/">All Tools (50)</a>
+      <a class="mobile-nav-link" href="/blog/">Educational Blog</a>
+      <div class="mobile-nav-section-label">Categories</div>
+      <a class="mobile-nav-link" href="/category/developer-tools">Developer Tools</a><a class="mobile-nav-link" href="/category/text-tools">Text Tools</a><a class="mobile-nav-link" href="/category/image-tools">Image Tools</a><a class="mobile-nav-link" href="/category/web-seo-tools">Web & SEO Tools</a><a class="mobile-nav-link" href="/category/security-tools">Security & Privacy Tools</a><a class="mobile-nav-link" href="/category/productivity-tools">Productivity Tools</a>
+      <div class="mobile-nav-section-label">Company</div>
+      <a class="mobile-nav-link" href="/about">About Us</a>
+      <a class="mobile-nav-link" href="/contact">Contact</a>
+      <a class="mobile-nav-link" href="/privacy-policy">Privacy Policy</a>
+    </nav>
+  </div>
+  <div class="search-modal-backdrop" id="search-modal-backdrop" role="dialog" aria-modal="true" aria-label="Search ToolJiva">
+    <div class="search-modal">
+      <div class="search-modal-input-wrap">
+        <svg class="hero-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input class="search-modal-input" id="search-modal-input" type="search" placeholder="Search 50 tools (JSON, Base64, JWT, Regex, Password…)" autocomplete="off">
+        <span class="hero-search-kbd">Esc</span>
+      </div>
+      <div class="search-modal-list" id="search-modal-list"></div>
+    </div>
+  </div>
+  <main id="main-content">
+
+    <section class="tool-page-header">
+      <div class="container-narrow">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/blog/">Blog</a><span aria-hidden="true">/</span><span aria-current="page">Common JSON Errors and How to Fix Them</span></nav>
+        <span class="badge badge-category" style="margin-bottom:var(--space-3);">Web Development</span>
+        <h1>Common JSON Errors and How to Fix Them</h1>
+        <p class="tool-page-intro">Fix the most frequent JSON syntax errors including trailing commas, single quotes, unescaped quotes, and stray comments.</p>
+        <div class="tool-meta-bar">
+          <span>By ToolJiva Editorial Team</span>
+          <span>·</span>
+          <span>Published 2026-12-16</span>
+          <span>·</span>
+          <span>7 min read</span>
+        </div>
+      </div>
+    </section>
+    <div class="container">
+      <div class="ad-slot" data-ad-slot="belowIntro" aria-label="Advertisement placeholder">
+  <span class="ad-slot-label">Advertisement Placeholder</span>
+  <span>AdSense placeholder — disabled until publisher approval. Never placed inside tool inputs.</span>
+</div>
+    </div>
+    <article class="section">
+      <div class="container-narrow prose">
+<div class="quick-answer-box">
+  <strong>Quick Answer</strong>
+  <p>Most JSON syntax errors come from five strict RFC 8259 rules: trailing commas before <code>}</code> or <code>]</code>, single quotes instead of double quotes, unquoted object keys, JavaScript comments (<code>//</code> or <code>/* */</code>), and unescaped line breaks inside strings.</p>
+</div>
+
+<h2>Why Valid JavaScript Objects Often Fail as JSON</h2>
+<p>Developers frequently copy an object literal from JavaScript, TypeScript, or a terminal log and paste it straight into a config file or API tester, only to hit <code>SyntaxError: Unexpected token</code>. While JSON was inspired by JavaScript object syntax, <strong>RFC 8259</strong> is intentionally much stricter so parsers in Python, Go, Rust, Java, and JavaScript behave identically.</p>
+<p>Below are the eight most common JSON errors, exact broken vs. fixed examples, and how to diagnose them quickly using our <a href="/tools/json-formatter">JSON Formatter &amp; Validator</a>.</p>
+
+<h2>1. Trailing Commas After the Last Item</h2>
+<p>Modern JavaScript, TypeScript, and Python allow a comma after the final property in an object or array. JSON strictly forbids it.</p>
+<pre><code>// Invalid JSON
+{
+  "env": "production",
+  "retries": 3,
+}
+
+// Valid JSON
+{
+  "env": "production",
+  "retries": 3
+}</code></pre>
+
+<h2>2. Single Quotes Instead of Double Quotes</h2>
+<p>JSON only recognizes double quotes (<code>"</code>) for both property names and string values. Single quotes (<code>'</code>) or backticks (<code>`</code>) always fail.</p>
+<pre><code>// Invalid JSON
+{ 'status': 'ok', 'code': 200 }
+
+// Valid JSON
+{ "status": "ok", "code": 200 }</code></pre>
+
+<h2>3. Unquoted Property Keys</h2>
+<p>In JavaScript, <code>{ id: 42 }</code> is valid. In JSON, every key must be wrapped in double quotes.</p>
+<pre><code>// Invalid JSON
+{ id: 42, active: true }
+
+// Valid JSON
+{ "id": 42, "active": true }</code></pre>
+
+<h2>4. Comments Inside JSON Files</h2>
+<p>Standard JSON has no comment syntax. Note that VS Code's <code>tsconfig.json</code> and <code>settings.json</code> use <strong>JSONC</strong> (JSON with Comments), which will break standard <code>JSON.parse()</code>.</p>
+<pre><code>// Invalid JSON
+{
+  // Timeout in milliseconds
+  "timeoutMs": 5000
+}
+
+// Valid JSON (use a metadata key if documentation is needed)
+{
+  "_comment": "Timeout in milliseconds",
+  "timeoutMs": 5000
+}</code></pre>
+
+<h2>5. Unescaped Newlines, Tabs, or Quotes Inside Strings</h2>
+<p>Literal newline characters or unescaped double quotes inside a string value break the parser immediately. Control characters must be escaped as <code>\n</code>, <code>\r</code>, <code>\t</code>, and internal quotes as <code>\"</code>.</p>
+<pre><code>// Invalid JSON
+{ "message": "Line 1
+Line 2" }
+
+// Valid JSON
+{ "message": "Line 1\nLine 2" }</code></pre>
+
+<h2>6. Unsupported Values: undefined, NaN, Infinity, or Functions</h2>
+<p>JSON supports only six value types: strings, finite numbers, booleans (<code>true</code>/<code>false</code>), <code>null</code>, objects, and arrays. Numbers with leading zeros (like <code>07</code>) or non-finite values (<code>NaN</code>, <code>Infinity</code>) are invalid.</p>
+
+<h2>7. Hidden UTF-8 BOM or Smart Quotes from Docs</h2>
+<p>Copying JSON from Word documents, Slack, or Confluence often replaces straight quotes (<code>"</code>) with typographic curly quotes (<code>“ ”</code>). Additionally, files saved with a UTF-8 Byte Order Mark (<code>\uFEFF</code>) at index 0 can trip strict parsers if the BOM is not stripped.</p>
+
+<h2>8. Truncated Payloads or Mismatched Brackets</h2>
+<p>When copying large API responses from browser DevTools or log aggregators, missing the closing <code>}</code> or <code>]</code> yields <code>Unexpected end of JSON input</code>. Formatting with indentation makes nesting depth immediately visible.</p>
+
+<h2>Quick Reference: Error Message Cheat Sheet</h2>
+<table>
+  <thead>
+    <tr><th>Browser / Parser Error</th><th>Most Likely Cause</th><th>Quick Fix</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><code>Unexpected token '}'</code></td><td>Trailing comma on the previous line</td><td>Delete the comma before <code>}</code> or <code>]</code></td></tr>
+    <tr><td><code>Unexpected token '''</code></td><td>Single-quoted key or string</td><td>Replace <code>'</code> with <code>"</code></td></tr>
+    <tr><td><code>Expected property name</code></td><td>Unquoted key or trailing comma</td><td>Wrap key in <code>"..."</code></td></tr>
+    <tr><td><code>Unterminated string</code></td><td>Raw newline or unescaped <code>"</code> in string</td><td>Escape as <code>\n</code> or <code>\"</code></td></tr>
+    <tr><td><code>Unexpected end of JSON input</code></td><td>Truncated payload / missing closing brace</td><td>Balance opening/closing <code>{}</code> and <code>[]</code></td></tr>
+  </tbody>
+</table>
+
+<h2>Frequently Asked Questions</h2>
+<h3>Why doesn't JSON allow comments?</h3>
+<p>Douglas Crockford removed comments from the JSON specification early on to prevent developers from embedding parsing directives inside data payloads, keeping JSON purely a data-interchange format.</p>
+<h3>How do I fix a huge JSON file without hunting manually?</h3>
+<p>Paste the payload into our <a href="/tools/json-formatter">JSON Formatter &amp; Validator</a>. It reports the exact line and column of syntax failures and offers one-click client-side auto-repair for common issues like trailing commas and single quotes.</p>
+
+<h2>Handling Duplicate Keys &amp; Floating-Point Precision</h2>
+<p>Two subtle JSON pitfalls don't throw syntax errors at all—they silently corrupt data:</p>
+<ul>
+  <li><strong>Duplicate object keys:</strong> While RFC 8259 says names within an object <em>should</em> be unique, most parsers (including JavaScript's <code>JSON.parse()</code>) silently keep only the last occurrence of a repeated key. If two upstream services emit <code>{"role":"user","role":"admin"}</code>, different languages may disagree on the winner.</li>
+  <li><strong>64-bit integers in JavaScript:</strong> JavaScript's <code>Number</code> type is an IEEE 754 double-precision float, accurate only up to <code>Number.MAX_SAFE_INTEGER</code> (<code>9007199254740991</code>). Snowflake IDs or 19-digit financial IDs like <code>1234567890123456789</code> silently round when parsed as JSON numbers—always serialize large IDs as JSON strings (<code>"1234567890123456789"</code>).</li>
+</ul>
+<h2>Validating JSON in CI/CD Pipelines</h2>
+<p>Before committing configuration files or translation bundles, run automated syntax checks in your pre-commit hook or CI step:</p>
+<pre><code># Quick syntax check with Python or Node.js
+python3 -m json.tool config.json &gt; /dev/null
+node -e "JSON.parse(require('fs').readFileSync('config.json', 'utf8'))"</code></pre>
+<p>For interactive debugging with exact line/column error pointers and tree inspection, paste failing payloads into the <a href="/tools/json-formatter">JSON Formatter &amp; Validator</a>.</p>
+
+<h2>Related Tools &amp; Further Reading</h2>
+<ul>
+  <li><a href="/tools/json-formatter">JSON Formatter &amp; Validator</a></li>
+  <li><a href="/tools/json-minifier">JSON Minifier</a></li>
+  <li><a href="/blog/how-to-format-json-online">How to Format JSON Online Safely</a></li>
+  <li><a href="/blog/json-formatter-vs-json-minifier">JSON Formatter vs JSON Minifier</a></li>
+</ul>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-logo" href="/">
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+            <span>ToolJiva</span>
+          </a>
+          <p>Fast, free, privacy-first online tools for developers, writers, SEO specialists, and everyday tasks. Processing happens locally inside your browser.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="/category/developer-tools">Developer Tools</a></li>
+            <li><a href="/category/text-tools">Text Tools</a></li>
+            <li><a href="/category/image-tools">Image Tools</a></li>
+            <li><a href="/category/web-seo-tools">Web &amp; SEO Tools</a></li>
+            <li><a href="/category/security-tools">Security Tools</a></li>
+            <li><a href="/category/productivity-tools">Productivity Tools</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Popular Tools</h4>
+          <ul>
+            <li><a href="/tools/json-formatter">JSON Formatter</a></li>
+            <li><a href="/tools/jwt-decoder">JWT Decoder</a></li>
+            <li><a href="/tools/base64-encoder">Base64 Encoder</a></li>
+            <li><a href="/tools/regex-tester">Regex Tester</a></li>
+            <li><a href="/tools/password-generator">Password Generator</a></li>
+            <li><a href="/tools/meta-tag-generator">Meta Tag Generator</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="/tools/">All Tools Directory</a></li>
+            <li><a href="/blog/">Educational Blog</a></li>
+            <li><a href="/blog/how-to-format-json-online">Format JSON Guide</a></li>
+            <li><a href="/blog/json-formatter-vs-json-minifier">Formatter vs Minifier</a></li>
+            <li><a href="/blog/how-to-decode-jwt-tokens">JWT Decoding Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Trust &amp; Legal</h4>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+            <li><a href="/editorial-guidelines">Editorial Guidelines</a></li>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms &amp; Conditions</a></li>
+            <li><a href="/disclaimer">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-current-year>2026</span> ToolJiva. All rights reserved.</span>
+        <span>Built with pure HTML5, CSS3 &amp; Vanilla JavaScript · Client-side privacy by default.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/tools-data.js"></script>
+  <script src="/assets/js/theme.js"></script>
+  <script src="/assets/js/favorites.js"></script>
+  <script src="/assets/js/analytics.js"></script>
+  <script src="/assets/js/ads-config.js"></script>
+  <script src="/assets/js/search.js"></script>
+  <script src="/assets/js/app.js"></script>
+</body>
+</html>

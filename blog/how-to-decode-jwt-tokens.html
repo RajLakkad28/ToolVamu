@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to Decode JWT Tokens and Read Claims Safely | ToolJiva Blog</title>
+  <meta name="description" content="Learn how JSON Web Token headers, payloads, and signatures work, how to inspect expiration claims, and why decoding is not verification.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tooljiva.com/blog/how-to-decode-jwt-tokens">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ToolJiva">
+  <meta property="og:title" content="How to Decode JWT Tokens and Read Claims Safely | ToolJiva Blog">
+  <meta property="og:description" content="Learn how JSON Web Token headers, payloads, and signatures work, how to inspect expiration claims, and why decoding is not verification.">
+  <meta property="og:url" content="https://tooljiva.com/blog/how-to-decode-jwt-tokens">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to Decode JWT Tokens and Read Claims Safely | ToolJiva Blog">
+  <meta name="twitter:description" content="Learn how JSON Web Token headers, payloads, and signatures work, how to inspect expiration claims, and why decoding is not verification.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/themes.css">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <script>(function(){try{var t=localStorage.getItem('tooljiva-theme');if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)t='dark';document.documentElement.setAttribute('data-theme',t||'light');}catch(e){}})();</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How to Decode JWT Tokens and Read Claims Safely", "description": "Learn how JSON Web Token headers, payloads, and signatures work, how to inspect expiration claims, and why decoding is not verification.", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "author": {"@type": "Organization", "name": "ToolJiva Editorial Team"}, "publisher": {"@type": "Organization", "name": "ToolJiva"}, "mainEntityOfPage": "https://tooljiva.com/blog/how-to-decode-jwt-tokens"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tooljiva.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://tooljiva.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "How to Decode JWT Tokens and Read Claims Safely", "item": "https://tooljiva.com/blog/how-to-decode-jwt-tokens"}]}</script>
+
+  <meta property="og:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ToolJiva — 50 Free Client-Side Online Tools">
+  <meta name="twitter:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta name="author" content="ToolJiva">
+  <meta name="theme-color" content="#635BFF">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="/" aria-label="ToolJiva Home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+        <span>ToolJiva</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/tools/">All Tools</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">
+            Categories
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a class="dropdown-item" href="/category/developer-tools"><div><strong>Developer Tools</strong><span>Format, validate, encode, decode, and debug JSON, JWT, URLs, U…</span></div></a><a class="dropdown-item" href="/category/text-tools"><div><strong>Text Tools</strong><span>Count words and characters, convert letter casing, clean up wh…</span></div></a><a class="dropdown-item" href="/category/image-tools"><div><strong>Image Tools</strong><span>Compress, resize, crop, convert formats, encode to Base64, and…</span></div></a><a class="dropdown-item" href="/category/web-seo-tools"><div><strong>Web & SEO Tools</strong><span>Generate meta tags, robots.txt, sitemaps, Open Graph previews,…</span></div></a><a class="dropdown-item" href="/category/security-tools"><div><strong>Security & Privacy Tools</strong><span>Generate strong passwords, cryptographic hashes, random string…</span></div></a><a class="dropdown-item" href="/category/productivity-tools"><div><strong>Productivity Tools</strong><span>Convert Unix timestamps, calculate date differences, compare t…</span></div></a>
+          </div>
+        </div>
+        <a class="nav-link" href="/category/developer-tools">Developer</a>
+        <a class="nav-link" href="/category/text-tools">Text</a>
+        <a class="nav-link" href="/category/web-seo-tools">SEO</a>
+        <a class="nav-link" href="/category/security-tools">Security</a>
+        <a class="nav-link" href="/blog/" aria-current="page">Blog</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Search tools">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+          <span class="search-label">Search</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme"></button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <nav class="mobile-nav-list">
+      <a class="mobile-nav-link" href="/">Home</a>
+      <a class="mobile-nav-link" href="/tools/">All Tools (50)</a>
+      <a class="mobile-nav-link" href="/blog/">Educational Blog</a>
+      <div class="mobile-nav-section-label">Categories</div>
+      <a class="mobile-nav-link" href="/category/developer-tools">Developer Tools</a><a class="mobile-nav-link" href="/category/text-tools">Text Tools</a><a class="mobile-nav-link" href="/category/image-tools">Image Tools</a><a class="mobile-nav-link" href="/category/web-seo-tools">Web & SEO Tools</a><a class="mobile-nav-link" href="/category/security-tools">Security & Privacy Tools</a><a class="mobile-nav-link" href="/category/productivity-tools">Productivity Tools</a>
+      <div class="mobile-nav-section-label">Company</div>
+      <a class="mobile-nav-link" href="/about">About Us</a>
+      <a class="mobile-nav-link" href="/contact">Contact</a>
+      <a class="mobile-nav-link" href="/privacy-policy">Privacy Policy</a>
+    </nav>
+  </div>
+  <div class="search-modal-backdrop" id="search-modal-backdrop" role="dialog" aria-modal="true" aria-label="Search ToolJiva">
+    <div class="search-modal">
+      <div class="search-modal-input-wrap">
+        <svg class="hero-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input class="search-modal-input" id="search-modal-input" type="search" placeholder="Search 50 tools (JSON, Base64, JWT, Regex, Password…)" autocomplete="off">
+        <span class="hero-search-kbd">Esc</span>
+      </div>
+      <div class="search-modal-list" id="search-modal-list"></div>
+    </div>
+  </div>
+  <main id="main-content">
+
+    <section class="tool-page-header">
+      <div class="container-narrow">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/blog/">Blog</a><span aria-hidden="true">/</span><span aria-current="page">How to Decode JWT Tokens and Read Claims Safely</span></nav>
+        <span class="badge badge-category" style="margin-bottom:var(--space-3);">Web Security</span>
+        <h1>How to Decode JWT Tokens and Read Claims Safely</h1>
+        <p class="tool-page-intro">Learn how JSON Web Token headers, payloads, and signatures work, how to inspect expiration claims, and why decoding is not verification.</p>
+        <div class="tool-meta-bar">
+          <span>By ToolJiva Editorial Team</span>
+          <span>·</span>
+          <span>Published 2026-12-16</span>
+          <span>·</span>
+          <span>7 min read</span>
+        </div>
+      </div>
+    </section>
+    <div class="container">
+      <div class="ad-slot" data-ad-slot="belowIntro" aria-label="Advertisement placeholder">
+  <span class="ad-slot-label">Advertisement Placeholder</span>
+  <span>AdSense placeholder — disabled until publisher approval. Never placed inside tool inputs.</span>
+</div>
+    </div>
+    <article class="section">
+      <div class="container-narrow prose">
+<div class="quick-answer-box">
+  <strong>Quick Answer</strong>
+  <p>A JSON Web Token (JWT) consists of three Base64URL-encoded segments separated by dots: <code>header.payload.signature</code>. Decoding the header and payload requires only Base64URL decoding—<strong>no secret key</strong>—which is why you must never store sensitive secrets inside a JWT payload.</p>
+</div>
+
+<h2>Anatomy of a JSON Web Token (RFC 7519)</h2>
+<p>When an authentication server issues a JWT, it looks like a single opaque string, but it is actually three distinct parts joined by periods (<code>.</code>):</p>
+<pre><code>eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyXzQyIiwibmFtZSI6IkFsZXgiLCJpYXQiOjE3MzQyNDAwMDAsImV4cCI6MTczNDI0MzYwMH0.dBjftJeZ4CVP-mB92K27uhbUJU1p1r_wW1gFWFOEjXk</code></pre>
+<ol>
+  <li><strong>Header (Part 1):</strong> JSON metadata specifying the signing algorithm (<code>alg</code>, e.g., <code>HS256</code> or <code>RS256</code>) and token type (<code>typ: "JWT"</code>).</li>
+  <li><strong>Payload (Part 2):</strong> JSON claims such as user ID (<code>sub</code>), issued-at time (<code>iat</code>), expiration timestamp (<code>exp</code>), and roles/scopes.</li>
+  <li><strong>Signature (Part 3):</strong> Cryptographic HMAC or asymmetric signature computed over <code>base64Url(header) + "." + base64Url(payload)</code>.</li>
+</ol>
+
+<h2>Decoding vs. Verifying: A Critical Security Distinction</h2>
+<p>Anyone who intercepts a JWT can decode Part 1 and Part 2 immediately using our client-side <a href="/tools/jwt-decoder">JWT Decoder</a> or three lines of browser JavaScript:</p>
+<pre><code>const [headerB64, payloadB64] = token.split('.');
+const decodePart = (str) =&gt; JSON.parse(atob(str.replace(/-/g, '+').replace(/_/g, '/')));
+console.log(decodePart(headerB64), decodePart(payloadB64));</code></pre>
+<p><strong>Decoding does NOT prove authenticity.</strong> Only signature verification on your backend—using the secret key (for HMAC algorithms like <code>HS256</code>) or the issuer's public key (for RSA/ECDSA algorithms like <code>RS256</code>/<code>ES256</code>)—proves the token has not been tampered with.</p>
+
+<h2>Standard Registered Claims You Will See</h2>
+<table>
+  <thead>
+    <tr><th>Claim</th><th>Full Name</th><th>Meaning</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><code>iss</code></td><td>Issuer</td><td>Identifies the principal or auth service that issued the token</td></tr>
+    <tr><td><code>sub</code></td><td>Subject</td><td>Unique identifier of the user or entity</td></tr>
+    <tr><td><code>aud</code></td><td>Audience</td><td>Intended API or client application allowed to accept the token</td></tr>
+    <tr><td><code>exp</code></td><td>Expiration Time</td><td>Unix timestamp (seconds) after which the token must be rejected</td></tr>
+    <tr><td><code>nbf</code></td><td>Not Before</td><td>Unix timestamp before which the token is not yet valid</td></tr>
+    <tr><td><code>iat</code></td><td>Issued At</td><td>Unix timestamp when the token was created</td></tr>
+    <tr><td><code>jti</code></td><td>JWT ID</td><td>Unique token identifier useful for replay prevention</td></tr>
+  </tbody>
+</table>
+<p>Need to check exact human-readable dates for <code>exp</code> or <code>iat</code>? Paste any numeric claim into our <a href="/tools/timestamp-converter">Timestamp Converter</a> (the JWT Decoder also converts them automatically).</p>
+
+<h2>Why You Should Never Paste Production JWTs Into Server-Side Decoders</h2>
+<p>An active JWT is a bearer credential: anyone holding it can often impersonate that session until <code>exp</code> expires. Always inspect tokens in a local, zero-upload browser tool like ToolJiva's <a href="/tools/jwt-decoder">JWT Decoder</a>, and avoid sharing unredacted production tokens in screenshots or bug reports.</p>
+
+<h2>Common JWT Debugging Mistakes</h2>
+<ul>
+  <li><strong>Treating <code>exp</code> as milliseconds:</strong> RFC 7519 specifies <code>NumericDate</code> in <strong>seconds</strong> since Unix epoch, whereas JavaScript <code>Date.now()</code> returns milliseconds.</li>
+  <li><strong>Putting PII or passwords in claims:</strong> Because payloads are Base64URL-encoded (not encrypted), never embed passwords, SSNs, or private API keys.</li>
+  <li><strong>Accepting <code>alg: "none"</code> on the server:</strong> Always pin expected algorithms explicitly in your backend verification library.</li>
+</ul>
+
+<h2>Frequently Asked Questions</h2>
+<h3>Can I modify a decoded JWT payload and re-use it?</h3>
+<p>If you edit a claim in the payload, the signature no longer matches. Any properly configured server will reject the modified token immediately.</p>
+<h3>What is the difference between JWS and JWE?</h3>
+<p>Standard signed JWTs are JWS (JSON Web Signature)—readable by anyone, tamper-evident with a key. JWE (JSON Web Encryption) encrypts the payload so only the holder of the decryption key can read it.</p>
+
+<h2>Common JWT Security Vulnerabilities &amp; How to Avoid Them</h2>
+<p>When debugging authentication flows, decoding the token is only step one. Keep these real-world JWT pitfalls in mind when configuring your backend:</p>
+<ul>
+  <li><strong>Algorithm Confusion (<code>HS256</code> vs <code>RS256</code>):</strong> If a server expects an asymmetric <code>RS256</code> token but fails to enforce the algorithm whitelist, an attacker might sign a forged token with <code>HS256</code> using the server's public key as the HMAC secret. Always specify <code>algorithms: ['RS256']</code> in your verification middleware.</li>
+  <li><strong>Missing <code>aud</code> and <code>iss</code> Validation:</strong> In multi-tenant or microservice environments, a valid JWT issued for Service A should be rejected by Service B unless both <code>iss</code> (issuer) and <code>aud</code> (audience) match expected values.</li>
+  <li><strong>Storing JWTs in <code>localStorage</code> vs. <code>HttpOnly</code> Cookies:</strong> Tokens in <code>localStorage</code> are readable by any third-party script if an XSS vulnerability exists. For browser sessions, <code>HttpOnly; Secure; SameSite=Lax</code> cookies provide stronger protection against token exfiltration.</li>
+  <li><strong>Clock Skew on <code>exp</code> and <code>nbf</code>:</strong> Distributed servers can drift by a few seconds. Most JWT libraries support a small leeway (e.g., 30–60 seconds) so valid requests aren't rejected prematurely.</li>
+</ul>
+<h2>Step-by-Step Inspection in ToolJiva</h2>
+<ol>
+  <li>Copy your JWT from DevTools Network headers (<code>Authorization: Bearer ...</code>) or an API response.</li>
+  <li>Paste it into the <a href="/tools/jwt-decoder">ToolJiva JWT Decoder</a>.</li>
+  <li>Inspect the decoded Header JSON, Payload JSON, and automatic human-readable <code>iat</code>/<code>exp</code>/<code>nbf</code> status badge—all computed locally in your browser.</li>
+</ol>
+
+<h2>Related Tools &amp; Further Reading</h2>
+<ul>
+  <li><a href="/tools/jwt-decoder">JWT Decoder</a></li>
+  <li><a href="/tools/base64-encoder">Base64 Encoder &amp; Decoder</a></li>
+  <li><a href="/tools/timestamp-converter">Timestamp Converter</a></li>
+  <li><a href="/blog/base64-encoding-explained">Base64 Encoding Explained</a></li>
+</ul>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-logo" href="/">
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+            <span>ToolJiva</span>
+          </a>
+          <p>Fast, free, privacy-first online tools for developers, writers, SEO specialists, and everyday tasks. Processing happens locally inside your browser.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="/category/developer-tools">Developer Tools</a></li>
+            <li><a href="/category/text-tools">Text Tools</a></li>
+            <li><a href="/category/image-tools">Image Tools</a></li>
+            <li><a href="/category/web-seo-tools">Web &amp; SEO Tools</a></li>
+            <li><a href="/category/security-tools">Security Tools</a></li>
+            <li><a href="/category/productivity-tools">Productivity Tools</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Popular Tools</h4>
+          <ul>
+            <li><a href="/tools/json-formatter">JSON Formatter</a></li>
+            <li><a href="/tools/jwt-decoder">JWT Decoder</a></li>
+            <li><a href="/tools/base64-encoder">Base64 Encoder</a></li>
+            <li><a href="/tools/regex-tester">Regex Tester</a></li>
+            <li><a href="/tools/password-generator">Password Generator</a></li>
+            <li><a href="/tools/meta-tag-generator">Meta Tag Generator</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="/tools/">All Tools Directory</a></li>
+            <li><a href="/blog/">Educational Blog</a></li>
+            <li><a href="/blog/how-to-format-json-online">Format JSON Guide</a></li>
+            <li><a href="/blog/json-formatter-vs-json-minifier">Formatter vs Minifier</a></li>
+            <li><a href="/blog/how-to-decode-jwt-tokens">JWT Decoding Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Trust &amp; Legal</h4>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+            <li><a href="/editorial-guidelines">Editorial Guidelines</a></li>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms &amp; Conditions</a></li>
+            <li><a href="/disclaimer">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-current-year>2026</span> ToolJiva. All rights reserved.</span>
+        <span>Built with pure HTML5, CSS3 &amp; Vanilla JavaScript · Client-side privacy by default.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/tools-data.js"></script>
+  <script src="/assets/js/theme.js"></script>
+  <script src="/assets/js/favorites.js"></script>
+  <script src="/assets/js/analytics.js"></script>
+  <script src="/assets/js/ads-config.js"></script>
+  <script src="/assets/js/search.js"></script>
+  <script src="/assets/js/app.js"></script>
+</body>
+</html>
