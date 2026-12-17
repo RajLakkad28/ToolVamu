@@ -1,1 +1,116 @@
+/* ==========================================================================
+   ToolJiva Responsive Breakpoints
+   ========================================================================== */
 
+@media (max-width: 1080px) {
+  .primary-nav {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .grid-tools,
+  .grid-categories,
+  .grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tool-panes {
+    grid-template-columns: 1fr;
+  }
+
+  .tool-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 640px) {
+  :root {
+    --header-height: 60px;
+  }
+
+  .container,
+  .container-narrow {
+    padding: 0 var(--space-4);
+  }
+
+  .section {
+    padding: var(--space-12) 0;
+  }
+
+  .hero {
+    padding: var(--space-12) 0 var(--space-10);
+  }
+
+  .search-trigger .search-label,
+  .search-trigger kbd {
+    display: none;
+  }
+
+  .search-trigger {
+    width: 38px;
+    padding: 0;
+    justify-content: center;
+  }
+
+  .grid-tools,
+  .grid-categories,
+  .grid-3,
+  .grid-4,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-trust-row {
+    gap: var(--space-3);
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .tool-toolbar {
+    padding: var(--space-3);
+  }
+
+  .tool-body {
+    padding: var(--space-4);
+  }
+
+  .tool-textarea,
+  .tool-output-box {
+    min-height: 190px;
+  }
+}
+
+@media (max-width: 480px) {
+  .tool-stats-grid,
+  .compare-grid-cards,
+  .tool-pane > div[style*="grid-template-columns"] {
+    grid-template-columns: 1fr !important;
+  }
+
+  .tool-toolbar-group {
+    width: 100%;
+  }
+
+  .tool-toolbar .tool-input,
+  .tool-toolbar .tool-select {
+    max-width: 100% !important;
+  }
+}

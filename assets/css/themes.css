@@ -1,0 +1,159 @@
+/* ==========================================================================
+   ToolJiva Design System — Themes & 3-Layer Tokens
+   Layer 1: Primitive tokens
+   Layer 2: Semantic tokens (theme-aware)
+   Layer 3: Component tokens
+   Inspired by Linear, Vercel, Raycast, Stripe, Supabase
+   ========================================================================== */
+
+:root {
+  /* Primitive Palette */
+  --tj-indigo-50: #eef2ff;
+  --tj-indigo-100: #e0e7ff;
+  --tj-indigo-500: #635bff;
+  --tj-indigo-600: #5148e6;
+  --tj-indigo-700: #4338ca;
+
+  --tj-slate-0: #ffffff;
+  --tj-slate-50: #f8fafc;
+  --tj-slate-100: #f1f5f9;
+  --tj-slate-200: #e5e7eb;
+  --tj-slate-300: #cbd5e1;
+  --tj-slate-400: #94a3b8;
+  --tj-slate-500: #64748b;
+  --tj-slate-600: #475569;
+  --tj-slate-700: #334155;
+  --tj-slate-800: #1e293b;
+  --tj-slate-900: #111827;
+  --tj-slate-950: #0b0f19;
+
+  --tj-green-50: #f0fdf4;
+  --tj-green-600: #16a34a;
+  --tj-green-700: #15803d;
+
+  --tj-red-50: #fef2f2;
+  --tj-red-600: #dc2626;
+  --tj-red-700: #b91c1c;
+
+  --tj-amber-50: #fffbeb;
+  --tj-amber-600: #d97706;
+
+  /* Semantic Tokens (Light Mode Default) */
+  --color-primary: var(--tj-indigo-500);
+  --color-primary-hover: var(--tj-indigo-600);
+  --color-primary-active: var(--tj-indigo-700);
+  --color-primary-soft: var(--tj-indigo-50);
+  --color-primary-border: #c7d2fe;
+  --color-on-primary: #ffffff;
+
+  --color-bg: var(--tj-slate-0);
+  --color-bg-secondary: var(--tj-slate-50);
+  --color-bg-tertiary: var(--tj-slate-100);
+  --color-surface: var(--tj-slate-0);
+  --color-surface-elevated: var(--tj-slate-0);
+  --color-code-bg: #f8fafc;
+
+  --color-text: var(--tj-slate-900);
+  --color-text-secondary: var(--tj-slate-600);
+  --color-text-muted: var(--tj-slate-500);
+
+  --color-border: var(--tj-slate-200);
+  --color-border-strong: var(--tj-slate-300);
+
+  --color-success: var(--tj-green-600);
+  --color-success-soft: var(--tj-green-50);
+  --color-error: var(--tj-red-600);
+  --color-error-soft: var(--tj-red-50);
+  --color-warning: var(--tj-amber-600);
+  --color-warning-soft: var(--tj-amber-50);
+
+  /* Typography */
+  --font-display: 'Space Grotesk', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Spacing Scale (4/8px rhythm) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-full: 9999px;
+
+  /* Elevation */
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.07), 0 2px 6px rgba(15, 23, 42, 0.04);
+  --shadow-lg: 0 18px 40px rgba(15, 23, 42, 0.1), 0 4px 12px rgba(15, 23, 42, 0.05);
+
+  /* Layout */
+  --container-max: 1200px;
+  --container-narrow: 860px;
+  --header-height: 64px;
+
+  /* Transitions */
+  --transition-fast: 150ms cubic-bezier(0.2, 0, 0, 1);
+  --transition-base: 220ms cubic-bezier(0.2, 0, 0, 1);
+
+  /* Component Tokens */
+  --nav-bg: rgba(255, 255, 255, 0.92);
+  --card-bg: var(--color-surface);
+  --card-border: var(--color-border);
+  --card-hover-border: var(--tj-indigo-500);
+  --input-bg: var(--color-bg);
+  --focus-ring: 0 0 0 3px rgba(99, 91, 255, 0.22);
+  --ad-bg: var(--tj-slate-50);
+  --ad-border: var(--tj-slate-200);
+}
+
+[data-theme="dark"] {
+  --color-primary: #7c75ff;
+  --color-primary-hover: #8f89ff;
+  --color-primary-active: #635bff;
+  --color-primary-soft: rgba(99, 91, 255, 0.16);
+  --color-primary-border: rgba(124, 117, 255, 0.38);
+
+  --color-bg: var(--tj-slate-950);
+  --color-bg-secondary: #0f1523;
+  --color-bg-tertiary: #172033;
+  --color-surface: #111827;
+  --color-surface-elevated: #172033;
+  --color-code-bg: #0b101b;
+
+  --color-text: #f8fafc;
+  --color-text-secondary: #94a3b8;
+  --color-text-muted: #64748b;
+
+  --color-border: #1e293b;
+  --color-border-strong: #334155;
+
+  --color-success: #22c55e;
+  --color-success-soft: rgba(34, 197, 94, 0.14);
+  --color-error: #f87171;
+  --color-error-soft: rgba(248, 113, 113, 0.14);
+  --color-warning: #fbbf24;
+  --color-warning-soft: rgba(251, 191, 36, 0.14);
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 20px 48px rgba(0, 0, 0, 0.55);
+
+  --nav-bg: rgba(11, 15, 25, 0.92);
+  --card-hover-border: #7c75ff;
+  --focus-ring: 0 0 0 3px rgba(124, 117, 255, 0.32);
+  --ad-bg: #0f1523;
+  --ad-border: #1e293b;
+}

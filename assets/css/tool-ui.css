@@ -1,0 +1,50 @@
+/* Per-tool-type UI. Kind is set on <body data-tj-kind>. */
+[data-tj-kind=code]{--a:#4f46e5}[data-tj-kind=text]{--a:#0f766e}[data-tj-kind=image]{--a:#be185d}
+[data-tj-kind=generator]{--a:#7c3aed}[data-tj-kind=security]{--a:#047857}[data-tj-kind=convert]{--a:#b45309}[data-tj-kind=seo]{--a:#1d4ed8}
+body[data-tj-kind] #main-content{--color-primary:var(--a);--color-primary-hover:color-mix(in srgb,var(--a) 85%,#000);--color-primary-soft:color-mix(in srgb,var(--a) 9%,var(--color-surface));--color-primary-border:color-mix(in srgb,var(--a) 35%,var(--color-surface));--color-on-primary:#fff}
+[data-theme=dark] body[data-tj-kind] #main-content{--color-primary:color-mix(in srgb,var(--a) 55%,#fff);--color-primary-hover:color-mix(in srgb,var(--a) 40%,#fff);--color-on-primary:#0b0f19}
+[data-tj-kind] .tool-page-header{background:var(--color-primary-soft);border-bottom:1px solid var(--color-primary-border)}
+[data-tj-kind] .tool-workspace{border-top:4px solid var(--color-primary)}
+[data-tj-kind] #main-content .tool-workspace .btn-primary{background:var(--color-primary);border-color:var(--color-primary);color:var(--color-on-primary)}
+[data-tj-kind] .tool-workspace :is(textarea,input,select,button):focus-visible{outline:3px solid var(--color-primary);outline-offset:2px}
+.tj-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;padding:8px 16px;background:var(--color-primary-soft);font-size:.85rem;color:var(--color-text-secondary)}
+.tj-bar div{display:flex;gap:8px;flex-wrap:wrap}
+
+/* Code: tall editor panes */
+[data-tj-kind=code] .tool-pane :is(.tool-textarea,.tool-output-box){min-height:420px!important;font-family:'JetBrains Mono',monospace;font-size:.86rem;line-height:1.65;tab-size:2}
+/* Text: comfortable writing surface */
+[data-tj-kind=text] .tool-workspace textarea{min-height:340px;font-size:1.05rem;line-height:1.75}
+[data-tj-kind=text] .tool-stats-grid{font-variant-numeric:tabular-nums}
+/* Image: large drop area, transparency grid behind previews */
+[data-tj-kind=image] .upload-dropzone{min-height:230px;display:flex;flex-direction:column;align-items:center;justify-content:center;border:2px dashed var(--color-primary);background:var(--color-primary-soft);border-radius:16px;cursor:pointer}
+[data-tj-kind=image] .tool-body :is(img,canvas){max-width:100%;background:repeating-conic-gradient(#8883 0 25%,transparent 0 50%) 0 0/18px 18px}
+/* Generators and security: the result is the hero */
+:is([data-tj-kind=generator],[data-tj-kind=security],[data-tj-kind=convert]) .tool-workspace{max-width:860px;margin-inline:auto}
+#pw-output{font:600 1.5rem/1.5 'JetBrains Mono',monospace;text-align:center;padding:28px 16px;overflow-wrap:anywhere}
+:is(#uuid-output,#st-output,#rs-output){font-size:1.05rem;line-height:1.9}
+[data-tj-kind=generator] #btn-generate{min-height:44px;padding-inline:28px;font-size:1rem}
+[data-tj-kind=security] .tool-workspace :is(input[type=password],input[type=text]){font:500 1.2rem 'JetBrains Mono',monospace;padding:14px}
+/* Converters: big fields and results */
+[data-tj-kind=convert] .tool-body :is(input:not([type=checkbox],[type=radio]),select){min-height:52px;font-size:1.15rem}
+#uc-out{font-size:1.8rem;font-weight:700;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+/* SEO: preview stays in view while filling the form */
+@media(min-width:900px){[data-tj-kind=seo] .tool-panes>.tool-pane:last-child{position:sticky;top:80px;align-self:start}}
+
+.tj-history{margin-top:16px;font-size:.85rem}
+.tj-history li{display:flex;gap:8px;justify-content:space-between;align-items:center;padding:6px 0;border-bottom:1px solid var(--color-border)}
+.tj-history code{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;min-width:0}
+.tj-history ul{list-style:none;padding:0;margin:0}
+@media(max-width:700px){[data-tj-kind] .tool-toolbar .btn{min-height:44px}#pw-output{font-size:1.15rem}}
+.tj-pro{display:flex;flex-wrap:wrap;gap:8px;padding:12px 16px}
+.tj-chip{border:1px solid var(--color-primary-border);background:var(--color-surface);color:inherit;border-radius:99px;padding:8px 14px;cursor:pointer}
+.tj-chip[aria-pressed=true]{background:var(--color-primary);color:var(--color-on-primary)}
+.tj-clock{font:700 1.4rem 'JetBrains Mono',monospace;background:none;border:0;color:var(--color-primary);cursor:pointer;margin-right:8px}
+.tj-meters{display:grid;gap:8px;margin-top:16px}
+.tj-meter{display:grid;grid-template-columns:minmax(110px,160px) 1fr 100px;gap:12px;align-items:center;font-size:.85rem}
+.tj-meter progress{width:100%;accent-color:var(--color-primary)}
+.tj-meter.over progress{accent-color:#dc2626}.tj-meter.over b{color:#dc2626}
+.tj-note{text-align:center;font-weight:600;margin:8px 0}
+.tj-dock{display:none}
+@media(max-width:700px){body[data-tj-kind] .tool-workspace{overflow:visible}.tj-dock{display:flex;gap:8px;position:sticky;bottom:0;z-index:20;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:var(--color-surface);border-top:1px solid var(--color-border)}.tj-dock .btn{flex:1;min-height:48px}}
+.tj-frame{width:100%;height:320px;margin-top:12px;background:#fff;border:1px solid var(--color-border);border-radius:10px}
+.tj-frame[hidden]{display:none}
