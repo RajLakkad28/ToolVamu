@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Date Difference Calculator | ToolJiva</title>
+  <meta name="description" content="Calculate the exact number of calendar days, weeks, approximate months, and hours between any two dates instantly.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tooljiva.com/tools/date-difference-calculator">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ToolJiva">
+  <meta property="og:title" content="Date Difference Calculator | ToolJiva">
+  <meta property="og:description" content="Calculate the exact number of calendar days, weeks, approximate months, and hours between any two dates instantly.">
+  <meta property="og:url" content="https://tooljiva.com/tools/date-difference-calculator">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Date Difference Calculator | ToolJiva">
+  <meta name="twitter:description" content="Calculate the exact number of calendar days, weeks, approximate months, and hours between any two dates instantly.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/themes.css">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <script>(function(){try{var t=localStorage.getItem('tooljiva-theme');if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)t='dark';document.documentElement.setAttribute('data-theme',t||'light');}catch(e){}})();</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Date Difference Calculator", "url": "https://tooljiva.com/tools/date-difference-calculator", "applicationCategory": "UtilityApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Calculate the exact number of calendar days, weeks, approximate months, and hours between any two dates instantly."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tooljiva.com/"}, {"@type": "ListItem", "position": 2, "name": "Productivity Tools", "item": "https://tooljiva.com/category/productivity-tools"}, {"@type": "ListItem", "position": 3, "name": "Date Difference Calculator", "item": "https://tooljiva.com/tools/date-difference-calculator"}]}</script>
+
+  <meta property="og:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ToolJiva — 50 Free Client-Side Online Tools">
+  <meta name="twitter:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta name="author" content="ToolJiva">
+  <meta name="theme-color" content="#635BFF">
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does it account for leap years?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, JavaScript's UTC calendar handles leap years automatically."}}, {"@type": "Question", "name": "Why compute in UTC?", "acceptedAnswer": {"@type": "Answer", "text": "To avoid 23-hour or 25-hour daylight saving shifts."}}, {"@type": "Question", "name": "Does order matter?", "acceptedAnswer": {"@type": "Answer", "text": "No, we compute the absolute difference."}}, {"@type": "Question", "name": "Is my input private?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, calculated locally in your browser."}}, {"@type": "Question", "name": "Need Unix epoch conversion?", "acceptedAnswer": {"@type": "Answer", "text": "Use our Timestamp Converter."}}, {"@type": "Question", "name": "How do I add or subtract business days from a start date?", "acceptedAnswer": {"@type": "Answer", "text": "Click the Add / Subtract Days tab in the toolbar, choose + Add or - Subtract , select Business Days (M–F) , and click Calculate ."}}, {"@type": "Question", "name": "Why does Business Days exclude Saturdays and Sundays only?", "acceptedAnswer": {"@type": "Answer", "text": "Public holidays vary by country and region; counting standard Monday–Friday weekdays gives a consistent baseline everywhere."}}, {"@type": "Question", "name": "Does it handle leap years like February 29?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Native UTC Gregorian calendar arithmetic handles 29-day Februarys and 366-day leap years accurately."}}]}</script>
+  <link rel="stylesheet" href="/assets/css/tool-ui.css">
+  <link rel="stylesheet" href="/assets/css/tools/date-difference-calculator.css">
+</head>
+<body data-tj-kind="convert" data-tool-slug="date-difference-calculator">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="/" aria-label="ToolJiva Home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+        <span>ToolJiva</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/tools/">All Tools</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">
+            Categories
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a class="dropdown-item" href="/category/developer-tools"><div><strong>Developer Tools</strong><span>Format, validate, encode, decode, and debug JSON, JWT, URLs, U…</span></div></a><a class="dropdown-item" href="/category/text-tools"><div><strong>Text Tools</strong><span>Count words and characters, convert letter casing, clean up wh…</span></div></a><a class="dropdown-item" href="/category/image-tools"><div><strong>Image Tools</strong><span>Compress, resize, crop, convert formats, encode to Base64, and…</span></div></a><a class="dropdown-item" href="/category/web-seo-tools"><div><strong>Web & SEO Tools</strong><span>Generate meta tags, robots.txt, sitemaps, Open Graph previews,…</span></div></a><a class="dropdown-item" href="/category/security-tools"><div><strong>Security & Privacy Tools</strong><span>Generate strong passwords, cryptographic hashes, random string…</span></div></a><a class="dropdown-item" href="/category/productivity-tools"><div><strong>Productivity Tools</strong><span>Convert Unix timestamps, calculate date differences, compare t…</span></div></a>
+          </div>
+        </div>
+        <a class="nav-link" href="/category/developer-tools">Developer</a>
+        <a class="nav-link" href="/category/text-tools">Text</a>
+        <a class="nav-link" href="/category/web-seo-tools">SEO</a>
+        <a class="nav-link" href="/category/security-tools">Security</a>
+        <a class="nav-link" href="/blog/">Blog</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Search tools">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+          <span class="search-label">Search</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme"></button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <nav class="mobile-nav-list">
+      <a class="mobile-nav-link" href="/">Home</a>
+      <a class="mobile-nav-link" href="/tools/">All Tools (50)</a>
+      <a class="mobile-nav-link" href="/blog/">Educational Blog</a>
+      <div class="mobile-nav-section-label">Categories</div>
+      <a class="mobile-nav-link" href="/category/developer-tools">Developer Tools</a><a class="mobile-nav-link" href="/category/text-tools">Text Tools</a><a class="mobile-nav-link" href="/category/image-tools">Image Tools</a><a class="mobile-nav-link" href="/category/web-seo-tools">Web & SEO Tools</a><a class="mobile-nav-link" href="/category/security-tools">Security & Privacy Tools</a><a class="mobile-nav-link" href="/category/productivity-tools">Productivity Tools</a>
+      <div class="mobile-nav-section-label">Company</div>
+      <a class="mobile-nav-link" href="/about">About Us</a>
+      <a class="mobile-nav-link" href="/contact">Contact</a>
+      <a class="mobile-nav-link" href="/privacy-policy">Privacy Policy</a>
+    </nav>
+  </div>
+  <div class="search-modal-backdrop" id="search-modal-backdrop" role="dialog" aria-modal="true" aria-label="Search ToolJiva">
+    <div class="search-modal">
+      <div class="search-modal-input-wrap">
+        <svg class="hero-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input class="search-modal-input" id="search-modal-input" type="search" placeholder="Search 50 tools (JSON, Base64, JWT, Regex, Password…)" autocomplete="off">
+        <span class="hero-search-kbd">Esc</span>
+      </div>
+      <div class="search-modal-list" id="search-modal-list"></div>
+    </div>
+  </div>
+  <main id="main-content">
+
+    <section class="tool-page-header">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/category/productivity-tools">Productivity Tools</a><span aria-hidden="true">/</span><span aria-current="page">Date Difference Calculator</span></nav>
+        <h1>Date Difference Calculator</h1>
+        <p class="tool-page-intro">Find the exact number of days, weeks, approximate months, and hours between any two calendar dates.</p>
+        <div class="tool-meta-bar">
+          <span class="badge badge-live">Live &amp; Tested</span>
+          <span class="badge badge-category">Productivity Tools</span>
+          <span>100% Client-Side · Zero Uploads · Free</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="tool-workspace">
+        <div class="tool-toolbar"><div class="tool-toolbar-group"><div class="seg-control" role="tablist" aria-label="Calculator Mode"><button class="seg-btn active" id="dd-tab-diff" type="button" role="tab" aria-selected="true">Date Difference</button><button class="seg-btn" id="dd-tab-add" type="button" role="tab" aria-selected="false">Add / Subtract Days</button></div><div id="dd-diff-inputs" style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;"><label for="dd-start" style="font-size:0.86rem;font-weight:600;">Start:</label><input class="tool-input" id="dd-start" type="date" style="width:auto;padding:5px 10px;"><label for="dd-end" style="font-size:0.86rem;font-weight:600;">End:</label><input class="tool-input" id="dd-end" type="date" style="width:auto;padding:5px 10px;"></div><div id="dd-add-inputs" style="display:none;align-items:center;gap:8px;flex-wrap:wrap;"><label for="dd-base" style="font-size:0.86rem;font-weight:600;">Base:</label><input class="tool-input" id="dd-base" type="date" style="width:auto;padding:5px 10px;"><select class="tool-select" id="dd-op" aria-label="Add or subtract" style="width:auto;padding:5px 10px;"><option value="add">+ Add</option><option value="sub">- Subtract</option></select><input class="tool-input" id="dd-offset" type="number" min="0" max="36500" value="30" aria-label="Number of units" style="width:82px;padding:5px 8px;"><select class="tool-select" id="dd-unit" aria-label="Offset unit" style="width:auto;padding:5px 10px;"><option value="days">Calendar Days</option><option value="weeks">Weeks</option><option value="biz">Business Days (M–F)</option></select></div><button class="btn btn-primary btn-sm" id="btn-calc" type="button">Calculate</button></div></div><div class="tool-body"><div class="tool-stats-grid" id="dd-out"></div><div class="tool-status" id="tool-status" role="status"></div></div>
+      </div>
+
+      <div class="ad-slot" data-ad-slot="afterTool" aria-label="Advertisement placeholder">
+  <span class="ad-slot-label">Advertisement Placeholder</span>
+  <span>AdSense placeholder — disabled until publisher approval. Never placed inside tool inputs.</span>
+</div>
+
+      <article class="prose" style="padding:var(--space-6) 0 var(--space-16);">
+        <div class="quick-answer-box">
+          <strong>Quick Answer</strong>
+          <p>A Date Difference Calculator subtracts two UTC calendar dates to compute the exact elapsed days, weeks, approximate months, and total hours without daylight-saving off-by-one bugs.</p>
+        </div>
+
+        <h2>What Is the Date Difference Calculator?</h2>
+        <p>Manual calendar counting frequently introduces leap-year or DST off-by-one mistakes. Computing directly in UTC midnight ensures consistent day counts.</p>
+
+        <h2>How to Use This Tool</h2>
+        <ol><li>Select a start date and an end date.</li><li>Review exact total days, weeks, approximate months, and hours.</li></ol>
+
+        <h2>How Does It Work?</h2>
+        <p>Both dates are anchored to UTC midnight (<code>T00:00:00Z</code>) and divided by 86,400,000 ms/day.</p>
+
+        <h2>Practical Example</h2>
+        <p><strong>Input:</strong></p>
+        <pre><code>2026-01-01 to 2026-12-31</code></pre>
+        <p><strong>Output:</strong></p>
+        <pre><code>364 days · 52.0 weeks · 8,736 hours</code></pre>
+
+        <h2>Common Problems and Solutions</h2>
+        <ul><li><strong>Inclusive vs exclusive day count:</strong> Difference returns elapsed days between dates (e.g., Jan 1 to Jan 2 = 1 day).</li></ul>
+
+        <h2>Practical Use Cases</h2>
+        <ul><li>Planning project milestones and sprints.</li><li>Counting days until a launch or deadline.</li><li>Checking contract duration windows.</li></ul>
+
+        <!-- tooljiva-enriched-v2 -->
+<h2>Features and Capabilities</h2>
+        <ul>
+          <li><strong>Exact Date Difference &amp; Add/Subtract Modes:</strong> Measure elapsed days, weeks, hours, Mon–Fri business days, and exact Gregorian calendar breakdown (years, months, days), or switch to <strong>Add / Subtract Days</strong> to project future or past deadlines.</li>
+          <li><strong>O(1) Business-Day &amp; Leap-Year Math:</strong> Computes weekdays across multi-decade ranges instantaneously in UTC midnight so Daylight Saving Time transitions never introduce 23-hour off-by-one errors.</li>
+        </ul>
+
+        <h2>Additional Practical Examples</h2>
+        <p><strong>Example 2 — Projecting a Deadline 10 Business Days Ahead:</strong></p>
+        <pre><code>Mode:   Add / Subtract Days
+Base:   2026-01-02 (Friday) + 10 Business Days (M–F)
+Result: 2026-01-16 (Friday) · 14 calendar days shifted</code></pre>
+
+        <h2>Tips and Best Practices</h2>
+        <ul>
+          <li><strong>Clarify inclusive vs. exclusive counting in contracts:</strong> Elapsed difference counts nights/intervals between dates (Jan 1 to Jan 2 = 1 day); add 1 if your billing or leave policy counts both start and end dates inclusively.</li>
+          <li><strong>Account for regional public holidays separately:</strong> Business Days (M–F) counts Monday–Friday weekdays cleanly without assuming country-specific bank holidays.</li>
+        </ul>
+
+        <h2>Calculation Modes</h2>
+        <div class="data-table-wrap"><table class="data-table"><thead><tr><th>Mode</th><th>Outputs</th><th>Best For</th></tr></thead><tbody>
+        <tr><td><strong>Date Difference</strong></td><td>Days, M–F Business Days, Weeks, Hours, Y/M/D span</td><td>Age/tenure math, sprint durations, SLA checks</td></tr>
+        <tr><td><strong>Add / Subtract Days</strong></td><td>Target ISO date, Weekday, Calendar span</td><td>Invoice due dates, shipping ETAs, 90-day renewals</td></tr>
+        </tbody></table></div>
+
+        <!-- tooljiva-enriched-v3 -->
+        <h2>Technical Implementation &amp; Limitations</h2>
+        <p>Under the hood, this utility runs on Calendar-aware UTC date arithmetic that accounts for leap years and varying month lengths (28–31 days), plus optional business-day (Mon–Fri) counting. Because execution happens 100% locally in your browser's JavaScript runtime, response times are instantaneous with zero network latency.</p>
+        <ul>
+          <li><strong>Key Technical Limitation:</strong> Business-day counts exclude Saturdays and Sundays uniformly and do not automatically subtract country-specific public holidays.</li>
+          <li><strong>Edge-Case Handling:</strong> Handles reversed start/end dates, leap-day (Feb 29) spans, and multi-decade intervals cleanly.</li>
+        </ul>
+
+        <h2>Practical Workflow &amp; Pro Tip</h2>
+        <p>Compare calendar days vs. weekdays when estimating project sprints, SLA deadlines, or billing cycles. Use the <strong>Copy</strong>, <strong>Download</strong>, and <strong>Reset</strong> toolbar actions—or press <code>Expand</code> for a wider workspace—whenever you are working with multi-line inputs or larger files.</p>
+
+        <h2>Privacy and Security</h2>
+        <p>All processing for the Date Difference Calculator runs strictly inside your web browser using native JavaScript and Web APIs. ToolJiva does not transmit, log, or store your input data on any external server.</p>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list" style="margin:var(--space-4) 0 var(--space-8);"><details class="faq-item"><summary>Does it account for leap years?</summary><div class="faq-answer">Yes, JavaScript's UTC calendar handles leap years automatically.<details class="faq-item"><summary>How do I add or subtract business days from a start date?</summary><div class="faq-answer">Click the <strong>Add / Subtract Days</strong> tab in the toolbar, choose <strong>+ Add</strong> or <strong>- Subtract</strong>, select <strong>Business Days (M–F)</strong>, and click <strong>Calculate</strong>.</div></details><details class="faq-item"><summary>Why does Business Days exclude Saturdays and Sundays only?</summary><div class="faq-answer">Public holidays vary by country and region; counting standard Monday–Friday weekdays gives a consistent baseline everywhere.</div></details><details class="faq-item"><summary>Does it handle leap years like February 29?</summary><div class="faq-answer">Yes. Native UTC Gregorian calendar arithmetic handles 29-day Februarys and 366-day leap years accurately.</div></details></div></details><details class="faq-item"><summary>Why compute in UTC?</summary><div class="faq-answer">To avoid 23-hour or 25-hour daylight saving shifts.</div></details><details class="faq-item"><summary>Does order matter?</summary><div class="faq-answer">No, we compute the absolute difference.</div></details><details class="faq-item"><summary>Is my input private?</summary><div class="faq-answer">Yes, calculated locally in your browser.</div></details><details class="faq-item"><summary>Need Unix epoch conversion?</summary><div class="faq-answer">Use our Timestamp Converter.</div></details></div>
+
+        <h2>Related Tools</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:var(--space-6);"><a class="chip" href="/tools/timestamp-converter">Timestamp Converter</a><a class="chip" href="/tools/file-size-converter">File Size Converter</a><a class="chip" href="/tools/csv-viewer">CSV Viewer</a></div>
+
+        <h2>Further Reading</h2>
+        <ul><li><a href="/blog/how-to-format-json-online">How to Format JSON Online Safely</a></li></ul>
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-logo" href="/">
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+            <span>ToolJiva</span>
+          </a>
+          <p>Fast, free, privacy-first online tools for developers, writers, SEO specialists, and everyday tasks. Processing happens locally inside your browser.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="/category/developer-tools">Developer Tools</a></li>
+            <li><a href="/category/text-tools">Text Tools</a></li>
+            <li><a href="/category/image-tools">Image Tools</a></li>
+            <li><a href="/category/web-seo-tools">Web &amp; SEO Tools</a></li>
+            <li><a href="/category/security-tools">Security Tools</a></li>
+            <li><a href="/category/productivity-tools">Productivity Tools</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Popular Tools</h4>
+          <ul>
+            <li><a href="/tools/json-formatter">JSON Formatter</a></li>
+            <li><a href="/tools/jwt-decoder">JWT Decoder</a></li>
+            <li><a href="/tools/base64-encoder">Base64 Encoder</a></li>
+            <li><a href="/tools/regex-tester">Regex Tester</a></li>
+            <li><a href="/tools/password-generator">Password Generator</a></li>
+            <li><a href="/tools/meta-tag-generator">Meta Tag Generator</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="/tools/">All Tools Directory</a></li>
+            <li><a href="/blog/">Educational Blog</a></li>
+            <li><a href="/blog/how-to-format-json-online">Format JSON Guide</a></li>
+            <li><a href="/blog/json-formatter-vs-json-minifier">Formatter vs Minifier</a></li>
+            <li><a href="/blog/how-to-decode-jwt-tokens">JWT Decoding Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Trust &amp; Legal</h4>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+            <li><a href="/editorial-guidelines">Editorial Guidelines</a></li>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms &amp; Conditions</a></li>
+            <li><a href="/disclaimer">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-current-year>2026</span> ToolJiva. All rights reserved.</span>
+        <span>Built with pure HTML5, CSS3 &amp; Vanilla JavaScript · Client-side privacy by default.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/tools-data.js"></script>
+  <script src="/assets/js/theme.js"></script>
+  <script src="/assets/js/favorites.js"></script>
+  <script src="/assets/js/analytics.js"></script>
+  <script src="/assets/js/ads-config.js"></script>
+  <script src="/assets/js/search.js"></script>
+  <script src="/assets/js/app.js"></script>
+  <script src="/assets/js/tools/date-difference-calculator.js"></script>
+  <script src="/assets/js/tool-ui.js"></script>
+</body>
+</html>

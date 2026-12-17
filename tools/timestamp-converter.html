@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unix Timestamp Converter | ToolJiva</title>
+  <meta name="description" content="Convert Unix epoch timestamps (seconds or milliseconds) to UTC, ISO 8601, and local time, or convert dates back to Unix timestamps.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tooljiva.com/tools/timestamp-converter">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ToolJiva">
+  <meta property="og:title" content="Unix Timestamp Converter | ToolJiva">
+  <meta property="og:description" content="Convert Unix epoch timestamps (seconds or milliseconds) to UTC, ISO 8601, and local time, or convert dates back to Unix timestamps.">
+  <meta property="og:url" content="https://tooljiva.com/tools/timestamp-converter">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Unix Timestamp Converter | ToolJiva">
+  <meta name="twitter:description" content="Convert Unix epoch timestamps (seconds or milliseconds) to UTC, ISO 8601, and local time, or convert dates back to Unix timestamps.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/themes.css">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <script>(function(){try{var t=localStorage.getItem('tooljiva-theme');if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)t='dark';document.documentElement.setAttribute('data-theme',t||'light');}catch(e){}})();</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Timestamp Converter", "url": "https://tooljiva.com/tools/timestamp-converter", "applicationCategory": "UtilityApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Convert Unix epoch timestamps (seconds or milliseconds) to UTC, ISO 8601, and local time, or convert dates back to Unix timestamps."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tooljiva.com/"}, {"@type": "ListItem", "position": 2, "name": "Productivity Tools", "item": "https://tooljiva.com/category/productivity-tools"}, {"@type": "ListItem", "position": 3, "name": "Timestamp Converter", "item": "https://tooljiva.com/tools/timestamp-converter"}]}</script>
+
+  <meta property="og:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ToolJiva — 50 Free Client-Side Online Tools">
+  <meta name="twitter:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta name="author" content="ToolJiva">
+  <meta name="theme-color" content="#635BFF">
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the Unix Epoch?", "acceptedAnswer": {"@type": "Answer", "text": "January 1, 1970 at 00:00:00 UTC."}}, {"@type": "Question", "name": "Does this auto-detect seconds vs milliseconds?", "acceptedAnswer": {"@type": "Answer", "text": "Yes—10-digit timestamps are treated as seconds and 13-digit values as milliseconds."}}, {"@type": "Question", "name": "Does it use my local time zone?", "acceptedAnswer": {"@type": "Answer", "text": "Yes for the Local Time card; UTC and ISO 8601 are always shown in UTC."}}, {"@type": "Question", "name": "Can it handle negative timestamps (before 1970)?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, negative integers represent dates prior to the Unix Epoch."}}, {"@type": "Question", "name": "Is my date sent anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. Conversion runs completely locally inside your browser."}}, {"@type": "Question", "name": "How does the converter know if a number is seconds or milliseconds?", "acceptedAnswer": {"@type": "Answer", "text": "Values with absolute magnitude ≥ 10¹¹ are treated as milliseconds, ≥ 10¹⁴ as microseconds, ≥ 10¹⁷ as nanoseconds, and smaller integers as seconds."}}, {"@type": "Question", "name": "Can I convert negative Unix timestamps before 1970?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Negative integers represent dates prior to January 1, 1970 00:00:00 UTC."}}, {"@type": "Question", "name": "Can I copy individual converted formats?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Click any result card (UTC, ISO 8601, Local Time, Unix Seconds, or Milliseconds) to copy it immediately."}}]}</script>
+  <link rel="stylesheet" href="/assets/css/tool-ui.css">
+  <link rel="stylesheet" href="/assets/css/tools/timestamp-converter.css">
+</head>
+<body data-tj-kind="convert" data-tool-slug="timestamp-converter">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="/" aria-label="ToolJiva Home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+        <span>ToolJiva</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/tools/">All Tools</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">
+            Categories
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a class="dropdown-item" href="/category/developer-tools"><div><strong>Developer Tools</strong><span>Format, validate, encode, decode, and debug JSON, JWT, URLs, U…</span></div></a><a class="dropdown-item" href="/category/text-tools"><div><strong>Text Tools</strong><span>Count words and characters, convert letter casing, clean up wh…</span></div></a><a class="dropdown-item" href="/category/image-tools"><div><strong>Image Tools</strong><span>Compress, resize, crop, convert formats, encode to Base64, and…</span></div></a><a class="dropdown-item" href="/category/web-seo-tools"><div><strong>Web & SEO Tools</strong><span>Generate meta tags, robots.txt, sitemaps, Open Graph previews,…</span></div></a><a class="dropdown-item" href="/category/security-tools"><div><strong>Security & Privacy Tools</strong><span>Generate strong passwords, cryptographic hashes, random string…</span></div></a><a class="dropdown-item" href="/category/productivity-tools"><div><strong>Productivity Tools</strong><span>Convert Unix timestamps, calculate date differences, compare t…</span></div></a>
+          </div>
+        </div>
+        <a class="nav-link" href="/category/developer-tools">Developer</a>
+        <a class="nav-link" href="/category/text-tools">Text</a>
+        <a class="nav-link" href="/category/web-seo-tools">SEO</a>
+        <a class="nav-link" href="/category/security-tools">Security</a>
+        <a class="nav-link" href="/blog/">Blog</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Search tools">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+          <span class="search-label">Search</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme"></button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <nav class="mobile-nav-list">
+      <a class="mobile-nav-link" href="/">Home</a>
+      <a class="mobile-nav-link" href="/tools/">All Tools (50)</a>
+      <a class="mobile-nav-link" href="/blog/">Educational Blog</a>
+      <div class="mobile-nav-section-label">Categories</div>
+      <a class="mobile-nav-link" href="/category/developer-tools">Developer Tools</a><a class="mobile-nav-link" href="/category/text-tools">Text Tools</a><a class="mobile-nav-link" href="/category/image-tools">Image Tools</a><a class="mobile-nav-link" href="/category/web-seo-tools">Web & SEO Tools</a><a class="mobile-nav-link" href="/category/security-tools">Security & Privacy Tools</a><a class="mobile-nav-link" href="/category/productivity-tools">Productivity Tools</a>
+      <div class="mobile-nav-section-label">Company</div>
+      <a class="mobile-nav-link" href="/about">About Us</a>
+      <a class="mobile-nav-link" href="/contact">Contact</a>
+      <a class="mobile-nav-link" href="/privacy-policy">Privacy Policy</a>
+    </nav>
+  </div>
+  <div class="search-modal-backdrop" id="search-modal-backdrop" role="dialog" aria-modal="true" aria-label="Search ToolJiva">
+    <div class="search-modal">
+      <div class="search-modal-input-wrap">
+        <svg class="hero-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input class="search-modal-input" id="search-modal-input" type="search" placeholder="Search 50 tools (JSON, Base64, JWT, Regex, Password…)" autocomplete="off">
+        <span class="hero-search-kbd">Esc</span>
+      </div>
+      <div class="search-modal-list" id="search-modal-list"></div>
+    </div>
+  </div>
+  <main id="main-content">
+
+    <section class="tool-page-header">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/category/productivity-tools">Productivity Tools</a><span aria-hidden="true">/</span><span aria-current="page">Timestamp Converter</span></nav>
+        <h1>Timestamp Converter</h1>
+        <p class="tool-page-intro">Convert Unix epoch timestamps (auto-detecting seconds vs milliseconds) to readable UTC, ISO 8601, and local dates—and vice versa.</p>
+        <div class="tool-meta-bar">
+          <span class="badge badge-live">Live &amp; Tested</span>
+          <span class="badge badge-category">Productivity Tools</span>
+          <span>100% Client-Side · Zero Uploads · Free</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="tool-workspace">
+        
+        <div class="tool-toolbar">
+          <div class="tool-toolbar-group" style="font-size:0.86rem;">
+            <strong>Unix Timestamp &amp; ISO-8601 Converter</strong>
+          </div>
+        </div>
+        <div class="tool-body">
+          <div class="live-hero-banner">
+            <div>
+              <div class="panel-heading" style="margin-bottom:4px;">Live Unix Epoch Clock</div>
+              <div class="font-mono" style="font-size:1.45rem;font-weight:700;color:var(--color-text);"><span id="ts-now-sec">0</span> <span style="font-size:0.85rem;font-weight:500;color:var(--color-text-muted);">(ms: <span id="ts-now-ms">0</span>)</span></div>
+            </div>
+            <button class="btn btn-secondary btn-sm" id="btn-copy-now" type="button">Copy Current</button>
+          </div>
+          <h3 style="margin-top:0;">Epoch Timestamp → Human Date</h3>
+          <div class="control-row">
+            <input class="tool-input mono" id="ts-input" type="text" aria-label="Unix timestamp or ISO date" placeholder="e.g. 1765865600 or 1765865600000" style="max-width:300px;">
+            <button class="btn btn-primary btn-sm" id="btn-convert-ts" type="button">Convert</button>
+            <button class="btn btn-secondary btn-sm" id="btn-use-now" type="button">Use Current Time</button>
+          </div>
+          <div class="chip-bar" style="margin:8px 0 var(--space-3);">
+            <span style="font-size:0.78rem;font-weight:600;color:var(--color-text-secondary);">Quick Offset:</span>
+            <button class="chip-btn" type="button" data-ts-offset="-604800">-7d</button>
+            <button class="chip-btn" type="button" data-ts-offset="-86400">-24h</button>
+            <button class="chip-btn" type="button" data-ts-offset="3600">+1h</button>
+            <button class="chip-btn" type="button" data-ts-offset="86400">+24h</button>
+            <button class="chip-btn" type="button" data-ts-offset="604800">+7d</button>
+            <button class="chip-btn" type="button" data-ts-offset="midnight">Today 00:00 UTC</button>
+          </div>
+          <div class="tool-stats-grid" id="ts-out" style="margin-bottom:var(--space-6);"></div>
+
+          <h3>Human Date → Epoch Timestamp</h3>
+          <div class="control-row">
+            <input class="tool-input" id="dt-input" type="datetime-local" aria-label="Local date and time" style="max-width:280px;">
+          </div>
+          <div class="tool-stats-grid" id="dt-out" style="grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:var(--space-6);"></div>
+          <h3>Batch Timestamp Converter (One Epoch per Line)</h3>
+          <div class="control-row" style="align-items:flex-start;">
+            <textarea class="tool-textarea mono" id="ts-batch-input" rows="3" placeholder="1765865600&#10;1735689600000&#10;2026-12-17T00:00:00Z" style="min-height:86px;flex:1;"></textarea>
+            <button class="btn btn-secondary btn-sm" id="btn-batch-ts" type="button">Convert Batch</button>
+          </div>
+          <pre class="tool-output-box" id="ts-batch-out" style="min-height:76px;margin-top:var(--space-3);" aria-live="polite"></pre>
+          <div class="tool-status" id="tool-status" role="status"></div>
+        </div>
+      </div>
+
+      <div class="ad-slot" data-ad-slot="afterTool" aria-label="Advertisement placeholder">
+  <span class="ad-slot-label">Advertisement Placeholder</span>
+  <span>AdSense placeholder — disabled until publisher approval. Never placed inside tool inputs.</span>
+</div>
+
+      <article class="prose" style="padding:var(--space-6) 0 var(--space-16);">
+        <div class="quick-answer-box">
+          <strong>Quick Answer</strong>
+          <p>A Unix timestamp counts the seconds (or milliseconds) elapsed since January 1, 1970 00:00:00 UTC (the Unix Epoch). Computers use it to store timestamps unambiguously across time zones.</p>
+        </div>
+
+        <h2>What Is the Timestamp Converter?</h2>
+        <p>APIs, databases, JWT <code>exp</code> claims, and server logs frequently store dates as raw integers. This converter translates them immediately into UTC, ISO 8601, and your local browser time zone.</p>
+
+        <h2>How to Use This Tool</h2>
+        <ol><li>Paste a Unix timestamp (10-digit seconds or 13-digit milliseconds) and click <strong>Convert</strong>.</li><li>Or pick any local date/time below to get its Unix seconds, milliseconds, and UTC ISO string.</li></ol>
+
+        <h2>How Does It Work?</h2>
+        <p>Timestamps with absolute magnitude ≥ 100 billion are detected automatically as milliseconds; smaller values are multiplied by 1,000 before constructing a native JavaScript <code>Date</code>.</p>
+
+        <h2>Practical Example</h2>
+        <p><strong>Input:</strong></p>
+        <pre><code>1765865600</code></pre>
+        <p><strong>Output:</strong></p>
+        <pre><code>UTC: Tue, 16 Dec 2025 06:13:20 GMT (seconds auto-detected)</code></pre>
+
+        <h2>Common Problems and Solutions</h2>
+        <ul><li><strong>Mixing seconds and milliseconds:</strong> JavaScript uses milliseconds while Unix/JWT/Python often use seconds. Auto-detection prevents year-1970 surprises.</li></ul>
+
+        <h2>Practical Use Cases</h2>
+        <ul><li>Checking JWT <code>iat</code> and <code>exp</code> claims.</li><li>Inspecting database <code>created_at</code> columns.</li><li>Debugging webhook and log timestamps.</li></ul>
+
+        <!-- tooljiva-enriched-v2 -->
+<h2>Features and Capabilities</h2>
+        <ul>
+          <li><strong>4-Scale Epoch Auto-Detection:</strong> Automatically distinguishes Unix seconds (10 digits), milliseconds (13 digits), microseconds (16 digits), and nanoseconds (19 digits), plus parses ISO 8601 date strings.</li>
+          <li><strong>Quick Relative Offset Chips &amp; Click-to-Copy Cards:</strong> Shift timestamps by <code>-7d</code>, <code>-24h</code>, <code>+1h</code>, <code>+24h</code>, <code>+7d</code>, or jump to <code>Today 00:00 UTC</code>, and click any output card to copy UTC, ISO 8601, Local, Seconds, or Milliseconds.</li>
+        </ul>
+
+        <h2>Additional Practical Examples</h2>
+        <p><strong>Example 2 — Converting Microseconds vs. Milliseconds from Database Logs:</strong></p>
+        <pre><code>Input (ms): 1765865600000 → Scale: Milliseconds (ms) · 2025-12-16T06:13:20.000Z
+Input (µs): 1765865600000000 → Scale: Microseconds (µs) · 2025-12-16T06:13:20.000Z</code></pre>
+
+        <h2>Tips and Best Practices</h2>
+        <ul>
+          <li><strong>Always store timestamps in UTC or epoch integers:</strong> Saving local wall-clock strings without timezone offsets causes ambiguous bugs during Daylight Saving Time fall-back hours.</li>
+          <li><strong>Check JWT <code>exp</code> claims in seconds:</strong> JSON Web Tokens (RFC 7519) specify <code>iat</code>, <code>nbf</code>, and <code>exp</code> in Unix seconds, whereas JavaScript <code>Date.now()</code> returns milliseconds.</li>
+        </ul>
+
+        <h2>Epoch Precision Scales</h2>
+        <div class="data-table-wrap"><table class="data-table"><thead><tr><th>Unit</th><th>Typical Digits (2025–2026)</th><th>Common System</th></tr></thead><tbody>
+        <tr><td><strong>Seconds (s)</strong></td><td>10 digits</td><td>Unix, JWT, Python <code>time.time()</code>, SQL</td></tr>
+        <tr><td><strong>Milliseconds (ms)</strong></td><td>13 digits</td><td>JavaScript <code>Date.now()</code>, Java, JSON APIs</td></tr>
+        <tr><td><strong>Microseconds (µs) / ns</strong></td><td>16 / 19 digits</td><td>Go, Rust, PostgreSQL, tracing logs</td></tr>
+        </tbody></table></div>
+
+        <!-- tooljiva-enriched-v3 -->
+        <h2>Technical Implementation &amp; Limitations</h2>
+        <p>Under the hood, this utility runs on Bidirectional Unix epoch converter supporting seconds (10-digit) and milliseconds (13-digit), ISO 8601 output, relative time, live clock, and multi-line batch conversion. Because execution happens 100% locally in your browser's JavaScript runtime, response times are instantaneous with zero network latency.</p>
+        <ul>
+          <li><strong>Key Technical Limitation:</strong> Automatic second-vs-millisecond detection treats magnitudes ≥ 10¹² as milliseconds; timestamps from the year 1970–2001 in milliseconds may need explicit unit selection.</li>
+          <li><strong>Edge-Case Handling:</strong> Handles negative pre-1970 timestamps, fractional seconds, ISO strings with offsets, and invalid lines cleanly in Batch mode.</li>
+        </ul>
+
+        <h2>Practical Workflow &amp; Pro Tip</h2>
+        <p>Use Batch Convert when translating dozens of JWT <code>exp</code>/<code>iat</code> claims or log timestamps at once. Use the <strong>Copy</strong>, <strong>Download</strong>, and <strong>Reset</strong> toolbar actions—or press <code>Expand</code> for a wider workspace—whenever you are working with multi-line inputs or larger files.</p>
+
+        <h2>Privacy and Security</h2>
+        <p>All processing for the Timestamp Converter runs strictly inside your web browser using native JavaScript and Web APIs. ToolJiva does not transmit, log, or store your input data on any external server.</p>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list" style="margin:var(--space-4) 0 var(--space-8);"><details class="faq-item"><summary>What is the Unix Epoch?</summary><div class="faq-answer">January 1, 1970 at 00:00:00 UTC.<details class="faq-item"><summary>How does the converter know if a number is seconds or milliseconds?</summary><div class="faq-answer">Values with absolute magnitude ≥ 10¹¹ are treated as milliseconds, ≥ 10¹⁴ as microseconds, ≥ 10¹⁷ as nanoseconds, and smaller integers as seconds.</div></details><details class="faq-item"><summary>Can I convert negative Unix timestamps before 1970?</summary><div class="faq-answer">Yes. Negative integers represent dates prior to January 1, 1970 00:00:00 UTC.</div></details><details class="faq-item"><summary>Can I copy individual converted formats?</summary><div class="faq-answer">Yes. Click any result card (UTC, ISO 8601, Local Time, Unix Seconds, or Milliseconds) to copy it immediately.</div></details></div></details><details class="faq-item"><summary>Does this auto-detect seconds vs milliseconds?</summary><div class="faq-answer">Yes—10-digit timestamps are treated as seconds and 13-digit values as milliseconds.</div></details><details class="faq-item"><summary>Does it use my local time zone?</summary><div class="faq-answer">Yes for the Local Time card; UTC and ISO 8601 are always shown in UTC.</div></details><details class="faq-item"><summary>Can it handle negative timestamps (before 1970)?</summary><div class="faq-answer">Yes, negative integers represent dates prior to the Unix Epoch.</div></details><details class="faq-item"><summary>Is my date sent anywhere?</summary><div class="faq-answer">No. Conversion runs completely locally inside your browser.</div></details></div>
+
+        <h2>Related Tools</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:var(--space-6);"><a class="chip" href="/tools/jwt-decoder">JWT Decoder</a><a class="chip" href="/tools/json-formatter">JSON Formatter &amp; Validator</a><a class="chip" href="/tools/uuid-generator">UUID Generator</a></div>
+
+        <h2>Further Reading</h2>
+        <ul><li><a href="/blog/how-to-decode-jwt-tokens">How to Decode JWT Tokens Safely</a></li></ul>
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-logo" href="/">
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+            <span>ToolJiva</span>
+          </a>
+          <p>Fast, free, privacy-first online tools for developers, writers, SEO specialists, and everyday tasks. Processing happens locally inside your browser.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="/category/developer-tools">Developer Tools</a></li>
+            <li><a href="/category/text-tools">Text Tools</a></li>
+            <li><a href="/category/image-tools">Image Tools</a></li>
+            <li><a href="/category/web-seo-tools">Web &amp; SEO Tools</a></li>
+            <li><a href="/category/security-tools">Security Tools</a></li>
+            <li><a href="/category/productivity-tools">Productivity Tools</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Popular Tools</h4>
+          <ul>
+            <li><a href="/tools/json-formatter">JSON Formatter</a></li>
+            <li><a href="/tools/jwt-decoder">JWT Decoder</a></li>
+            <li><a href="/tools/base64-encoder">Base64 Encoder</a></li>
+            <li><a href="/tools/regex-tester">Regex Tester</a></li>
+            <li><a href="/tools/password-generator">Password Generator</a></li>
+            <li><a href="/tools/meta-tag-generator">Meta Tag Generator</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="/tools/">All Tools Directory</a></li>
+            <li><a href="/blog/">Educational Blog</a></li>
+            <li><a href="/blog/how-to-format-json-online">Format JSON Guide</a></li>
+            <li><a href="/blog/json-formatter-vs-json-minifier">Formatter vs Minifier</a></li>
+            <li><a href="/blog/how-to-decode-jwt-tokens">JWT Decoding Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Trust &amp; Legal</h4>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+            <li><a href="/editorial-guidelines">Editorial Guidelines</a></li>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms &amp; Conditions</a></li>
+            <li><a href="/disclaimer">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-current-year>2026</span> ToolJiva. All rights reserved.</span>
+        <span>Built with pure HTML5, CSS3 &amp; Vanilla JavaScript · Client-side privacy by default.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/tools-data.js"></script>
+  <script src="/assets/js/theme.js"></script>
+  <script src="/assets/js/favorites.js"></script>
+  <script src="/assets/js/analytics.js"></script>
+  <script src="/assets/js/ads-config.js"></script>
+  <script src="/assets/js/search.js"></script>
+  <script src="/assets/js/app.js"></script>
+  <script src="/assets/js/tools/timestamp-converter.js"></script>
+  <script src="/assets/js/tool-ui.js"></script>
+</body>
+</html>

@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Compressor Online | ToolJiva</title>
+  <meta name="description" content="Compress and resize JPEG, PNG, and WebP images directly in your browser using HTML5 Canvas. Zero server uploads and instant preview.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tooljiva.com/tools/image-compressor">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ToolJiva">
+  <meta property="og:title" content="Image Compressor Online | ToolJiva">
+  <meta property="og:description" content="Compress and resize JPEG, PNG, and WebP images directly in your browser using HTML5 Canvas. Zero server uploads and instant preview.">
+  <meta property="og:url" content="https://tooljiva.com/tools/image-compressor">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Image Compressor Online | ToolJiva">
+  <meta name="twitter:description" content="Compress and resize JPEG, PNG, and WebP images directly in your browser using HTML5 Canvas. Zero server uploads and instant preview.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/themes.css">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <script>(function(){try{var t=localStorage.getItem('tooljiva-theme');if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)t='dark';document.documentElement.setAttribute('data-theme',t||'light');}catch(e){}})();</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Image Compressor", "url": "https://tooljiva.com/tools/image-compressor", "applicationCategory": "UtilityApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Compress and resize JPEG, PNG, and WebP images directly in your browser using HTML5 Canvas. Zero server uploads and instant preview."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tooljiva.com/"}, {"@type": "ListItem", "position": 2, "name": "Image Tools", "item": "https://tooljiva.com/category/image-tools"}, {"@type": "ListItem", "position": 3, "name": "Image Compressor", "item": "https://tooljiva.com/tools/image-compressor"}]}</script>
+
+  <meta property="og:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ToolJiva — 50 Free Client-Side Online Tools">
+  <meta name="twitter:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta name="author" content="ToolJiva">
+  <meta name="theme-color" content="#635BFF">
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Are my images uploaded to any server?", "acceptedAnswer": {"@type": "Answer", "text": "No. Compression happens entirely on your device using HTML5 Canvas."}}, {"@type": "Question", "name": "Which format is best for websites?", "acceptedAnswer": {"@type": "Answer", "text": "WebP provides excellent compression and supports transparency across all modern browsers."}}, {"@type": "Question", "name": "Why didn't the PNG get smaller?", "acceptedAnswer": {"@type": "Answer", "text": "PNG ignores lossy quality settings. Use WebP or JPEG, or enter a smaller max width."}}, {"@type": "Question", "name": "Does this preserve EXIF metadata?", "acceptedAnswer": {"@type": "Answer", "text": "Re-encoding via Canvas strips EXIF metadata such as GPS coordinates, which also improves privacy."}}, {"@type": "Question", "name": "What quality setting is recommended?", "acceptedAnswer": {"@type": "Answer", "text": "75% to 85% usually balances sharp visuals with small file sizes."}}, {"@type": "Question", "name": "How does the Split Slider preview work?", "acceptedAnswer": {"@type": "Answer", "text": "Click Split Slider in the toolbar after loading an image, then drag the range slider left and right to compare the Original and Compressed images directly on top of each other."}}, {"@type": "Question", "name": "How does Fit KB find the exact quality?", "acceptedAnswer": {"@type": "Answer", "text": "It runs a 7-step binary search across Canvas quality levels (10%–100%) locally in your browser to pick the sharpest quality under your target kilobyte cap."}}, {"@type": "Question", "name": "Can I test the compressor without uploading my own photo?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Click Try Sample in the toolbar to generate a local 960×600 sample banner immediately."}}]}</script>
+  <link rel="stylesheet" href="/assets/css/tool-ui.css">
+  <link rel="stylesheet" href="/assets/css/tools/image-compressor.css">
+</head>
+<body data-tj-kind="image" data-tool-slug="image-compressor">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="/" aria-label="ToolJiva Home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+        <span>ToolJiva</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/tools/">All Tools</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">
+            Categories
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a class="dropdown-item" href="/category/developer-tools"><div><strong>Developer Tools</strong><span>Format, validate, encode, decode, and debug JSON, JWT, URLs, U…</span></div></a><a class="dropdown-item" href="/category/text-tools"><div><strong>Text Tools</strong><span>Count words and characters, convert letter casing, clean up wh…</span></div></a><a class="dropdown-item" href="/category/image-tools"><div><strong>Image Tools</strong><span>Compress, resize, crop, convert formats, encode to Base64, and…</span></div></a><a class="dropdown-item" href="/category/web-seo-tools"><div><strong>Web & SEO Tools</strong><span>Generate meta tags, robots.txt, sitemaps, Open Graph previews,…</span></div></a><a class="dropdown-item" href="/category/security-tools"><div><strong>Security & Privacy Tools</strong><span>Generate strong passwords, cryptographic hashes, random string…</span></div></a><a class="dropdown-item" href="/category/productivity-tools"><div><strong>Productivity Tools</strong><span>Convert Unix timestamps, calculate date differences, compare t…</span></div></a>
+          </div>
+        </div>
+        <a class="nav-link" href="/category/developer-tools">Developer</a>
+        <a class="nav-link" href="/category/text-tools">Text</a>
+        <a class="nav-link" href="/category/web-seo-tools">SEO</a>
+        <a class="nav-link" href="/category/security-tools">Security</a>
+        <a class="nav-link" href="/blog/">Blog</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Search tools">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+          <span class="search-label">Search</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme"></button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <nav class="mobile-nav-list">
+      <a class="mobile-nav-link" href="/">Home</a>
+      <a class="mobile-nav-link" href="/tools/">All Tools (50)</a>
+      <a class="mobile-nav-link" href="/blog/">Educational Blog</a>
+      <div class="mobile-nav-section-label">Categories</div>
+      <a class="mobile-nav-link" href="/category/developer-tools">Developer Tools</a><a class="mobile-nav-link" href="/category/text-tools">Text Tools</a><a class="mobile-nav-link" href="/category/image-tools">Image Tools</a><a class="mobile-nav-link" href="/category/web-seo-tools">Web & SEO Tools</a><a class="mobile-nav-link" href="/category/security-tools">Security & Privacy Tools</a><a class="mobile-nav-link" href="/category/productivity-tools">Productivity Tools</a>
+      <div class="mobile-nav-section-label">Company</div>
+      <a class="mobile-nav-link" href="/about">About Us</a>
+      <a class="mobile-nav-link" href="/contact">Contact</a>
+      <a class="mobile-nav-link" href="/privacy-policy">Privacy Policy</a>
+    </nav>
+  </div>
+  <div class="search-modal-backdrop" id="search-modal-backdrop" role="dialog" aria-modal="true" aria-label="Search ToolJiva">
+    <div class="search-modal">
+      <div class="search-modal-input-wrap">
+        <svg class="hero-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input class="search-modal-input" id="search-modal-input" type="search" placeholder="Search 50 tools (JSON, Base64, JWT, Regex, Password…)" autocomplete="off">
+        <span class="hero-search-kbd">Esc</span>
+      </div>
+      <div class="search-modal-list" id="search-modal-list"></div>
+    </div>
+  </div>
+  <main id="main-content">
+
+    <section class="tool-page-header">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/category/image-tools">Image Tools</a><span aria-hidden="true">/</span><span aria-current="page">Image Compressor</span></nav>
+        <h1>Image Compressor</h1>
+        <p class="tool-page-intro">Shrink JPEG, PNG, and WebP images directly inside your browser using HTML5 Canvas quality and max-width controls — zero uploads.</p>
+        <div class="tool-meta-bar">
+          <span class="badge badge-live">Live &amp; Tested</span>
+          <span class="badge badge-category">Image Tools</span>
+          <span>100% Client-Side · Zero Uploads · Free</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="tool-workspace">
+        
+        <div class="tool-toolbar">
+          <div class="tool-toolbar-group">
+            <input type="file" id="ic-file" accept="image/*" multiple aria-label="Upload one or more images to compress" style="font-size:0.84rem;max-width:210px;">
+            <button class="btn btn-secondary btn-sm" id="btn-sample-img" type="button">Try Sample</button>
+            <select class="tool-select" id="ic-format" aria-label="Output format" style="width:auto;padding:5px 10px;font-size:0.84rem;">
+              <option value="image/webp">WebP (smallest)</option>
+              <option value="image/jpeg">JPEG</option>
+              <option value="image/png">PNG (lossless)</option>
+            </select>
+            <input class="tool-input" id="ic-maxwidth" type="number" min="0" placeholder="Max width px" aria-label="Max width in pixels" style="width:120px;padding:5px 10px;font-size:0.84rem;">
+            <input class="tool-input" id="ic-target-kb" type="number" min="5" max="20000" placeholder="Target KB" aria-label="Optional target max size in KB" style="width:105px;padding:5px 10px;font-size:0.84rem;">
+            <button class="btn btn-secondary btn-sm" id="btn-fit-size" type="button" title="Automatically binary-search quality to fit under target KB">Fit KB</button>
+          </div>
+          <div class="tool-toolbar-group">
+            <div class="seg-control" role="tablist" aria-label="Preview comparison mode">
+              <button class="seg-btn active" id="ic-view-side" type="button" role="tab" aria-selected="true">Side-by-Side</button>
+              <button class="seg-btn" id="ic-view-split" type="button" role="tab" aria-selected="false">Split Slider</button>
+            </div>
+            <button class="btn btn-primary btn-sm" id="btn-download" type="button" disabled>Download Compressed</button>
+          </div>
+        </div>
+        <div class="tool-body">
+          <div class="upload-dropzone" data-drop-trigger="ic-file" role="button" tabindex="0" aria-label="Drop images here or click to browse">
+            <span class="upload-dropzone-title">Drop images here or click to browse</span>
+            <span class="upload-dropzone-hint">Supports PNG, JPEG, WebP · Single or multi-file batch compression · 100% local</span>
+          </div>
+          <div class="control-row settings-panel" style="flex-direction:column;align-items:stretch;">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+              <label class="tool-label" for="ic-quality" style="margin:0;"><span>Compression Quality (for WebP / JPEG)</span></label>
+              <div style="display:inline-flex;align-items:center;gap:6px;">
+                <button class="chip-btn" type="button" data-q-preset="45">Compact (45%)</button>
+                <button class="chip-btn" type="button" data-q-preset="75">Balanced (75%)</button>
+                <button class="chip-btn" type="button" data-q-preset="90">High (90%)</button>
+                <strong id="ic-quality-val" style="margin-left:6px;">80%</strong>
+              </div>
+            </div>
+            <input id="ic-quality" type="range" min="10" max="100" value="80" style="accent-color:var(--color-primary);">
+          </div>
+          <div id="ic-format-compare" class="compare-grid-cards" style="margin-bottom:var(--space-3);"></div>
+          <div class="savings-bar-wrap" style="margin-bottom:var(--space-4);" aria-label="Image size savings bar"><div class="savings-bar-fill" id="ic-savings-bar" style="width:0%;"></div></div>
+          <div class="tool-stats-grid" id="ic-stats" style="margin-bottom:var(--space-4);"></div>
+          <div class="sub-panel" id="ic-batch-wrap" style="display:none;margin-bottom:var(--space-4);">
+            <div class="tool-label" style="margin-bottom:8px;">
+              <span>Batch Queue (<span id="ic-batch-count">0</span> files)</span>
+              <span style="display:inline-flex;gap:6px;">
+                <button class="btn btn-primary btn-sm" id="btn-ic-dl-all" type="button">Download All</button>
+                <button class="btn btn-danger-ghost btn-sm" id="btn-ic-clear-q" type="button">Clear Queue</button>
+              </span>
+            </div>
+            <div id="ic-batch-list" style="display:flex;flex-direction:column;gap:8px;"></div>
+          </div>
+          <div id="ic-split-panel" style="display:none;margin-bottom:var(--space-4);">
+            <div class="split-compare-wrap" id="ic-split-wrap">
+              <img id="ic-split-comp" alt="Compressed image comparison">
+              <div class="split-compare-overlay" id="ic-split-overlay" style="width:50%;">
+                <img id="ic-split-orig" alt="Original image comparison">
+              </div>
+              <div class="split-compare-divider" id="ic-split-divider" style="left:50%;"></div>
+              <span class="split-compare-tag" style="left:10px;">Original</span>
+              <span class="split-compare-tag" style="right:10px;">Compressed</span>
+            </div>
+            <input id="ic-split-range" type="range" min="0" max="100" value="50" aria-label="Before and after comparison slider" style="width:100%;margin-top:8px;accent-color:var(--color-primary);">
+          </div>
+          <div class="tool-panes" id="ic-side-panes">
+            <div class="tool-pane">
+              <div class="tool-label"><span>Original Preview</span></div>
+              <div style="border:1px solid var(--color-border);border-radius:var(--radius-sm);padding:var(--space-3);min-height:180px;display:flex;align-items:center;justify-content:center;background:var(--color-bg-secondary);">
+                <img id="ic-preview-orig" alt="Original image preview" style="display:none;max-height:300px;border-radius:4px;">
+              </div>
+            </div>
+            <div class="tool-pane">
+              <div class="tool-label"><span>Compressed Preview</span></div>
+              <div style="border:1px solid var(--color-border);border-radius:var(--radius-sm);padding:var(--space-3);min-height:180px;display:flex;align-items:center;justify-content:center;background:var(--color-bg-secondary);">
+                <img id="ic-preview-comp" alt="Compressed image preview" style="display:none;max-height:300px;border-radius:4px;">
+              </div>
+            </div>
+          </div>
+          <div class="tool-status" id="tool-status" role="status"></div>
+        </div>
+      </div>
+
+      <div class="ad-slot" data-ad-slot="afterTool" aria-label="Advertisement placeholder">
+  <span class="ad-slot-label">Advertisement Placeholder</span>
+  <span>AdSense placeholder — disabled until publisher approval. Never placed inside tool inputs.</span>
+</div>
+
+      <article class="prose" style="padding:var(--space-6) 0 var(--space-16);">
+        <div class="quick-answer-box">
+          <strong>Quick Answer</strong>
+          <p>An in-browser Image Compressor redraws your image onto an HTML5 Canvas and re-encodes it as WebP, JPEG, or PNG at your chosen quality level, keeping your file completely private.</p>
+        </div>
+
+        <h2>What Is the Image Compressor?</h2>
+        <p>Large unoptimized images are the single biggest cause of slow page loads and poor Core Web Vitals (LCP). Converting hero images and photos to WebP at 75–85% quality routinely cuts file size dramatically with minimal visual loss.</p>
+
+        <h2>How to Use This Tool</h2>
+        <ol><li>Select an image from your device (nothing is uploaded).</li><li>Pick an output format — <strong>WebP</strong> usually delivers the best size-to-quality ratio.</li><li>Adjust quality (75–85% is a great starting point) and optional max width.</li><li>Compare original vs compressed size and click <strong>Download Compressed</strong>.</li></ol>
+
+        <h2>How Does It Work?</h2>
+        <p>The browser reads the image via <code>FileReader</code>, renders it to an offscreen <code>&lt;canvas&gt;</code> element, and exports a new binary Blob with <code>canvas.toBlob(callback, mimeType, quality)</code>.</p>
+
+        <h2>Practical Example</h2>
+        <p><strong>Input:</strong></p>
+        <pre><code>1920×1080 JPEG photo (1.2 MB)</code></pre>
+        <p><strong>Output:</strong></p>
+        <pre><code>WebP at 80% quality (often ~150–300 KB depending on image detail)</code></pre>
+
+        <h2>Common Problems and Solutions</h2>
+        <ul><li><strong>PNG stays large when adjusting quality:</strong> PNG is lossless, so browsers ignore the quality slider for PNG output. Switch to WebP or JPEG for smaller photos.</li><li><strong>Transparent background turns white in JPEG:</strong> JPEG does not support transparency; choose WebP or PNG to preserve alpha channels.</li></ul>
+
+        <h2>Practical Use Cases</h2>
+        <ul><li>Improving website Largest Contentful Paint (LCP).</li><li>Shrinking screenshots before sharing or attaching.</li><li>Converting large camera photos to WebP.</li></ul>
+
+        <!-- tooljiva-enriched-v2 -->
+<h2>Features and Capabilities</h2>
+        <ul>
+          <li><strong>Side-by-Side &amp; Interactive Split-Slider Preview:</strong> Compare Original vs. Compressed pixels either side by side or with a draggable Squoosh-style Before/After split slider.</li>
+          <li><strong>Multi-Format Benchmark Cards &amp; Target-KB Optimizer:</strong> Instantly compares WebP, JPEG, and PNG output sizes for your image, or enter a target file size (e.g., <code>150 KB</code>) and click <strong>Fit KB</strong> to binary-search the highest quality that fits.</li>
+          <li><strong>High-Quality Stepped Downscaling &amp; Drag-and-Drop:</strong> Uses multi-step 50% Canvas downsampling for crisp resized exports without jagged aliasing.</li>
+        </ul>
+
+        <h2>Additional Practical Examples</h2>
+        <p><strong>Example 2 — Hitting a Strict 100 KB CMS Upload Limit:</strong></p>
+        <pre><code>1. Upload or drop a 2.4 MB hero banner (2400×1600).
+2. Set Max width: 1200 px and Target KB: 100.
+3. Click "Fit KB" → WebP at ~76% quality exports at ~94 KB (-96% smaller).</code></pre>
+
+        <h2>Tips and Best Practices</h2>
+        <ul>
+          <li><strong>Choose WebP for web performance:</strong> WebP typically delivers 25–35% smaller files than JPEG at equivalent visual quality and supports alpha transparency.</li>
+          <li><strong>Resize oversized camera photos before compressing:</strong> Scaling a 4000px phone photo down to 1200–1600px removes millions of unneeded pixels and cuts file size dramatically before quality reduction even starts.</li>
+        </ul>
+
+        <h2>Image Format Compression Guide</h2>
+        <div class="data-table-wrap"><table class="data-table"><thead><tr><th>Format</th><th>Compression Type</th><th>Transparency</th><th>Best For</th></tr></thead><tbody>
+        <tr><td><strong>WebP</strong></td><td>Lossy / Lossless</td><td>Yes</td><td>Modern websites, blog images, Core Web Vitals</td></tr>
+        <tr><td><strong>JPEG</strong></td><td>Lossy</td><td>No (white matte)</td><td>Legacy email clients, photographs</td></tr>
+        <tr><td><strong>PNG</strong></td><td>Lossless</td><td>Yes</td><td>Sharp UI screenshots, line art, logos</td></tr>
+        </tbody></table></div>
+
+        <h2>Privacy and Security</h2>
+        <p>All processing for the Image Compressor runs strictly inside your web browser using native JavaScript and Web APIs. ToolJiva does not transmit, log, or store your input data on any external server.</p>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list" style="margin:var(--space-4) 0 var(--space-8);"><details class="faq-item"><summary>Are my images uploaded to any server?</summary><div class="faq-answer">No. Compression happens entirely on your device using HTML5 Canvas.<details class="faq-item"><summary>How does the Split Slider preview work?</summary><div class="faq-answer">Click <strong>Split Slider</strong> in the toolbar after loading an image, then drag the range slider left and right to compare the Original and Compressed images directly on top of each other.</div></details><details class="faq-item"><summary>How does Fit KB find the exact quality?</summary><div class="faq-answer">It runs a 7-step binary search across Canvas quality levels (10%–100%) locally in your browser to pick the sharpest quality under your target kilobyte cap.</div></details><details class="faq-item"><summary>Can I test the compressor without uploading my own photo?</summary><div class="faq-answer">Yes. Click <strong>Try Sample</strong> in the toolbar to generate a local 960×600 sample banner immediately.</div></details></div></details><details class="faq-item"><summary>Which format is best for websites?</summary><div class="faq-answer">WebP provides excellent compression and supports transparency across all modern browsers.</div></details><details class="faq-item"><summary>Why didn&#x27;t the PNG get smaller?</summary><div class="faq-answer">PNG ignores lossy quality settings. Use WebP or JPEG, or enter a smaller max width.</div></details><details class="faq-item"><summary>Does this preserve EXIF metadata?</summary><div class="faq-answer">Re-encoding via Canvas strips EXIF metadata such as GPS coordinates, which also improves privacy.</div></details><details class="faq-item"><summary>What quality setting is recommended?</summary><div class="faq-answer">75% to 85% usually balances sharp visuals with small file sizes.</div></details></div>
+
+        <h2>Related Tools</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:var(--space-6);"><a class="chip" href="/tools/image-to-base64">Image to Base64 Converter</a><a class="chip" href="/tools/meta-tag-generator">Meta Tag Generator</a><a class="chip" href="/tools/base64-encoder">Base64 Encoder &amp; Decoder</a></div>
+
+        <h2>Further Reading</h2>
+        <ul><li><a href="/blog/json-formatter-vs-json-minifier">JSON Formatter vs JSON Minifier</a></li></ul>
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-logo" href="/">
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+            <span>ToolJiva</span>
+          </a>
+          <p>Fast, free, privacy-first online tools for developers, writers, SEO specialists, and everyday tasks. Processing happens locally inside your browser.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="/category/developer-tools">Developer Tools</a></li>
+            <li><a href="/category/text-tools">Text Tools</a></li>
+            <li><a href="/category/image-tools">Image Tools</a></li>
+            <li><a href="/category/web-seo-tools">Web &amp; SEO Tools</a></li>
+            <li><a href="/category/security-tools">Security Tools</a></li>
+            <li><a href="/category/productivity-tools">Productivity Tools</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Popular Tools</h4>
+          <ul>
+            <li><a href="/tools/json-formatter">JSON Formatter</a></li>
+            <li><a href="/tools/jwt-decoder">JWT Decoder</a></li>
+            <li><a href="/tools/base64-encoder">Base64 Encoder</a></li>
+            <li><a href="/tools/regex-tester">Regex Tester</a></li>
+            <li><a href="/tools/password-generator">Password Generator</a></li>
+            <li><a href="/tools/meta-tag-generator">Meta Tag Generator</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="/tools/">All Tools Directory</a></li>
+            <li><a href="/blog/">Educational Blog</a></li>
+            <li><a href="/blog/how-to-format-json-online">Format JSON Guide</a></li>
+            <li><a href="/blog/json-formatter-vs-json-minifier">Formatter vs Minifier</a></li>
+            <li><a href="/blog/how-to-decode-jwt-tokens">JWT Decoding Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Trust &amp; Legal</h4>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+            <li><a href="/editorial-guidelines">Editorial Guidelines</a></li>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms &amp; Conditions</a></li>
+            <li><a href="/disclaimer">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-current-year>2026</span> ToolJiva. All rights reserved.</span>
+        <span>Built with pure HTML5, CSS3 &amp; Vanilla JavaScript · Client-side privacy by default.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/tools-data.js"></script>
+  <script src="/assets/js/theme.js"></script>
+  <script src="/assets/js/favorites.js"></script>
+  <script src="/assets/js/analytics.js"></script>
+  <script src="/assets/js/ads-config.js"></script>
+  <script src="/assets/js/search.js"></script>
+  <script src="/assets/js/app.js"></script>
+  <script src="/assets/js/tools/image-compressor.js"></script>
+  <script src="/assets/js/tool-ui.js"></script>
+</body>
+</html>

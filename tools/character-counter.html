@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Character Counter Online | ToolJiva</title>
+  <meta name="description" content="Count characters with and without spaces, UTF-8 byte length, lines, and live progress bars for SEO titles, meta descriptions, and social posts.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tooljiva.com/tools/character-counter">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ToolJiva">
+  <meta property="og:title" content="Character Counter Online | ToolJiva">
+  <meta property="og:description" content="Count characters with and without spaces, UTF-8 byte length, lines, and live progress bars for SEO titles, meta descriptions, and social posts.">
+  <meta property="og:url" content="https://tooljiva.com/tools/character-counter">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Character Counter Online | ToolJiva">
+  <meta name="twitter:description" content="Count characters with and without spaces, UTF-8 byte length, lines, and live progress bars for SEO titles, meta descriptions, and social posts.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/themes.css">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <script>(function(){try{var t=localStorage.getItem('tooljiva-theme');if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)t='dark';document.documentElement.setAttribute('data-theme',t||'light');}catch(e){}})();</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Character Counter", "url": "https://tooljiva.com/tools/character-counter", "applicationCategory": "UtilityApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Count characters with and without spaces, UTF-8 byte length, lines, and live progress bars for SEO titles, meta descriptions, and social posts."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tooljiva.com/"}, {"@type": "ListItem", "position": 2, "name": "Text Tools", "item": "https://tooljiva.com/category/text-tools"}, {"@type": "ListItem", "position": 3, "name": "Character Counter", "item": "https://tooljiva.com/tools/character-counter"}]}</script>
+
+  <meta property="og:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ToolJiva — 50 Free Client-Side Online Tools">
+  <meta name="twitter:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta name="author" content="ToolJiva">
+  <meta name="theme-color" content="#635BFF">
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do spaces count as characters?", "acceptedAnswer": {"@type": "Answer", "text": "Yes in the Total Characters count. We also show Characters Without Spaces right next to it."}}, {"@type": "Question", "name": "Why is UTF-8 byte count higher than character count?", "acceptedAnswer": {"@type": "Answer", "text": "Non-ASCII symbols, accented letters, and emojis require 2 to 4 bytes each in UTF-8."}}, {"@type": "Question", "name": "Are my drafts sent anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. Everything runs locally inside your browser."}}, {"@type": "Question", "name": "How many characters should an SEO title be?", "acceptedAnswer": {"@type": "Answer", "text": "Roughly 50–60 characters keeps most titles readable without truncation in search results."}}, {"@type": "Question", "name": "Does it count line breaks?", "acceptedAnswer": {"@type": "Answer", "text": "Line breaks are counted in total characters and UTF-8 bytes."}}, {"@type": "Question", "name": "Why do UTF-8 bytes differ from character counts?", "acceptedAnswer": {"@type": "Answer", "text": "ASCII characters take 1 byte in UTF-8, accented Latin characters take 2 bytes, and emojis typically take 4 bytes."}}, {"@type": "Question", "name": "Can I test a custom character limit?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Enter any number into the Custom Character Budget field above the stats grid to track remaining characters live."}}, {"@type": "Question", "name": "Does it count spaces and line breaks?", "acceptedAnswer": {"@type": "Answer", "text": "Total Characters includes spaces and line breaks; the Without Spaces card strips all whitespace for comparison."}}]}</script>
+  <link rel="stylesheet" href="/assets/css/tool-ui.css">
+  <link rel="stylesheet" href="/assets/css/tools/character-counter.css">
+</head>
+<body data-tj-kind="text" data-tool-slug="character-counter">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="/" aria-label="ToolJiva Home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+        <span>ToolJiva</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/tools/">All Tools</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">
+            Categories
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a class="dropdown-item" href="/category/developer-tools"><div><strong>Developer Tools</strong><span>Format, validate, encode, decode, and debug JSON, JWT, URLs, U…</span></div></a><a class="dropdown-item" href="/category/text-tools"><div><strong>Text Tools</strong><span>Count words and characters, convert letter casing, clean up wh…</span></div></a><a class="dropdown-item" href="/category/image-tools"><div><strong>Image Tools</strong><span>Compress, resize, crop, convert formats, encode to Base64, and…</span></div></a><a class="dropdown-item" href="/category/web-seo-tools"><div><strong>Web & SEO Tools</strong><span>Generate meta tags, robots.txt, sitemaps, Open Graph previews,…</span></div></a><a class="dropdown-item" href="/category/security-tools"><div><strong>Security & Privacy Tools</strong><span>Generate strong passwords, cryptographic hashes, random string…</span></div></a><a class="dropdown-item" href="/category/productivity-tools"><div><strong>Productivity Tools</strong><span>Convert Unix timestamps, calculate date differences, compare t…</span></div></a>
+          </div>
+        </div>
+        <a class="nav-link" href="/category/developer-tools">Developer</a>
+        <a class="nav-link" href="/category/text-tools" aria-current="page">Text</a>
+        <a class="nav-link" href="/category/web-seo-tools">SEO</a>
+        <a class="nav-link" href="/category/security-tools">Security</a>
+        <a class="nav-link" href="/blog/">Blog</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Search tools">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+          <span class="search-label">Search</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme"></button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <nav class="mobile-nav-list">
+      <a class="mobile-nav-link" href="/">Home</a>
+      <a class="mobile-nav-link" href="/tools/">All Tools (50)</a>
+      <a class="mobile-nav-link" href="/blog/">Educational Blog</a>
+      <div class="mobile-nav-section-label">Categories</div>
+      <a class="mobile-nav-link" href="/category/developer-tools">Developer Tools</a><a class="mobile-nav-link" href="/category/text-tools">Text Tools</a><a class="mobile-nav-link" href="/category/image-tools">Image Tools</a><a class="mobile-nav-link" href="/category/web-seo-tools">Web & SEO Tools</a><a class="mobile-nav-link" href="/category/security-tools">Security & Privacy Tools</a><a class="mobile-nav-link" href="/category/productivity-tools">Productivity Tools</a>
+      <div class="mobile-nav-section-label">Company</div>
+      <a class="mobile-nav-link" href="/about">About Us</a>
+      <a class="mobile-nav-link" href="/contact">Contact</a>
+      <a class="mobile-nav-link" href="/privacy-policy">Privacy Policy</a>
+    </nav>
+  </div>
+  <div class="search-modal-backdrop" id="search-modal-backdrop" role="dialog" aria-modal="true" aria-label="Search ToolJiva">
+    <div class="search-modal">
+      <div class="search-modal-input-wrap">
+        <svg class="hero-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input class="search-modal-input" id="search-modal-input" type="search" placeholder="Search 50 tools (JSON, Base64, JWT, Regex, Password…)" autocomplete="off">
+        <span class="hero-search-kbd">Esc</span>
+      </div>
+      <div class="search-modal-list" id="search-modal-list"></div>
+    </div>
+  </div>
+  <main id="main-content">
+
+    <section class="tool-page-header">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/category/text-tools">Text Tools</a><span aria-hidden="true">/</span><span aria-current="page">Character Counter</span></nav>
+        <h1>Character Counter</h1>
+        <p class="tool-page-intro">Track exact character counts, UTF-8 bytes, line counts, and common SEO and social media length limits in real time.</p>
+        <div class="tool-meta-bar">
+          <span class="badge badge-live">Live &amp; Tested</span>
+          <span class="badge badge-category">Text Tools</span>
+          <span>100% Client-Side · Zero Uploads · Free</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="tool-workspace">
+        
+        <div class="tool-toolbar">
+          <div class="tool-toolbar-group"><span style="font-size:0.85rem;color:var(--color-text-secondary);">Counts &amp; limit bars update live</span></div>
+          <div class="tool-toolbar-group">
+            <input type="file" id="cc-file" accept=".txt,.md,.csv,text/plain" style="max-width:190px;" aria-label="Upload text file">
+            <button class="btn btn-secondary btn-sm" id="btn-sample" type="button">Load Sample</button>
+            <button class="btn btn-secondary btn-sm" id="btn-copy" type="button">Copy Text</button>
+            <button class="btn btn-secondary btn-sm" id="btn-download" type="button">Download</button>
+            <button class="btn btn-danger-ghost btn-sm" id="btn-clear" type="button">Clear</button>
+          </div>
+        </div>
+        <div class="tool-body">
+          <div class="tool-stats-grid" style="margin-top:0;margin-bottom:var(--space-4);">
+            <div class="stat-card"><div class="stat-value" id="cc-total">0</div><div class="stat-label">Characters (Total)</div></div>
+            <div class="stat-card"><div class="stat-value" id="cc-nospace">0</div><div class="stat-label">Without Spaces</div></div>
+            <div class="stat-card"><div class="stat-value" id="cc-bytes">0 B</div><div class="stat-label">UTF-8 Bytes</div></div>
+            <div class="stat-card"><div class="stat-value" id="cc-lines">0</div><div class="stat-label">Lines</div></div>
+          </div>
+          <textarea class="tool-textarea" id="cc-input" placeholder="Paste or type text here to measure exact character length…" style="min-height:190px;"></textarea>
+          <div class="control-row settings-panel" style="margin-top:var(--space-4);align-items:center;">
+            <label class="checkbox-label" for="cc-custom-max" style="font-size:0.85rem;font-weight:600;">Custom Character Budget:</label>
+            <input class="tool-input" id="cc-custom-max" type="number" min="1" max="1000000" value="500" style="width:110px;padding:6px 10px;" aria-label="Custom maximum character limit">
+          </div>
+          <div class="tool-stats-grid" id="cc-limits" style="grid-template-columns:repeat(2,minmax(0,1fr));"></div>
+        </div>
+      </div>
+
+      <div class="ad-slot" data-ad-slot="afterTool" aria-label="Advertisement placeholder">
+  <span class="ad-slot-label">Advertisement Placeholder</span>
+  <span>AdSense placeholder — disabled until publisher approval. Never placed inside tool inputs.</span>
+</div>
+
+      <article class="prose" style="padding:var(--space-6) 0 var(--space-16);">
+        <div class="quick-answer-box">
+          <strong>Quick Answer</strong>
+          <p>A Character Counter measures every letter, number, punctuation mark, and space in real time so you stay inside exact limits for titles, meta descriptions, and social posts.</p>
+        </div>
+
+        <h2>What Is the Character Counter?</h2>
+        <p>Search engines and social networks enforce strict character or pixel budgets. Seeing live counts alongside UTF-8 byte lengths helps developers and writers avoid unexpected truncation.</p>
+
+        <h2>How to Use This Tool</h2>
+        <ol><li>Type or paste your text in the editor.</li><li>Check total characters, characters without spaces, UTF-8 bytes, and line count.</li><li>Review the progress bars for SEO Title (60), Meta Description (160), X (280), and LinkedIn (3000).</li></ol>
+
+        <h2>How Does It Work?</h2>
+        <p>UTF-8 byte length is calculated using <code>new Blob([text]).size</code>, accurately reflecting multi-byte characters like accents and emojis.</p>
+
+        <h2>Practical Example</h2>
+        <p><strong>Input:</strong></p>
+        <pre><code>ToolJiva — Fast Tools</code></pre>
+        <p><strong>Output:</strong></p>
+        <pre><code>21 chars · 18 without spaces · 23 UTF-8 bytes</code></pre>
+
+        <h2>Common Problems and Solutions</h2>
+        <ul><li><strong>Bytes vs characters:</strong> An em dash (—) counts as 1 JavaScript character but takes 3 bytes in UTF-8 storage.</li></ul>
+
+        <h2>Practical Use Cases</h2>
+        <ul><li>Sizing SEO titles and meta descriptions.</li><li>Checking database <code>VARCHAR</code> limits.</li><li>Drafting social media updates without clipping.</li></ul>
+
+        <!-- tooljiva-enriched-v2 -->
+<h2>Features and Capabilities</h2>
+        <ul>
+          <li><strong>Grapheme, Code-Unit &amp; UTF-8 Byte Tracking:</strong> Uses <code>Intl.Segmenter</code> so multi-codepoint emojis (like family or flag emojis) count as 1 visual character while also showing exact UTF-16 length and UTF-8 bytes.</li>
+          <li><strong>6 Live Platform Progress Bars:</strong> Tracks SEO Title (60), Meta Description (160), X / Twitter (280), LinkedIn (3,000), Instagram Caption (2,200), plus a customizable <strong>Custom Character Budget</strong> input.</li>
+        </ul>
+
+        <h2>Additional Practical Examples</h2>
+        <p><strong>Example 2 — Multi-Byte Emoji &amp; UTF-8 Storage Check:</strong></p>
+        <pre><code>Input:  Launch 🚀
+Output: 8 visual chars (9 UTF-16 code units) · 11 UTF-8 bytes</code></pre>
+
+        <h2>Tips and Best Practices</h2>
+        <ul>
+          <li><strong>Watch UTF-8 bytes for database columns:</strong> An emoji takes 4 bytes in UTF-8 (requiring MySQL <code>utf8mb4</code>) even though it appears as a single character.</li>
+          <li><strong>Keep SEO titles under 55–60 characters:</strong> Search engines truncate titles based on pixel width (~580px desktop); wide uppercase letters fill the budget faster than lowercase text.</li>
+        </ul>
+
+        <h2>Common Platform Character Limits</h2>
+        <div class="data-table-wrap"><table class="data-table"><thead><tr><th>Platform / Element</th><th>Recommended Max</th><th>Counting Basis</th></tr></thead><tbody>
+        <tr><td><strong>SEO Title Tag</strong></td><td>55 – 60 chars</td><td>~580px desktop SERP width</td></tr>
+        <tr><td><strong>Meta Description</strong></td><td>140 – 160 chars</td><td>~920px snippet budget</td></tr>
+        <tr><td><strong>X / Twitter Post</strong></td><td>280 chars</td><td>Grapheme / weighted glyphs</td></tr>
+        <tr><td><strong>Instagram Caption</strong></td><td>2,200 chars</td><td>Unicode characters</td></tr>
+        </tbody></table></div>
+
+        <!-- tooljiva-enriched-v3 -->
+        <h2>Technical Implementation &amp; Limitations</h2>
+        <p>Under the hood, this utility runs on JavaScript string iteration combined with <code>Intl.Segmenter</code> (where supported) or spread-operator grapheme/code-point counting and UTF-8 byte sizing via <code>TextEncoder</code>. Because execution happens 100% locally in your browser's JavaScript runtime, response times are instantaneous with zero network latency.</p>
+        <ul>
+          <li><strong>Key Technical Limitation:</strong> Social platform character limits vary by counting method (UTF-16 code units vs. Unicode grapheme clusters vs. URL shortening rules); treat platform gauges as practical approximations.</li>
+          <li><strong>Edge-Case Handling:</strong> Counts ASCII, accented characters, multi-byte emojis (like family or flag sequences), newlines, and tabs without truncating long drafts.</li>
+        </ul>
+
+        <h2>Practical Workflow &amp; Pro Tip</h2>
+        <p>Compare raw character count against UTF-8 byte size when preparing database <code>VARCHAR</code> columns or SMS/meta-description limits. Use the <strong>Copy</strong>, <strong>Download</strong>, and <strong>Reset</strong> toolbar actions—or press <code>Expand</code> for a wider workspace—whenever you are working with multi-line inputs or larger files.</p>
+
+        <h2>Privacy and Security</h2>
+        <p>All processing for the Character Counter runs strictly inside your web browser using native JavaScript and Web APIs. ToolJiva does not transmit, log, or store your input data on any external server.</p>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list" style="margin:var(--space-4) 0 var(--space-8);"><details class="faq-item"><summary>Do spaces count as characters?</summary><div class="faq-answer">Yes in the Total Characters count. We also show Characters Without Spaces right next to it.<details class="faq-item"><summary>Why do UTF-8 bytes differ from character counts?</summary><div class="faq-answer">ASCII characters take 1 byte in UTF-8, accented Latin characters take 2 bytes, and emojis typically take 4 bytes.</div></details><details class="faq-item"><summary>Can I test a custom character limit?</summary><div class="faq-answer">Yes. Enter any number into the <strong>Custom Character Budget</strong> field above the stats grid to track remaining characters live.</div></details><details class="faq-item"><summary>Does it count spaces and line breaks?</summary><div class="faq-answer">Total Characters includes spaces and line breaks; the <strong>Without Spaces</strong> card strips all whitespace for comparison.</div></details></div></details><details class="faq-item"><summary>Why is UTF-8 byte count higher than character count?</summary><div class="faq-answer">Non-ASCII symbols, accented letters, and emojis require 2 to 4 bytes each in UTF-8.</div></details><details class="faq-item"><summary>Are my drafts sent anywhere?</summary><div class="faq-answer">No. Everything runs locally inside your browser.</div></details><details class="faq-item"><summary>How many characters should an SEO title be?</summary><div class="faq-answer">Roughly 50–60 characters keeps most titles readable without truncation in search results.</div></details><details class="faq-item"><summary>Does it count line breaks?</summary><div class="faq-answer">Line breaks are counted in total characters and UTF-8 bytes.</div></details></div>
+
+        <h2>Related Tools</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:var(--space-6);"><a class="chip" href="/tools/word-counter">Word Counter</a><a class="chip" href="/tools/meta-tag-generator">Meta Tag Generator</a><a class="chip" href="/tools/slug-generator">Slug Generator</a></div>
+
+        <h2>Further Reading</h2>
+        <ul><li><a href="/blog/how-to-format-json-online">How to Format JSON Online Safely</a></li></ul>
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-logo" href="/">
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+            <span>ToolJiva</span>
+          </a>
+          <p>Fast, free, privacy-first online tools for developers, writers, SEO specialists, and everyday tasks. Processing happens locally inside your browser.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="/category/developer-tools">Developer Tools</a></li>
+            <li><a href="/category/text-tools">Text Tools</a></li>
+            <li><a href="/category/image-tools">Image Tools</a></li>
+            <li><a href="/category/web-seo-tools">Web &amp; SEO Tools</a></li>
+            <li><a href="/category/security-tools">Security Tools</a></li>
+            <li><a href="/category/productivity-tools">Productivity Tools</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Popular Tools</h4>
+          <ul>
+            <li><a href="/tools/json-formatter">JSON Formatter</a></li>
+            <li><a href="/tools/jwt-decoder">JWT Decoder</a></li>
+            <li><a href="/tools/base64-encoder">Base64 Encoder</a></li>
+            <li><a href="/tools/regex-tester">Regex Tester</a></li>
+            <li><a href="/tools/password-generator">Password Generator</a></li>
+            <li><a href="/tools/meta-tag-generator">Meta Tag Generator</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="/tools/">All Tools Directory</a></li>
+            <li><a href="/blog/">Educational Blog</a></li>
+            <li><a href="/blog/how-to-format-json-online">Format JSON Guide</a></li>
+            <li><a href="/blog/json-formatter-vs-json-minifier">Formatter vs Minifier</a></li>
+            <li><a href="/blog/how-to-decode-jwt-tokens">JWT Decoding Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Trust &amp; Legal</h4>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+            <li><a href="/editorial-guidelines">Editorial Guidelines</a></li>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms &amp; Conditions</a></li>
+            <li><a href="/disclaimer">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-current-year>2026</span> ToolJiva. All rights reserved.</span>
+        <span>Built with pure HTML5, CSS3 &amp; Vanilla JavaScript · Client-side privacy by default.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/tools-data.js"></script>
+  <script src="/assets/js/theme.js"></script>
+  <script src="/assets/js/favorites.js"></script>
+  <script src="/assets/js/analytics.js"></script>
+  <script src="/assets/js/ads-config.js"></script>
+  <script src="/assets/js/search.js"></script>
+  <script src="/assets/js/app.js"></script>
+  <script src="/assets/js/tools/character-counter.js"></script>
+  <script src="/assets/js/tool-ui.js"></script>
+</body>
+</html>

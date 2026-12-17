@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTTP Header Analyzer — Security Header Checklist | ToolJiva</title>
+  <meta name="description" content="Paste HTTP response headers to check for HSTS, Content-Security-Policy, X-Content-Type-Options, X-Frame-Options, and more.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tooljiva.com/tools/http-header-analyzer">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ToolJiva">
+  <meta property="og:title" content="HTTP Header Analyzer — Security Header Checklist | ToolJiva">
+  <meta property="og:description" content="Paste HTTP response headers to check for HSTS, Content-Security-Policy, X-Content-Type-Options, X-Frame-Options, and more.">
+  <meta property="og:url" content="https://tooljiva.com/tools/http-header-analyzer">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="HTTP Header Analyzer — Security Header Checklist | ToolJiva">
+  <meta name="twitter:description" content="Paste HTTP response headers to check for HSTS, Content-Security-Policy, X-Content-Type-Options, X-Frame-Options, and more.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/themes.css">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <script>(function(){try{var t=localStorage.getItem('tooljiva-theme');if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)t='dark';document.documentElement.setAttribute('data-theme',t||'light');}catch(e){}})();</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "HTTP Header Analyzer", "url": "https://tooljiva.com/tools/http-header-analyzer", "applicationCategory": "UtilityApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Paste HTTP response headers to check for HSTS, Content-Security-Policy, X-Content-Type-Options, X-Frame-Options, and more."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tooljiva.com/"}, {"@type": "ListItem", "position": 2, "name": "Web & SEO Tools", "item": "https://tooljiva.com/category/web-seo-tools"}, {"@type": "ListItem", "position": 3, "name": "HTTP Header Analyzer", "item": "https://tooljiva.com/tools/http-header-analyzer"}]}</script>
+
+  <meta property="og:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ToolJiva — 50 Free Client-Side Online Tools">
+  <meta name="twitter:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta name="author" content="ToolJiva">
+  <meta name="theme-color" content="#635BFF">
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does this tool scan URLs remotely?", "acceptedAnswer": {"@type": "Answer", "text": "No, paste your headers directly—everything stays local."}}, {"@type": "Question", "name": "Why is HSTS important?", "acceptedAnswer": {"@type": "Answer", "text": "Strict-Transport-Security instructs browsers to always connect via HTTPS."}}, {"@type": "Question", "name": "Are all 6 headers required?", "acceptedAnswer": {"@type": "Answer", "text": "Not every site needs every header, though nosniff , HSTS , and Referrer-Policy are widely recommended."}}, {"@type": "Question", "name": "Is my data logged?", "acceptedAnswer": {"@type": "Answer", "text": "No."}}, {"@type": "Question", "name": "Where can I get my site's headers?", "acceptedAnswer": {"@type": "Answer", "text": "Run curl -I https://yourdomain.com or check Chrome DevTools → Network."}}, {"@type": "Question", "name": "Does this tool send network requests to my website?", "acceptedAnswer": {"@type": "Answer", "text": "No. Paste headers directly from Chrome DevTools or curl -I ; everything is parsed and audited locally in browser memory."}}, {"@type": "Question", "name": "Can I get a copyable fix for missing headers?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Whenever any of the 6 core security headers is absent, a Recommended _headers Fix panel appears with a one-click Copy button."}}, {"@type": "Question", "name": "Can I export the audit report as JSON?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Click Copy Audit JSON in the toolbar after analyzing your headers."}}]}</script>
+  <link rel="stylesheet" href="/assets/css/tool-ui.css">
+  <link rel="stylesheet" href="/assets/css/tools/http-header-analyzer.css">
+</head>
+<body data-tj-kind="seo" data-tool-slug="http-header-analyzer">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="/" aria-label="ToolJiva Home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+        <span>ToolJiva</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/tools/">All Tools</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">
+            Categories
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a class="dropdown-item" href="/category/developer-tools"><div><strong>Developer Tools</strong><span>Format, validate, encode, decode, and debug JSON, JWT, URLs, U…</span></div></a><a class="dropdown-item" href="/category/text-tools"><div><strong>Text Tools</strong><span>Count words and characters, convert letter casing, clean up wh…</span></div></a><a class="dropdown-item" href="/category/image-tools"><div><strong>Image Tools</strong><span>Compress, resize, crop, convert formats, encode to Base64, and…</span></div></a><a class="dropdown-item" href="/category/web-seo-tools"><div><strong>Web & SEO Tools</strong><span>Generate meta tags, robots.txt, sitemaps, Open Graph previews,…</span></div></a><a class="dropdown-item" href="/category/security-tools"><div><strong>Security & Privacy Tools</strong><span>Generate strong passwords, cryptographic hashes, random string…</span></div></a><a class="dropdown-item" href="/category/productivity-tools"><div><strong>Productivity Tools</strong><span>Convert Unix timestamps, calculate date differences, compare t…</span></div></a>
+          </div>
+        </div>
+        <a class="nav-link" href="/category/developer-tools">Developer</a>
+        <a class="nav-link" href="/category/text-tools">Text</a>
+        <a class="nav-link" href="/category/web-seo-tools" aria-current="page">SEO</a>
+        <a class="nav-link" href="/category/security-tools">Security</a>
+        <a class="nav-link" href="/blog/">Blog</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Search tools">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+          <span class="search-label">Search</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme"></button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <nav class="mobile-nav-list">
+      <a class="mobile-nav-link" href="/">Home</a>
+      <a class="mobile-nav-link" href="/tools/">All Tools (50)</a>
+      <a class="mobile-nav-link" href="/blog/">Educational Blog</a>
+      <div class="mobile-nav-section-label">Categories</div>
+      <a class="mobile-nav-link" href="/category/developer-tools">Developer Tools</a><a class="mobile-nav-link" href="/category/text-tools">Text Tools</a><a class="mobile-nav-link" href="/category/image-tools">Image Tools</a><a class="mobile-nav-link" href="/category/web-seo-tools">Web & SEO Tools</a><a class="mobile-nav-link" href="/category/security-tools">Security & Privacy Tools</a><a class="mobile-nav-link" href="/category/productivity-tools">Productivity Tools</a>
+      <div class="mobile-nav-section-label">Company</div>
+      <a class="mobile-nav-link" href="/about">About Us</a>
+      <a class="mobile-nav-link" href="/contact">Contact</a>
+      <a class="mobile-nav-link" href="/privacy-policy">Privacy Policy</a>
+    </nav>
+  </div>
+  <div class="search-modal-backdrop" id="search-modal-backdrop" role="dialog" aria-modal="true" aria-label="Search ToolJiva">
+    <div class="search-modal">
+      <div class="search-modal-input-wrap">
+        <svg class="hero-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input class="search-modal-input" id="search-modal-input" type="search" placeholder="Search 50 tools (JSON, Base64, JWT, Regex, Password…)" autocomplete="off">
+        <span class="hero-search-kbd">Esc</span>
+      </div>
+      <div class="search-modal-list" id="search-modal-list"></div>
+    </div>
+  </div>
+  <main id="main-content">
+
+    <section class="tool-page-header">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/category/web-seo-tools">Web &amp; SEO Tools</a><span aria-hidden="true">/</span><span aria-current="page">HTTP Header Analyzer</span></nav>
+        <h1>HTTP Header Analyzer</h1>
+        <p class="tool-page-intro">Paste raw HTTP response headers to audit essential browser security headers right inside your browser.</p>
+        <div class="tool-meta-bar">
+          <span class="badge badge-live">Live &amp; Tested</span>
+          <span class="badge badge-category">Web & SEO Tools</span>
+          <span>100% Client-Side · Zero Uploads · Free</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="tool-workspace">
+        <div class="tool-toolbar"><div class="tool-toolbar-group"><button class="btn btn-primary btn-sm" id="btn-analyze" type="button">Analyze Headers</button><button class="btn btn-secondary btn-sm" id="btn-copy-json" type="button">Copy Audit JSON</button></div><div class="tool-toolbar-group"><button class="btn btn-secondary btn-sm" id="btn-sample" type="button">Load Sample</button><button class="btn btn-danger-ghost btn-sm" id="btn-clear" type="button">Clear</button></div></div><div class="tool-body"><p style="margin:0 0 8px;font-size:0.82rem;color:var(--color-text-secondary);">Browser CORS rules block static client-side apps from reading arbitrary remote site headers. Run <code>curl -IL https://yoursite.com</code> or copy response headers from Chrome DevTools → Network and paste below.</p><textarea class="tool-textarea mono" id="hh-input" aria-label="HTTP response headers" style="min-height:140px;margin-bottom:var(--space-4);" placeholder="Paste raw HTTP response headers (e.g. from DevTools or curl -I)…"></textarea><div id="hh-output"><div class="empty-state"><strong>No headers analyzed yet</strong>Paste response headers from <code>curl -I</code> or DevTools Network above, or click <em>Load Sample</em>.</div></div><div class="tool-status" id="tool-status" role="status"></div></div>
+      </div>
+
+      <div class="ad-slot" data-ad-slot="afterTool" aria-label="Advertisement placeholder">
+  <span class="ad-slot-label">Advertisement Placeholder</span>
+  <span>AdSense placeholder — disabled until publisher approval. Never placed inside tool inputs.</span>
+</div>
+
+      <article class="prose" style="padding:var(--space-6) 0 var(--space-16);">
+        <div class="quick-answer-box">
+          <strong>Quick Answer</strong>
+          <p>An HTTP Header Analyzer parses pasted response headers and checks for key security protections such as HSTS, CSP, X-Content-Type-Options, X-Frame-Options, Referrer-Policy, and Permissions-Policy.</p>
+        </div>
+
+        <h2>What Is the HTTP Header Analyzer?</h2>
+        <p>Security headers add crucial defense-in-depth against clickjacking, MIME-sniffing, and protocol downgrade attacks.</p>
+
+        <h2>How to Use This Tool</h2>
+        <ol><li>Copy response headers from browser DevTools or <code>curl -I https://yoursite.com</code>.</li><li>Paste them into the editor and click <strong>Analyze Headers</strong>.</li><li>Review which security headers are present or missing.</li></ol>
+
+        <h2>How Does It Work?</h2>
+        <p>Splits each header line on the first colon, normalizes names to lowercase, and checks against 6 core HTTP security headers.</p>
+
+        <h2>Practical Example</h2>
+        <p><strong>Input:</strong></p>
+        <pre><code>X-Content-Type-Options: nosniff</code></pre>
+        <p><strong>Output:</strong></p>
+        <pre><code>Status: Present</code></pre>
+
+        <h2>Common Problems and Solutions</h2>
+        <ul><li><strong>Forgetting to test both HTTP and HTTPS:</strong> Always inspect headers returned on your final canonical HTTPS response.</li></ul>
+
+        <h2>Practical Use Cases</h2>
+        <ul><li>Auditing static hosting configs (<code>netlify.toml</code>, Cloudflare Headers).</li><li>Reviewing API response headers locally.</li></ul>
+
+        <!-- tooljiva-enriched-v2 -->
+<h2>Features and Capabilities</h2>
+        <ul>
+          <li><strong>6-Point Security Header Audit &amp; Grade (A+ to F):</strong> Evaluates <code>Strict-Transport-Security</code>, <code>Content-Security-Policy</code>, <code>X-Content-Type-Options</code>, <code>X-Frame-Options</code>, <code>Referrer-Policy</code>, and <code>Permissions-Policy</code>.</li>
+          <li><strong>Copyable <code>_headers</code> Fix Snippet:</strong> Automatically generates ready-to-paste Netlify/Cloudflare <code>_headers</code> rules for any missing security directives.</li>
+          <li><strong>Caching, Compression &amp; CORS Inspection:</strong> Audits <code>Cache-Control</code>, <code>Content-Encoding</code>, <code>ETag</code>, <code>Vary</code>, and <code>Access-Control-Allow-Origin</code> alongside a full table of all parsed headers and JSON export.</li>
+        </ul>
+
+        <h2>Additional Practical Examples</h2>
+        <p><strong>Example 2 — Auditing a Minimal Static Server Response:</strong></p>
+        <pre><code>Input:
+HTTP/2 200
+Cache-Control: public, max-age=3600
+X-Content-Type-Options: nosniff
+
+Result: Security Grade D (1/6) + ready-to-copy _headers snippet for HSTS, CSP, Frame, Referrer &amp; Permissions.</code></pre>
+
+        <h2>Tips and Best Practices</h2>
+        <ul>
+          <li><strong>Avoid <code>unsafe-inline</code> and <code>unsafe-eval</code> in CSP when possible:</strong> Broad wildcards weaken XSS protection; prefer nonces, hashes, or strict <code>'self'</code> origins.</li>
+          <li><strong>Test final HTTPS responses, not HTTP redirects:</strong> Run <code>curl -IL https://yourdomain.com</code> so you inspect the headers on the <code>200 OK</code> destination.</li>
+        </ul>
+
+        <h2>Core HTTP Security Headers</h2>
+        <div class="data-table-wrap"><table class="data-table"><thead><tr><th>Header</th><th>Recommended Value</th><th>Protects Against</th></tr></thead><tbody>
+        <tr><td><code>Strict-Transport-Security</code></td><td><code>max-age=31536000; includeSubDomains</code></td><td>HTTPS downgrade &amp; cookie hijacking</td></tr>
+        <tr><td><code>X-Content-Type-Options</code></td><td><code>nosniff</code></td><td>MIME-type sniffing XSS</td></tr>
+        <tr><td><code>X-Frame-Options</code></td><td><code>SAMEORIGIN</code> or <code>DENY</code></td><td>Clickjacking iframe embeds</td></tr>
+        </tbody></table></div>
+
+        <!-- tooljiva-enriched-v3 -->
+        <h2>Technical Implementation &amp; Limitations</h2>
+        <p>Under the hood, this utility runs on Parser and security-audit engine inspecting pasted raw HTTP response headers for HSTS, CSP, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy, and caching directives. Because execution happens 100% locally in your browser's JavaScript runtime, response times are instantaneous with zero network latency.</p>
+        <ul>
+          <li><strong>Key Technical Limitation:</strong> Browsers enforce Same-Origin CORS restrictions, preventing client-side JavaScript from reading response headers of arbitrary third-party URLs directly—copy headers from DevTools or <code>curl -IL</code>.</li>
+          <li><strong>Edge-Case Handling:</strong> Handles HTTP/2 lowercase header names, multi-value headers (like multiple <code>Set-Cookie</code> lines), and status lines cleanly.</li>
+        </ul>
+
+        <h2>Practical Workflow &amp; Pro Tip</h2>
+        <p>Copy the generated Cloudflare/Netlify <code>_headers</code> snippet directly from the audit panel to fix missing security headers in minutes. Use the <strong>Copy</strong>, <strong>Download</strong>, and <strong>Reset</strong> toolbar actions—or press <code>Expand</code> for a wider workspace—whenever you are working with multi-line inputs or larger files.</p>
+
+        <h2>Privacy and Security</h2>
+        <p>All processing for the HTTP Header Analyzer runs strictly inside your web browser using native JavaScript and Web APIs. ToolJiva does not transmit, log, or store your input data on any external server.</p>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list" style="margin:var(--space-4) 0 var(--space-8);"><details class="faq-item"><summary>Does this tool scan URLs remotely?</summary><div class="faq-answer">No, paste your headers directly—everything stays local.<details class="faq-item"><summary>Does this tool send network requests to my website?</summary><div class="faq-answer">No. Paste headers directly from Chrome DevTools or <code>curl -I</code>; everything is parsed and audited locally in browser memory.</div></details><details class="faq-item"><summary>Can I get a copyable fix for missing headers?</summary><div class="faq-answer">Yes. Whenever any of the 6 core security headers is absent, a <strong>Recommended _headers Fix</strong> panel appears with a one-click Copy button.</div></details><details class="faq-item"><summary>Can I export the audit report as JSON?</summary><div class="faq-answer">Yes. Click <strong>Copy Audit JSON</strong> in the toolbar after analyzing your headers.</div></details></div></details><details class="faq-item"><summary>Why is HSTS important?</summary><div class="faq-answer">Strict-Transport-Security instructs browsers to always connect via HTTPS.</div></details><details class="faq-item"><summary>Are all 6 headers required?</summary><div class="faq-answer">Not every site needs every header, though <code>nosniff</code>, <code>HSTS</code>, and <code>Referrer-Policy</code> are widely recommended.</div></details><details class="faq-item"><summary>Is my data logged?</summary><div class="faq-answer">No.</div></details><details class="faq-item"><summary>Where can I get my site&#x27;s headers?</summary><div class="faq-answer">Run <code>curl -I https://yourdomain.com</code> or check Chrome DevTools → Network.</div></details></div>
+
+        <h2>Related Tools</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:var(--space-6);"><a class="chip" href="/tools/robots-txt-generator">Robots.txt Generator</a><a class="chip" href="/tools/url-parser">URL Parser</a><a class="chip" href="/tools/meta-tag-generator">Meta Tag Generator</a></div>
+
+        <h2>Further Reading</h2>
+        <ul><li><a href="/blog/how-to-decode-jwt-tokens">How to Decode JWT Tokens Safely</a></li></ul>
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-logo" href="/">
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+            <span>ToolJiva</span>
+          </a>
+          <p>Fast, free, privacy-first online tools for developers, writers, SEO specialists, and everyday tasks. Processing happens locally inside your browser.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="/category/developer-tools">Developer Tools</a></li>
+            <li><a href="/category/text-tools">Text Tools</a></li>
+            <li><a href="/category/image-tools">Image Tools</a></li>
+            <li><a href="/category/web-seo-tools">Web &amp; SEO Tools</a></li>
+            <li><a href="/category/security-tools">Security Tools</a></li>
+            <li><a href="/category/productivity-tools">Productivity Tools</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Popular Tools</h4>
+          <ul>
+            <li><a href="/tools/json-formatter">JSON Formatter</a></li>
+            <li><a href="/tools/jwt-decoder">JWT Decoder</a></li>
+            <li><a href="/tools/base64-encoder">Base64 Encoder</a></li>
+            <li><a href="/tools/regex-tester">Regex Tester</a></li>
+            <li><a href="/tools/password-generator">Password Generator</a></li>
+            <li><a href="/tools/meta-tag-generator">Meta Tag Generator</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="/tools/">All Tools Directory</a></li>
+            <li><a href="/blog/">Educational Blog</a></li>
+            <li><a href="/blog/how-to-format-json-online">Format JSON Guide</a></li>
+            <li><a href="/blog/json-formatter-vs-json-minifier">Formatter vs Minifier</a></li>
+            <li><a href="/blog/how-to-decode-jwt-tokens">JWT Decoding Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Trust &amp; Legal</h4>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+            <li><a href="/editorial-guidelines">Editorial Guidelines</a></li>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms &amp; Conditions</a></li>
+            <li><a href="/disclaimer">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-current-year>2026</span> ToolJiva. All rights reserved.</span>
+        <span>Built with pure HTML5, CSS3 &amp; Vanilla JavaScript · Client-side privacy by default.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/tools-data.js"></script>
+  <script src="/assets/js/theme.js"></script>
+  <script src="/assets/js/favorites.js"></script>
+  <script src="/assets/js/analytics.js"></script>
+  <script src="/assets/js/ads-config.js"></script>
+  <script src="/assets/js/search.js"></script>
+  <script src="/assets/js/app.js"></script>
+  <script src="/assets/js/tools/http-header-analyzer.js"></script>
+  <script src="/assets/js/tool-ui.js"></script>
+</body>
+</html>

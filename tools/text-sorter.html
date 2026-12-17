@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Text Sorter Online | ToolJiva</title>
+  <meta name="description" content="Sort newline-separated text lines alphabetically (A–Z / Z–A), numerically, by character length, or in reverse order locally.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tooljiva.com/tools/text-sorter">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ToolJiva">
+  <meta property="og:title" content="Text Sorter Online | ToolJiva">
+  <meta property="og:description" content="Sort newline-separated text lines alphabetically (A–Z / Z–A), numerically, by character length, or in reverse order locally.">
+  <meta property="og:url" content="https://tooljiva.com/tools/text-sorter">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Text Sorter Online | ToolJiva">
+  <meta name="twitter:description" content="Sort newline-separated text lines alphabetically (A–Z / Z–A), numerically, by character length, or in reverse order locally.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/themes.css">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <script>(function(){try{var t=localStorage.getItem('tooljiva-theme');if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)t='dark';document.documentElement.setAttribute('data-theme',t||'light');}catch(e){}})();</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Text Sorter", "url": "https://tooljiva.com/tools/text-sorter", "applicationCategory": "UtilityApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Sort newline-separated text lines alphabetically (A–Z / Z–A), numerically, by character length, or in reverse order locally."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tooljiva.com/"}, {"@type": "ListItem", "position": 2, "name": "Text Tools", "item": "https://tooljiva.com/category/text-tools"}, {"@type": "ListItem", "position": 3, "name": "Text Sorter", "item": "https://tooljiva.com/tools/text-sorter"}]}</script>
+
+  <meta property="og:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ToolJiva — 50 Free Client-Side Online Tools">
+  <meta name="twitter:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta name="author" content="ToolJiva">
+  <meta name="theme-color" content="#635BFF">
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does it sort case-insensitively?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, A–Z and Z–A modes use case-insensitive locale comparison."}}, {"@type": "Question", "name": "Can it handle numbers properly?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, select Numeric mode."}}, {"@type": "Question", "name": "Does it remove empty lines?", "acceptedAnswer": {"@type": "Answer", "text": "When Trim & drop empty is checked, blank lines are dropped."}}, {"@type": "Question", "name": "Is my list sent to a server?", "acceptedAnswer": {"@type": "Answer", "text": "No, sorting happens locally."}}, {"@type": "Question", "name": "Can I combine with Remove Duplicates?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, use our Remove Duplicate Lines tool before or after sorting."}}, {"@type": "Question", "name": "How does Shuffle ensure fair random ordering?", "acceptedAnswer": {"@type": "Answer", "text": "Shuffle uses Fisher-Yates permutation backed by crypto.getRandomValues() with rejection sampling, avoiding the modulo bias of naive Math.random() sorts."}}, {"@type": "Question", "name": "Can I add line numbers to the sorted list?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Check Line numbers in the toolbar to prefix every output line with 1. , 2. , and so on."}}, {"@type": "Question", "name": "What happens if Numeric mode encounters lines without numbers?", "acceptedAnswer": {"@type": "Answer", "text": "Non-numeric lines sort deterministically after numeric rows using locale-aware alphabetical order."}}]}</script>
+  <link rel="stylesheet" href="/assets/css/tool-ui.css">
+  <link rel="stylesheet" href="/assets/css/tools/text-sorter.css">
+</head>
+<body data-tj-kind="text" data-tool-slug="text-sorter">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="/" aria-label="ToolJiva Home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+        <span>ToolJiva</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/tools/">All Tools</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">
+            Categories
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a class="dropdown-item" href="/category/developer-tools"><div><strong>Developer Tools</strong><span>Format, validate, encode, decode, and debug JSON, JWT, URLs, U…</span></div></a><a class="dropdown-item" href="/category/text-tools"><div><strong>Text Tools</strong><span>Count words and characters, convert letter casing, clean up wh…</span></div></a><a class="dropdown-item" href="/category/image-tools"><div><strong>Image Tools</strong><span>Compress, resize, crop, convert formats, encode to Base64, and…</span></div></a><a class="dropdown-item" href="/category/web-seo-tools"><div><strong>Web & SEO Tools</strong><span>Generate meta tags, robots.txt, sitemaps, Open Graph previews,…</span></div></a><a class="dropdown-item" href="/category/security-tools"><div><strong>Security & Privacy Tools</strong><span>Generate strong passwords, cryptographic hashes, random string…</span></div></a><a class="dropdown-item" href="/category/productivity-tools"><div><strong>Productivity Tools</strong><span>Convert Unix timestamps, calculate date differences, compare t…</span></div></a>
+          </div>
+        </div>
+        <a class="nav-link" href="/category/developer-tools">Developer</a>
+        <a class="nav-link" href="/category/text-tools" aria-current="page">Text</a>
+        <a class="nav-link" href="/category/web-seo-tools">SEO</a>
+        <a class="nav-link" href="/category/security-tools">Security</a>
+        <a class="nav-link" href="/blog/">Blog</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Search tools">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+          <span class="search-label">Search</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme"></button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <nav class="mobile-nav-list">
+      <a class="mobile-nav-link" href="/">Home</a>
+      <a class="mobile-nav-link" href="/tools/">All Tools (50)</a>
+      <a class="mobile-nav-link" href="/blog/">Educational Blog</a>
+      <div class="mobile-nav-section-label">Categories</div>
+      <a class="mobile-nav-link" href="/category/developer-tools">Developer Tools</a><a class="mobile-nav-link" href="/category/text-tools">Text Tools</a><a class="mobile-nav-link" href="/category/image-tools">Image Tools</a><a class="mobile-nav-link" href="/category/web-seo-tools">Web & SEO Tools</a><a class="mobile-nav-link" href="/category/security-tools">Security & Privacy Tools</a><a class="mobile-nav-link" href="/category/productivity-tools">Productivity Tools</a>
+      <div class="mobile-nav-section-label">Company</div>
+      <a class="mobile-nav-link" href="/about">About Us</a>
+      <a class="mobile-nav-link" href="/contact">Contact</a>
+      <a class="mobile-nav-link" href="/privacy-policy">Privacy Policy</a>
+    </nav>
+  </div>
+  <div class="search-modal-backdrop" id="search-modal-backdrop" role="dialog" aria-modal="true" aria-label="Search ToolJiva">
+    <div class="search-modal">
+      <div class="search-modal-input-wrap">
+        <svg class="hero-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input class="search-modal-input" id="search-modal-input" type="search" placeholder="Search 50 tools (JSON, Base64, JWT, Regex, Password…)" autocomplete="off">
+        <span class="hero-search-kbd">Esc</span>
+      </div>
+      <div class="search-modal-list" id="search-modal-list"></div>
+    </div>
+  </div>
+  <main id="main-content">
+
+    <section class="tool-page-header">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/category/text-tools">Text Tools</a><span aria-hidden="true">/</span><span aria-current="page">Text Sorter</span></nav>
+        <h1>Text Sorter</h1>
+        <p class="tool-page-intro">Organize lists, keywords, or data lines alphabetically, numerically, by length, or in reverse order in one click.</p>
+        <div class="tool-meta-bar">
+          <span class="badge badge-live">Live &amp; Tested</span>
+          <span class="badge badge-category">Text Tools</span>
+          <span>100% Client-Side · Zero Uploads · Free</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="tool-workspace">
+        <div class="tool-toolbar"><div class="tool-toolbar-group"><select class="tool-select" id="sort-mode" aria-label="Sort mode" style="width:auto;padding:5px 10px;font-size:0.84rem;"><option value="az">A → Z (Alphabetical)</option><option value="za">Z → A (Reverse Alpha)</option><option value="len-asc">Shortest First</option><option value="len-desc">Longest First</option><option value="num-asc">Numeric (Low → High)</option><option value="num-desc">Numeric (High → Low)</option><option value="reverse">Reverse Order</option><option value="shuffle">Shuffle (Random)</option></select><button class="btn btn-primary btn-sm" id="btn-sort" type="button">Sort Lines</button><label class="checkbox-label" style="font-size:0.84rem;"><input type="checkbox" id="sort-trim" checked> Trim &amp; drop empty</label><label class="checkbox-label" style="font-size:0.84rem;"><input type="checkbox" id="sort-unique"> Unique only</label><label class="checkbox-label" style="font-size:0.84rem;"><input type="checkbox" id="sort-case"> Case-sensitive</label><label class="checkbox-label" style="font-size:0.84rem;"><input type="checkbox" id="sort-numbered"> Line numbers</label></div><div class="tool-toolbar-group"><button class="btn btn-secondary btn-sm" id="btn-sample" type="button">Sample</button><button class="btn btn-secondary btn-sm" id="btn-copy" type="button">Copy</button><button class="btn btn-secondary btn-sm" id="btn-download" type="button">Download</button><button class="btn btn-danger-ghost btn-sm" id="btn-clear" type="button">Clear</button></div></div><div class="tool-body"><div class="tool-panes"><div class="tool-pane"><label class="tool-label" for="sort-input"><span>Input Lines</span></label><textarea class="tool-textarea mono" id="sort-input" placeholder="Paste one item per line…"></textarea></div><div class="tool-pane"><div class="tool-label"><span>Sorted Output</span></div><pre class="tool-output-box" id="sort-output" aria-live="polite"></pre></div></div><div class="tool-status" id="tool-status" role="status"></div><div class="tool-stats-grid" id="sort-stats" style="grid-template-columns:repeat(3,minmax(0,1fr));"></div></div>
+      </div>
+
+      <div class="ad-slot" data-ad-slot="afterTool" aria-label="Advertisement placeholder">
+  <span class="ad-slot-label">Advertisement Placeholder</span>
+  <span>AdSense placeholder — disabled until publisher approval. Never placed inside tool inputs.</span>
+</div>
+
+      <article class="prose" style="padding:var(--space-6) 0 var(--space-16);">
+        <div class="quick-answer-box">
+          <strong>Quick Answer</strong>
+          <p>A Text Sorter reorders newline-separated items according to your chosen rule—alphabetical (A–Z or Z–A), numeric, length, or reverse order.</p>
+        </div>
+
+        <h2>What Is the Text Sorter?</h2>
+        <p>Sorting lists cleanly helps organize keyword spreadsheets, configuration keys, and reference lists without opening a spreadsheet editor.</p>
+
+        <h2>How to Use This Tool</h2>
+        <ol><li>Paste one item per line.</li><li>Select your sort mode.</li><li>Click <strong>Sort Lines</strong> and copy or download.</li></ol>
+
+        <h2>How Does It Work?</h2>
+        <p>Alphabetical sorting uses locale-aware <code>localeCompare()</code> so accented characters and mixed casing order naturally.</p>
+
+        <h2>Practical Example</h2>
+        <p><strong>Input:</strong></p>
+        <pre><code>Zebra
+Apple
+Mango</code></pre>
+        <p><strong>Output:</strong></p>
+        <pre><code>Apple
+Mango
+Zebra</code></pre>
+
+        <h2>Common Problems and Solutions</h2>
+        <ul><li><strong>Numbers sorting as text:</strong> Use <strong>Numeric (Low → High)</strong> so 2 comes before 10.</li></ul>
+
+        <h2>Practical Use Cases</h2>
+        <ul><li>Sorting SEO keyword lists.</li><li>Ordering CSS or config entries.</li><li>Reversing chronological log snippets.</li></ul>
+
+        <!-- tooljiva-enriched-v2 -->
+<h2>Features and Capabilities</h2>
+        <ul>
+          <li><strong>8 Sorting Algorithms:</strong> Sort Alphabetical (<code>A → Z</code>), Reverse Alphabetical (<code>Z → A</code>), Shortest First, Longest First, Natural Numeric Ascending (<code>1 → 9</code>), Numeric Descending (<code>9 → 1</code>), Reverse Order, and CSPRNG Fisher-Yates Shuffle.</li>
+          <li><strong>Line Cleanup &amp; Numbering Controls:</strong> Trim outer whitespace, drop blank lines, deduplicate identical entries, toggle case sensitivity, or prepend sequential line numbers (<code>1. </code>).</li>
+        </ul>
+
+        <h2>Additional Practical Examples</h2>
+        <p><strong>Example 2 — Natural Numeric Sorting vs. Standard ASCII Text Sorting:</strong></p>
+        <pre><code>Input:
+item10
+item2
+item1
+
+Numeric / Natural Sort Output:
+item1
+item2
+item10</code></pre>
+
+        <h2>Tips and Best Practices</h2>
+        <ul>
+          <li><strong>Use Numeric mode for logs, prices, and version numbers:</strong> Standard lexicographic sorting places <code>10</code> before <code>2</code>; Numeric mode extracts numbers accurately even inside mixed labels.</li>
+          <li><strong>Combine <em>Unique only</em> with sorting:</strong> Checking <em>Unique only</em> cleans duplicate entries and sorts your list in a single pass.</li>
+        </ul>
+
+        <h2>Sort Modes Reference</h2>
+        <div class="data-table-wrap"><table class="data-table"><thead><tr><th>Mode</th><th>Comparison Rule</th><th>Typical Use Case</th></tr></thead><tbody>
+        <tr><td><strong>A → Z / Z → A</strong></td><td>Locale-aware natural collator</td><td>Keyword lists, glossary terms, config keys</td></tr>
+        <tr><td><strong>Numeric (Low/High)</strong></td><td>Parses signed decimals &amp; scientific notation</td><td>Scores, IDs, prices, metrics</td></tr>
+        <tr><td><strong>Shuffle (Random)</strong></td><td>CSPRNG Fisher-Yates permutation</td><td>Unbiased giveaway draws, A/B sample ordering</td></tr>
+        </tbody></table></div>
+
+        <!-- tooljiva-enriched-v3 -->
+        <h2>Technical Implementation &amp; Limitations</h2>
+        <p>Under the hood, this utility runs on Line sorter supporting Alphabetical (A–Z / Z–A), Natural Numeric (<code>item2</code> before <code>item10</code>), Length, Shuffle (Fisher-Yates), Case-Insensitive, and Deduplicate options. Because execution happens 100% locally in your browser's JavaScript runtime, response times are instantaneous with zero network latency.</p>
+        <ul>
+          <li><strong>Key Technical Limitation:</strong> Sorting happens entirely in browser memory; multi-megabyte datasets should be sorted via OS utilities.</li>
+          <li><strong>Edge-Case Handling:</strong> Handles blank lines, leading/trailing spaces, mixed numbers, and accented Unicode characters via <code>localeCompare</code>.</li>
+        </ul>
+
+        <h2>Practical Workflow &amp; Pro Tip</h2>
+        <p>Combine Natural Numeric sort with Deduplicate to clean version tags, numbered lists, or CSS token exports. Use the <strong>Copy</strong>, <strong>Download</strong>, and <strong>Reset</strong> toolbar actions—or press <code>Expand</code> for a wider workspace—whenever you are working with multi-line inputs or larger files.</p>
+
+        <h2>Privacy and Security</h2>
+        <p>All processing for the Text Sorter runs strictly inside your web browser using native JavaScript and Web APIs. ToolJiva does not transmit, log, or store your input data on any external server.</p>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list" style="margin:var(--space-4) 0 var(--space-8);"><details class="faq-item"><summary>Does it sort case-insensitively?</summary><div class="faq-answer">Yes, A–Z and Z–A modes use case-insensitive locale comparison.<details class="faq-item"><summary>How does Shuffle ensure fair random ordering?</summary><div class="faq-answer">Shuffle uses Fisher-Yates permutation backed by <code>crypto.getRandomValues()</code> with rejection sampling, avoiding the modulo bias of naive <code>Math.random()</code> sorts.</div></details><details class="faq-item"><summary>Can I add line numbers to the sorted list?</summary><div class="faq-answer">Yes. Check <strong>Line numbers</strong> in the toolbar to prefix every output line with <code>1. </code>, <code>2. </code>, and so on.</div></details><details class="faq-item"><summary>What happens if Numeric mode encounters lines without numbers?</summary><div class="faq-answer">Non-numeric lines sort deterministically after numeric rows using locale-aware alphabetical order.</div></details></div></details><details class="faq-item"><summary>Can it handle numbers properly?</summary><div class="faq-answer">Yes, select Numeric mode.</div></details><details class="faq-item"><summary>Does it remove empty lines?</summary><div class="faq-answer">When <strong>Trim &amp; drop empty</strong> is checked, blank lines are dropped.</div></details><details class="faq-item"><summary>Is my list sent to a server?</summary><div class="faq-answer">No, sorting happens locally.</div></details><details class="faq-item"><summary>Can I combine with Remove Duplicates?</summary><div class="faq-answer">Yes, use our Remove Duplicate Lines tool before or after sorting.</div></details></div>
+
+        <h2>Related Tools</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:var(--space-6);"><a class="chip" href="/tools/remove-duplicate-lines">Remove Duplicate Lines</a><a class="chip" href="/tools/remove-extra-spaces">Remove Extra Spaces</a><a class="chip" href="/tools/word-counter">Word Counter</a></div>
+
+        <h2>Further Reading</h2>
+        <ul><li><a href="/blog/how-to-format-json-online">How to Format JSON Online Safely</a></li></ul>
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-logo" href="/">
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+            <span>ToolJiva</span>
+          </a>
+          <p>Fast, free, privacy-first online tools for developers, writers, SEO specialists, and everyday tasks. Processing happens locally inside your browser.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="/category/developer-tools">Developer Tools</a></li>
+            <li><a href="/category/text-tools">Text Tools</a></li>
+            <li><a href="/category/image-tools">Image Tools</a></li>
+            <li><a href="/category/web-seo-tools">Web &amp; SEO Tools</a></li>
+            <li><a href="/category/security-tools">Security Tools</a></li>
+            <li><a href="/category/productivity-tools">Productivity Tools</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Popular Tools</h4>
+          <ul>
+            <li><a href="/tools/json-formatter">JSON Formatter</a></li>
+            <li><a href="/tools/jwt-decoder">JWT Decoder</a></li>
+            <li><a href="/tools/base64-encoder">Base64 Encoder</a></li>
+            <li><a href="/tools/regex-tester">Regex Tester</a></li>
+            <li><a href="/tools/password-generator">Password Generator</a></li>
+            <li><a href="/tools/meta-tag-generator">Meta Tag Generator</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="/tools/">All Tools Directory</a></li>
+            <li><a href="/blog/">Educational Blog</a></li>
+            <li><a href="/blog/how-to-format-json-online">Format JSON Guide</a></li>
+            <li><a href="/blog/json-formatter-vs-json-minifier">Formatter vs Minifier</a></li>
+            <li><a href="/blog/how-to-decode-jwt-tokens">JWT Decoding Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Trust &amp; Legal</h4>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+            <li><a href="/editorial-guidelines">Editorial Guidelines</a></li>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms &amp; Conditions</a></li>
+            <li><a href="/disclaimer">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-current-year>2026</span> ToolJiva. All rights reserved.</span>
+        <span>Built with pure HTML5, CSS3 &amp; Vanilla JavaScript · Client-side privacy by default.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/tools-data.js"></script>
+  <script src="/assets/js/theme.js"></script>
+  <script src="/assets/js/favorites.js"></script>
+  <script src="/assets/js/analytics.js"></script>
+  <script src="/assets/js/ads-config.js"></script>
+  <script src="/assets/js/search.js"></script>
+  <script src="/assets/js/app.js"></script>
+  <script src="/assets/js/tools/text-sorter.js"></script>
+  <script src="/assets/js/tool-ui.js"></script>
+</body>
+</html>

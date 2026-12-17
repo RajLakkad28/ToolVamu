@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Regex Tester Online | ToolJiva</title>
+  <meta name="description" content="Test JavaScript regular expressions in real time with match highlighting, flags (g, i, m, s, u), and capture group inspection.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tooljiva.com/tools/regex-tester">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ToolJiva">
+  <meta property="og:title" content="Regex Tester Online | ToolJiva">
+  <meta property="og:description" content="Test JavaScript regular expressions in real time with match highlighting, flags (g, i, m, s, u), and capture group inspection.">
+  <meta property="og:url" content="https://tooljiva.com/tools/regex-tester">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Regex Tester Online | ToolJiva">
+  <meta name="twitter:description" content="Test JavaScript regular expressions in real time with match highlighting, flags (g, i, m, s, u), and capture group inspection.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/themes.css">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <script>(function(){try{var t=localStorage.getItem('tooljiva-theme');if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)t='dark';document.documentElement.setAttribute('data-theme',t||'light');}catch(e){}})();</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Regex Tester", "url": "https://tooljiva.com/tools/regex-tester", "applicationCategory": "UtilityApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Test JavaScript regular expressions in real time with match highlighting, flags (g, i, m, s, u), and capture group inspection."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tooljiva.com/"}, {"@type": "ListItem", "position": 2, "name": "Developer Tools", "item": "https://tooljiva.com/category/developer-tools"}, {"@type": "ListItem", "position": 3, "name": "Regex Tester", "item": "https://tooljiva.com/tools/regex-tester"}]}</script>
+
+  <meta property="og:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ToolJiva — 50 Free Client-Side Online Tools">
+  <meta name="twitter:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta name="author" content="ToolJiva">
+  <meta name="theme-color" content="#635BFF">
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which regex flavor does this tester use?", "acceptedAnswer": {"@type": "Answer", "text": "It uses JavaScript's standard ECMAScript RegExp engine."}}, {"@type": "Question", "name": "Should I include forward slashes around my pattern?", "acceptedAnswer": {"@type": "Answer", "text": "No. Enter only the pattern body and place flags in the flags input box."}}, {"@type": "Question", "name": "What does the g flag do?", "acceptedAnswer": {"@type": "Answer", "text": "Global search finds all matches across the entire input instead of stopping at the first."}}, {"@type": "Question", "name": "What does the i flag do?", "acceptedAnswer": {"@type": "Answer", "text": "Case-insensitive matching treats uppercase and lowercase letters as equivalent."}}, {"@type": "Question", "name": "Are my test strings uploaded?", "acceptedAnswer": {"@type": "Answer", "text": "No. Everything runs locally in your browser."}}, {"@type": "Question", "name": "How do I see what each part of a regular expression means?", "acceptedAnswer": {"@type": "Answer", "text": "Click the Explain tab above the output pane to inspect a plain-English, token-by-token breakdown of your current regex."}}, {"@type": "Question", "name": "Can I generate JavaScript or Python code from my tested regex?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Switch to the Code tab to copy escaped JavaScript and Python snippets using your active pattern and flags."}}, {"@type": "Question", "name": "Why did the tester block a pattern like (a+)+ on long text?", "acceptedAnswer": {"@type": "Answer", "text": "Nested quantifiers can trigger catastrophic backtracking (ReDoS) that freezes browser tabs. The tester detects high-risk patterns automatically to keep your browser responsive."}}]}</script>
+  <link rel="stylesheet" href="/assets/css/tool-ui.css">
+  <link rel="stylesheet" href="/assets/css/tools/regex-tester.css">
+</head>
+<body data-tj-kind="code" data-tool-slug="regex-tester">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="/" aria-label="ToolJiva Home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+        <span>ToolJiva</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/tools/">All Tools</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">
+            Categories
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a class="dropdown-item" href="/category/developer-tools"><div><strong>Developer Tools</strong><span>Format, validate, encode, decode, and debug JSON, JWT, URLs, U…</span></div></a><a class="dropdown-item" href="/category/text-tools"><div><strong>Text Tools</strong><span>Count words and characters, convert letter casing, clean up wh…</span></div></a><a class="dropdown-item" href="/category/image-tools"><div><strong>Image Tools</strong><span>Compress, resize, crop, convert formats, encode to Base64, and…</span></div></a><a class="dropdown-item" href="/category/web-seo-tools"><div><strong>Web & SEO Tools</strong><span>Generate meta tags, robots.txt, sitemaps, Open Graph previews,…</span></div></a><a class="dropdown-item" href="/category/security-tools"><div><strong>Security & Privacy Tools</strong><span>Generate strong passwords, cryptographic hashes, random string…</span></div></a><a class="dropdown-item" href="/category/productivity-tools"><div><strong>Productivity Tools</strong><span>Convert Unix timestamps, calculate date differences, compare t…</span></div></a>
+          </div>
+        </div>
+        <a class="nav-link" href="/category/developer-tools" aria-current="page">Developer</a>
+        <a class="nav-link" href="/category/text-tools">Text</a>
+        <a class="nav-link" href="/category/web-seo-tools">SEO</a>
+        <a class="nav-link" href="/category/security-tools">Security</a>
+        <a class="nav-link" href="/blog/">Blog</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Search tools">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+          <span class="search-label">Search</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme"></button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <nav class="mobile-nav-list">
+      <a class="mobile-nav-link" href="/">Home</a>
+      <a class="mobile-nav-link" href="/tools/">All Tools (50)</a>
+      <a class="mobile-nav-link" href="/blog/">Educational Blog</a>
+      <div class="mobile-nav-section-label">Categories</div>
+      <a class="mobile-nav-link" href="/category/developer-tools">Developer Tools</a><a class="mobile-nav-link" href="/category/text-tools">Text Tools</a><a class="mobile-nav-link" href="/category/image-tools">Image Tools</a><a class="mobile-nav-link" href="/category/web-seo-tools">Web & SEO Tools</a><a class="mobile-nav-link" href="/category/security-tools">Security & Privacy Tools</a><a class="mobile-nav-link" href="/category/productivity-tools">Productivity Tools</a>
+      <div class="mobile-nav-section-label">Company</div>
+      <a class="mobile-nav-link" href="/about">About Us</a>
+      <a class="mobile-nav-link" href="/contact">Contact</a>
+      <a class="mobile-nav-link" href="/privacy-policy">Privacy Policy</a>
+    </nav>
+  </div>
+  <div class="search-modal-backdrop" id="search-modal-backdrop" role="dialog" aria-modal="true" aria-label="Search ToolJiva">
+    <div class="search-modal">
+      <div class="search-modal-input-wrap">
+        <svg class="hero-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input class="search-modal-input" id="search-modal-input" type="search" placeholder="Search 50 tools (JSON, Base64, JWT, Regex, Password…)" autocomplete="off">
+        <span class="hero-search-kbd">Esc</span>
+      </div>
+      <div class="search-modal-list" id="search-modal-list"></div>
+    </div>
+  </div>
+  <main id="main-content">
+
+    <section class="tool-page-header">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/category/developer-tools">Developer Tools</a><span aria-hidden="true">/</span><span aria-current="page">Regex Tester</span></nav>
+        <h1>Regex Tester</h1>
+        <p class="tool-page-intro">Write and debug JavaScript regular expressions with instant match highlighting, flag controls, and detailed capture group breakdowns.</p>
+        <div class="tool-meta-bar">
+          <span class="badge badge-live">Live &amp; Tested</span>
+          <span class="badge badge-category">Developer Tools</span>
+          <span>100% Client-Side · Zero Uploads · Free</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="tool-workspace">
+        
+        <div class="tool-toolbar">
+          <div class="tool-toolbar-group">
+            <span style="font-size:0.84rem;font-weight:600;color:var(--color-text-secondary);">Live Regex Workbench (Web Worker isolated)</span>
+          </div>
+          <div class="tool-toolbar-group">
+            <button class="btn btn-secondary btn-sm" id="btn-copy-matches" type="button">Copy Matches</button>
+            <button class="btn btn-secondary btn-sm" id="btn-export-matches" type="button">Export JSON</button>
+            <button class="btn btn-secondary btn-sm" id="btn-sample" type="button">Load Sample</button>
+            <button class="btn btn-danger-ghost btn-sm" id="btn-clear" type="button">Clear</button>
+          </div>
+        </div>
+        <div class="tool-body">
+          <div class="regex-bar">
+            <span class="regex-delim" aria-hidden="true">/</span>
+            <input class="tool-input mono" id="regex-pattern" type="text" placeholder="Enter regular expression pattern…" value="\b[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}\b" aria-label="Regular expression pattern" style="flex:1;min-width:180px;">
+            <span class="regex-delim" aria-hidden="true">/</span>
+            <input class="tool-input mono regex-flags-input" id="regex-flags" type="text" value="gi" placeholder="flags" aria-label="Regex flags">
+          </div>
+          <div class="control-row" style="gap:8px;margin-bottom:var(--space-3);">
+            <span style="font-size:0.78rem;font-weight:600;color:var(--color-text-secondary);">Presets:</span>
+            <button class="chip" type="button" data-preset="\b[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}\b" data-sample-text="Reach us at hello@tooljiva.com or support@example.org.">Email</button>
+            <button class="chip" type="button" data-preset="https?:\/\/[^\s]+" data-sample-text="Visit https://tooljiva.com/tools/ or http://example.org/docs.">URL</button>
+            <button class="chip" type="button" data-preset="\b\d{4}-\d{2}-\d{2}\b" data-sample-text="Dates: 2026-01-15, 2026-12-16, and invalid 26-12-16.">ISO Date</button>
+            <button class="chip" type="button" data-preset="#(?:[0-9a-fA-F]{3}|[0-9a-fA-F]{6})\b" data-sample-text="Brand colors: #635BFF, #fff, and #16A34A.">Hex Color</button>
+            <button class="chip" type="button" data-preset="\b(?:\d{1,3}\.){3}\d{1,3}\b" data-sample-text="Servers: 192.168.1.1 and 10.0.0.25.">IPv4</button>
+            <button class="chip" type="button" data-preset="^[a-z0-9]+(?:-[a-z0-9]+)*$" data-sample-text="json-formatter-v2">URL Slug</button>
+            <span style="margin-left:auto;display:inline-flex;gap:10px;align-items:center;">
+              <label class="checkbox-label" style="font-size:0.8rem;"><input type="checkbox" data-flag="g"> g</label>
+              <label class="checkbox-label" style="font-size:0.8rem;"><input type="checkbox" data-flag="i"> i</label>
+              <label class="checkbox-label" style="font-size:0.8rem;"><input type="checkbox" data-flag="m"> m</label>
+              <label class="checkbox-label" style="font-size:0.8rem;"><input type="checkbox" data-flag="s"> s</label>
+            </span>
+          </div>
+          <div class="chip-bar" aria-label="Insert regex token">
+            <span style="font-size:0.76rem;font-weight:600;color:var(--color-text-secondary);">Insert token:</span>
+            <button class="chip-btn" type="button" data-token="\d+">\d+</button>
+            <button class="chip-btn" type="button" data-token="\w+">\w+</button>
+            <button class="chip-btn" type="button" data-token="[A-Za-z0-9_-]+">[A-Za-z0-9_-]+</button>
+            <button class="chip-btn" type="button" data-token="(?&lt;name&gt;...)">(?&lt;name&gt;...)</button>
+            <button class="chip-btn" type="button" data-token="(?:...)">(?:...)</button>
+            <button class="chip-btn" type="button" data-token="(?=...)">(?=...) lookahead</button>
+          </div>
+          <div class="tool-panes">
+            <div class="tool-pane">
+              <label class="tool-label" for="regex-text"><span>Test String</span></label>
+              <textarea class="tool-textarea mono" id="regex-text" spellcheck="false">Reach us at hello@tooljiva.com or support@example.org for questions.</textarea>
+            </div>
+            <div class="tool-pane">
+              <div class="tool-label">
+                <span>Output</span>
+                <span class="view-tabs" role="tablist" aria-label="Regex output view">
+                  <button class="view-tab active" id="tab-hl" type="button" role="tab">Highlights</button>
+                  <button class="view-tab" id="tab-sub" type="button" role="tab">Replace</button>
+                  <button class="view-tab" id="tab-explain" type="button" role="tab">Explain</button>
+                  <button class="view-tab" id="tab-code" type="button" role="tab">Code</button>
+                </span>
+              </div>
+              <div class="tool-output-box" id="regex-preview" style="white-space:pre-wrap;" aria-live="polite"></div>
+              <div id="regex-sub-wrap" style="display:none;flex-direction:column;gap:8px;flex:1;">
+                <input class="tool-input mono" id="regex-replace" type="text" placeholder="Replacement string (supports $1, $&, $<name>)" aria-label="Regex replacement string" style="padding:8px 10px;font-size:0.84rem;">
+                <pre class="tool-output-box" id="regex-replaced-out" style="min-height:185px;flex:1;" aria-live="polite"></pre>
+              </div>
+              <div class="tool-output-box" id="regex-explain-out" style="display:none;font-family:var(--font-sans);white-space:normal;" aria-live="polite"></div>
+              <pre class="tool-output-box" id="regex-code-out" style="display:none;" aria-live="polite"></pre>
+            </div>
+          </div>
+          <div class="tool-status" id="tool-status" role="status"></div>
+          <div style="margin-top:var(--space-4);border:1px solid var(--color-border);border-radius:var(--radius-sm);overflow:hidden;" id="regex-matches"></div>
+        </div>
+      </div>
+
+      <div class="ad-slot" data-ad-slot="afterTool" aria-label="Advertisement placeholder">
+  <span class="ad-slot-label">Advertisement Placeholder</span>
+  <span>AdSense placeholder — disabled until publisher approval. Never placed inside tool inputs.</span>
+</div>
+
+      <article class="prose" style="padding:var(--space-6) 0 var(--space-16);">
+        <div class="quick-answer-box">
+          <strong>Quick Answer</strong>
+          <p>A Regex Tester compiles your pattern and flags against a sample string using JavaScript's RegExp engine, highlighting every match and listing capture groups in real time.</p>
+        </div>
+
+        <h2>What Is the Regex Tester?</h2>
+        <p>Regular expressions (regex) let you search, validate, and extract structured text efficiently. Because small typos in escaping or quantifiers can break a pattern, live visual testing saves significant debugging time.</p>
+
+        <h2>How to Use This Tool</h2>
+        <ol><li>Enter your pattern without surrounding slashes.</li><li>Set flags such as <code>g</code> (global), <code>i</code> (case-insensitive), or <code>m</code> (multiline).</li><li>Type or paste your test text to see highlighted matches and capture groups immediately.</li></ol>
+
+        <h2>How Does It Work?</h2>
+        <p>The tester constructs a native JavaScript <code>new RegExp(pattern, flags)</code> object inside a safe try/catch block and iterates matches (capped safely against zero-length infinite loops).</p>
+
+        <h2>Practical Example</h2>
+        <p><strong>Input:</strong></p>
+        <pre><code>Pattern: (\d{4})-(\d{2})-(\d{2}) | Text: Date: 2026-12-16</code></pre>
+        <p><strong>Output:</strong></p>
+        <pre><code>Match #1: 2026-12-16 | Group 1: 2026 · Group 2: 12 · Group 3: 16</code></pre>
+
+        <h2>Common Problems and Solutions</h2>
+        <ul><li><strong>Forgetting the g flag:</strong> Without <code>g</code>, JavaScript stops after finding the very first match.</li><li><strong>Unescaped special characters:</strong> Characters like <code>.</code>, <code>?</code>, <code>+</code>, and <code>( )</code> have special meaning; escape them with a backslash to match literally.</li></ul>
+
+        <h2>Practical Use Cases</h2>
+        <ul><li>Validating email, slug, or version strings.</li><li>Extracting dates, prices, or IDs from logs.</li><li>Testing find-and-replace patterns before running them in your IDE.</li></ul>
+
+        <!-- tooljiva-enriched-v2 -->
+<h2>Features and Capabilities</h2>
+        <ul>
+          <li><strong>Real-Time Match Highlighting &amp; Capture Groups:</strong> Highlights every match inline and breaks down full matches, positional groups (<code>$1</code>, <code>$2</code>), and named groups (<code>(?&lt;name&gt;...)</code>) in a structured table.</li>
+          <li><strong>Plain-English Pattern Explainer:</strong> Switch to the <strong>Explain</strong> tab to read a token-by-token breakdown of anchors, quantifiers, character classes, and lookarounds.</li>
+          <li><strong>Replace Preview &amp; Multi-Language Code Export:</strong> Test substitution strings safely in the <strong>Replace</strong> tab, export matches as JSON, or copy ready-to-run JavaScript and Python snippets from the <strong>Code</strong> tab.</li>
+          <li><strong>ReDoS Protection &amp; Cookbook Presets:</strong> Guards against catastrophic backtracking patterns on long inputs and includes one-click presets for Email, URL, ISO Date, Hex Color, IPv4, and URL Slugs.</li>
+        </ul>
+
+        <h2>Additional Practical Examples</h2>
+        <p><strong>Example 2 — Extracting Named Capture Groups:</strong></p>
+        <pre><code>Pattern: (?&lt;year&gt;\d{4})-(?&lt;month&gt;\d{2})-(?&lt;day&gt;\d{2})
+Text:    Release date: 2026-12-17
+Match:   year="2026", month="12", day="17"</code></pre>
+        <p><strong>Example 3 — Live Substitution with Backreferences:</strong></p>
+        <pre><code>Pattern: (\w+)@(\w+\.\w+)
+Replace: $1 [at] $2
+Output:  support [at] tooljiva.com</code></pre>
+
+        <h2>Tips and Best Practices</h2>
+        <ul>
+          <li><strong>Prefer non-greedy quantifiers when parsing delimiters:</strong> Using <code>.*?</code> instead of <code>.*</code> stops at the first closing quote or tag rather than spanning the entire document.</li>
+          <li><strong>Avoid nested quantifiers on untrusted input:</strong> Patterns like <code>(a+)+</code> can cause exponential backtracking (ReDoS). Use negated character classes such as <code>[^"]+</code> instead.</li>
+          <li><strong>Use non-capturing groups <code>(?:...)</code> for grouping without capture overhead:</strong> This keeps your capture group indices clean and improves matching clarity.</li>
+        </ul>
+
+        <h2>Common Regex Flag Reference</h2>
+        <div class="data-table-wrap"><table class="data-table"><thead><tr><th>Flag</th><th>Name</th><th>Behavior in JavaScript RegExp</th></tr></thead><tbody>
+        <tr><td><code>g</code></td><td>Global</td><td>Finds all matches instead of stopping after the first match</td></tr>
+        <tr><td><code>i</code></td><td>Ignore Case</td><td>Matches uppercase and lowercase letters equivalently</td></tr>
+        <tr><td><code>m</code></td><td>Multiline</td><td>Makes <code>^</code> and <code>$</code> match start/end of every line</td></tr>
+        <tr><td><code>s</code></td><td>DotAll</td><td>Allows <code>.</code> to match newline characters (<code>
+</code>)</td></tr>
+        </tbody></table></div>
+
+        <h2>Privacy and Security</h2>
+        <p>All processing for the Regex Tester runs strictly inside your web browser using native JavaScript and Web APIs. ToolJiva does not transmit, log, or store your input data on any external server.</p>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list" style="margin:var(--space-4) 0 var(--space-8);"><details class="faq-item"><summary>Which regex flavor does this tester use?</summary><div class="faq-answer">It uses JavaScript's standard ECMAScript RegExp engine.<details class="faq-item"><summary>How do I see what each part of a regular expression means?</summary><div class="faq-answer">Click the <strong>Explain</strong> tab above the output pane to inspect a plain-English, token-by-token breakdown of your current regex.</div></details><details class="faq-item"><summary>Can I generate JavaScript or Python code from my tested regex?</summary><div class="faq-answer">Yes. Switch to the <strong>Code</strong> tab to copy escaped JavaScript and Python snippets using your active pattern and flags.</div></details><details class="faq-item"><summary>Why did the tester block a pattern like (a+)+ on long text?</summary><div class="faq-answer">Nested quantifiers can trigger catastrophic backtracking (ReDoS) that freezes browser tabs. The tester detects high-risk patterns automatically to keep your browser responsive.</div></details></div></details><details class="faq-item"><summary>Should I include forward slashes around my pattern?</summary><div class="faq-answer">No. Enter only the pattern body and place flags in the flags input box.</div></details><details class="faq-item"><summary>What does the g flag do?</summary><div class="faq-answer">Global search finds all matches across the entire input instead of stopping at the first.</div></details><details class="faq-item"><summary>What does the i flag do?</summary><div class="faq-answer">Case-insensitive matching treats uppercase and lowercase letters as equivalent.</div></details><details class="faq-item"><summary>Are my test strings uploaded?</summary><div class="faq-answer">No. Everything runs locally in your browser.</div></details></div>
+
+        <h2>Related Tools</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:var(--space-6);"><a class="chip" href="/tools/case-converter">Case Converter</a><a class="chip" href="/tools/word-counter">Word Counter</a><a class="chip" href="/tools/json-formatter">JSON Formatter</a></div>
+
+        <h2>Further Reading</h2>
+        <ul><li><a href="/blog/how-to-format-json-online">How to Format JSON Online Safely</a></li></ul>
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-logo" href="/">
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+            <span>ToolJiva</span>
+          </a>
+          <p>Fast, free, privacy-first online tools for developers, writers, SEO specialists, and everyday tasks. Processing happens locally inside your browser.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="/category/developer-tools">Developer Tools</a></li>
+            <li><a href="/category/text-tools">Text Tools</a></li>
+            <li><a href="/category/image-tools">Image Tools</a></li>
+            <li><a href="/category/web-seo-tools">Web &amp; SEO Tools</a></li>
+            <li><a href="/category/security-tools">Security Tools</a></li>
+            <li><a href="/category/productivity-tools">Productivity Tools</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Popular Tools</h4>
+          <ul>
+            <li><a href="/tools/json-formatter">JSON Formatter</a></li>
+            <li><a href="/tools/jwt-decoder">JWT Decoder</a></li>
+            <li><a href="/tools/base64-encoder">Base64 Encoder</a></li>
+            <li><a href="/tools/regex-tester">Regex Tester</a></li>
+            <li><a href="/tools/password-generator">Password Generator</a></li>
+            <li><a href="/tools/meta-tag-generator">Meta Tag Generator</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="/tools/">All Tools Directory</a></li>
+            <li><a href="/blog/">Educational Blog</a></li>
+            <li><a href="/blog/how-to-format-json-online">Format JSON Guide</a></li>
+            <li><a href="/blog/json-formatter-vs-json-minifier">Formatter vs Minifier</a></li>
+            <li><a href="/blog/how-to-decode-jwt-tokens">JWT Decoding Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Trust &amp; Legal</h4>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+            <li><a href="/editorial-guidelines">Editorial Guidelines</a></li>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms &amp; Conditions</a></li>
+            <li><a href="/disclaimer">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-current-year>2026</span> ToolJiva. All rights reserved.</span>
+        <span>Built with pure HTML5, CSS3 &amp; Vanilla JavaScript · Client-side privacy by default.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/tools-data.js"></script>
+  <script src="/assets/js/theme.js"></script>
+  <script src="/assets/js/favorites.js"></script>
+  <script src="/assets/js/analytics.js"></script>
+  <script src="/assets/js/ads-config.js"></script>
+  <script src="/assets/js/search.js"></script>
+  <script src="/assets/js/app.js"></script>
+  <script src="/assets/js/tools/regex-tester.js"></script>
+  <script src="/assets/js/tool-ui.js"></script>
+</body>
+</html>

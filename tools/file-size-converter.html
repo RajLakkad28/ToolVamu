@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>File Size Converter | ToolJiva</title>
+  <meta name="description" content="Convert instantly between decimal SI units (KB, MB, GB, TB) and binary IEC units (KiB, MiB, GiB) in your browser.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tooljiva.com/tools/file-size-converter">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ToolJiva">
+  <meta property="og:title" content="File Size Converter | ToolJiva">
+  <meta property="og:description" content="Convert instantly between decimal SI units (KB, MB, GB, TB) and binary IEC units (KiB, MiB, GiB) in your browser.">
+  <meta property="og:url" content="https://tooljiva.com/tools/file-size-converter">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="File Size Converter | ToolJiva">
+  <meta name="twitter:description" content="Convert instantly between decimal SI units (KB, MB, GB, TB) and binary IEC units (KiB, MiB, GiB) in your browser.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/themes.css">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <script>(function(){try{var t=localStorage.getItem('tooljiva-theme');if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)t='dark';document.documentElement.setAttribute('data-theme',t||'light');}catch(e){}})();</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "File Size Converter", "url": "https://tooljiva.com/tools/file-size-converter", "applicationCategory": "UtilityApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Convert instantly between decimal SI units (KB, MB, GB, TB) and binary IEC units (KiB, MiB, GiB) in your browser."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tooljiva.com/"}, {"@type": "ListItem", "position": 2, "name": "Productivity Tools", "item": "https://tooljiva.com/category/productivity-tools"}, {"@type": "ListItem", "position": 3, "name": "File Size Converter", "item": "https://tooljiva.com/tools/file-size-converter"}]}</script>
+
+  <meta property="og:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ToolJiva — 50 Free Client-Side Online Tools">
+  <meta name="twitter:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta name="author" content="ToolJiva">
+  <meta name="theme-color" content="#635BFF">
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the difference between MB and MiB?", "acceptedAnswer": {"@type": "Answer", "text": "1 MB = 1,000,000 bytes; 1 MiB = 1,048,576 bytes."}}, {"@type": "Question", "name": "Does it update as I type?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, all 8 units recalculate instantaneously."}}, {"@type": "Question", "name": "Does it support decimals?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, enter fractional values like 2.5 ."}}, {"@type": "Question", "name": "Is it private?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, purely client-side."}}, {"@type": "Question", "name": "Which standard do hard drive makers use?", "acceptedAnswer": {"@type": "Answer", "text": "Decimal SI units (powers of 1,000)."}}, {"@type": "Question", "name": "How do I calculate download time for my exact internet speed?", "acceptedAnswer": {"@type": "Answer", "text": "Enter your connection speed in the Custom Speed (Mbps) box in the toolbar—the fourth transfer-time card updates automatically."}}, {"@type": "Question", "name": "Can I click any converted unit card to copy it?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Clicking any unit card copies the formatted number and unit directly to your clipboard."}}, {"@type": "Question", "name": "Does it support Petabytes and Pebibytes?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, both PB (10¹⁵ B) and PiB (1024⁵ B) are supported."}}]}</script>
+  <link rel="stylesheet" href="/assets/css/tool-ui.css">
+  <link rel="stylesheet" href="/assets/css/tools/file-size-converter.css">
+</head>
+<body data-tj-kind="convert" data-tool-slug="file-size-converter">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="/" aria-label="ToolJiva Home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+        <span>ToolJiva</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/tools/">All Tools</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">
+            Categories
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a class="dropdown-item" href="/category/developer-tools"><div><strong>Developer Tools</strong><span>Format, validate, encode, decode, and debug JSON, JWT, URLs, U…</span></div></a><a class="dropdown-item" href="/category/text-tools"><div><strong>Text Tools</strong><span>Count words and characters, convert letter casing, clean up wh…</span></div></a><a class="dropdown-item" href="/category/image-tools"><div><strong>Image Tools</strong><span>Compress, resize, crop, convert formats, encode to Base64, and…</span></div></a><a class="dropdown-item" href="/category/web-seo-tools"><div><strong>Web & SEO Tools</strong><span>Generate meta tags, robots.txt, sitemaps, Open Graph previews,…</span></div></a><a class="dropdown-item" href="/category/security-tools"><div><strong>Security & Privacy Tools</strong><span>Generate strong passwords, cryptographic hashes, random string…</span></div></a><a class="dropdown-item" href="/category/productivity-tools"><div><strong>Productivity Tools</strong><span>Convert Unix timestamps, calculate date differences, compare t…</span></div></a>
+          </div>
+        </div>
+        <a class="nav-link" href="/category/developer-tools">Developer</a>
+        <a class="nav-link" href="/category/text-tools">Text</a>
+        <a class="nav-link" href="/category/web-seo-tools">SEO</a>
+        <a class="nav-link" href="/category/security-tools">Security</a>
+        <a class="nav-link" href="/blog/">Blog</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Search tools">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+          <span class="search-label">Search</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme"></button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <nav class="mobile-nav-list">
+      <a class="mobile-nav-link" href="/">Home</a>
+      <a class="mobile-nav-link" href="/tools/">All Tools (50)</a>
+      <a class="mobile-nav-link" href="/blog/">Educational Blog</a>
+      <div class="mobile-nav-section-label">Categories</div>
+      <a class="mobile-nav-link" href="/category/developer-tools">Developer Tools</a><a class="mobile-nav-link" href="/category/text-tools">Text Tools</a><a class="mobile-nav-link" href="/category/image-tools">Image Tools</a><a class="mobile-nav-link" href="/category/web-seo-tools">Web & SEO Tools</a><a class="mobile-nav-link" href="/category/security-tools">Security & Privacy Tools</a><a class="mobile-nav-link" href="/category/productivity-tools">Productivity Tools</a>
+      <div class="mobile-nav-section-label">Company</div>
+      <a class="mobile-nav-link" href="/about">About Us</a>
+      <a class="mobile-nav-link" href="/contact">Contact</a>
+      <a class="mobile-nav-link" href="/privacy-policy">Privacy Policy</a>
+    </nav>
+  </div>
+  <div class="search-modal-backdrop" id="search-modal-backdrop" role="dialog" aria-modal="true" aria-label="Search ToolJiva">
+    <div class="search-modal">
+      <div class="search-modal-input-wrap">
+        <svg class="hero-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input class="search-modal-input" id="search-modal-input" type="search" placeholder="Search 50 tools (JSON, Base64, JWT, Regex, Password…)" autocomplete="off">
+        <span class="hero-search-kbd">Esc</span>
+      </div>
+      <div class="search-modal-list" id="search-modal-list"></div>
+    </div>
+  </div>
+  <main id="main-content">
+
+    <section class="tool-page-header">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/category/productivity-tools">Productivity Tools</a><span aria-hidden="true">/</span><span aria-current="page">File Size Converter</span></nav>
+        <h1>File Size Converter</h1>
+        <p class="tool-page-intro">Convert storage sizes accurately between Bytes, decimal SI units (KB, MB, GB, TB), and binary IEC units (KiB, MiB, GiB).</p>
+        <div class="tool-meta-bar">
+          <span class="badge badge-live">Live &amp; Tested</span>
+          <span class="badge badge-category">Productivity Tools</span>
+          <span>100% Client-Side · Zero Uploads · Free</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="tool-workspace">
+        <div class="tool-toolbar"><div class="tool-toolbar-group"><input class="tool-input mono" id="fs-val" type="number" min="0" step="any" value="1" aria-label="File size numeric value" style="width:140px;padding:5px 10px;"><select class="tool-select" id="fs-unit" aria-label="Source unit" style="width:auto;padding:5px 10px;font-size:0.84rem;"><option value="B">Bytes (B)</option><option value="KB">Kilobytes (KB)</option><option value="MB" selected>Megabytes (MB)</option><option value="GB">Gigabytes (GB)</option><option value="TB">Terabytes (TB)</option><option value="PB">Petabytes (PB)</option><option value="KiB">Kibibytes (KiB)</option><option value="MiB">Mebibytes (MiB)</option><option value="GiB">Gibibytes (GiB)</option><option value="TiB">Tebibytes (TiB)</option><option value="PiB">Pebibytes (PiB)</option></select></div><div class="tool-toolbar-group"><label for="fs-mbps" style="font-size:0.84rem;font-weight:600;">Custom Speed (Mbps):</label><input class="tool-input mono" id="fs-mbps" type="number" min="0.1" step="any" value="250" style="width:90px;padding:5px 8px;"></div></div><div class="tool-body"><div class="chip-bar settings-panel" style="margin-bottom:var(--space-4);"><span style="font-size:0.78rem;font-weight:600;color:var(--color-text-secondary);">Quick Size Presets:</span><button class="chip-btn" type="button" data-fs-preset="10:MB">10 MB Attach</button><button class="chip-btn" type="button" data-fs-preset="700:MB">700 MB CD</button><button class="chip-btn" type="button" data-fs-preset="4.7:GB">4.7 GB DVD</button><button class="chip-btn" type="button" data-fs-preset="50:GB">50 GB Blu-ray</button><button class="chip-btn" type="button" data-fs-preset="1:TB">1 TB Drive</button></div><div class="tool-stats-grid" id="fs-out" style="grid-template-columns:repeat(3,minmax(0,1fr));"></div><div class="result-panel" style="margin-top:var(--space-5);"><div class="panel-heading">Estimated Transfer Time (Download / Upload)</div><div class="tool-stats-grid" id="fs-dl" style="grid-template-columns:repeat(4,minmax(0,1fr));margin:0;"></div></div></div>
+      </div>
+
+      <div class="ad-slot" data-ad-slot="afterTool" aria-label="Advertisement placeholder">
+  <span class="ad-slot-label">Advertisement Placeholder</span>
+  <span>AdSense placeholder — disabled until publisher approval. Never placed inside tool inputs.</span>
+</div>
+
+      <article class="prose" style="padding:var(--space-6) 0 var(--space-16);">
+        <div class="quick-answer-box">
+          <strong>Quick Answer</strong>
+          <p>Decimal SI units scale by powers of 1,000 (1 MB = 1,000,000 bytes), while binary IEC units scale by powers of 1,024 (1 MiB = 1,048,576 bytes).</p>
+        </div>
+
+        <h2>What Is the File Size Converter?</h2>
+        <p>Storage drives advertise capacity in decimal GB (1,000³), while operating systems often display binary GiB (1,024³). Seeing both side by side removes confusion immediately.</p>
+
+        <h2>How to Use This Tool</h2>
+        <ol><li>Enter any numeric size.</li><li>Select the source unit (SI or IEC).</li><li>Read every converted value instantly below.</li></ol>
+
+        <h2>How Does It Work?</h2>
+        <p>The input is normalized to exact bytes and divided by each unit's exact multiplier (1000ⁿ or 1024ⁿ).</p>
+
+        <h2>Practical Example</h2>
+        <p><strong>Input:</strong></p>
+        <pre><code>1 GB (decimal)</code></pre>
+        <p><strong>Output:</strong></p>
+        <pre><code>1,000 MB · 1,000,000,000 B · 0.9313 GiB</code></pre>
+
+        <h2>Common Problems and Solutions</h2>
+        <ul><li><strong>Why a 1 TB drive shows ~931 GB in Windows:</strong> Windows reports binary TiB/GiB labeled as TB/GB, creating the ~7% display difference.</li></ul>
+
+        <h2>Practical Use Cases</h2>
+        <ul><li>Checking upload/API payload limits.</li><li>Comparing cloud storage quotas.</li><li>Estimating bandwidth or backup sizes.</li></ul>
+
+        <!-- tooljiva-enriched-v2 -->
+<h2>Features and Capabilities</h2>
+        <ul>
+          <li><strong>Full SI Decimal &amp; IEC Binary Coverage:</strong> Converts simultaneously across <code>B</code>, <code>KB</code>, <code>MB</code>, <code>GB</code>, <code>TB</code>, <code>PB</code> (powers of 1,000), <code>KiB</code>, <code>MiB</code>, <code>GiB</code>, <code>TiB</code>, <code>PiB</code> (powers of 1,024), and <code>bits</code>.</li>
+          <li><strong>Storage Presets &amp; Custom Transfer Speed Calculator:</strong> Jump to common media sizes (10 MB, 700 MB CD, 4.7 GB DVD, 50 GB Blu-ray, 1 TB Drive) and estimate transfer duration at 10 Mbps, 100 Mbps, 1 Gbps, or any custom Mbps speed.</li>
+        </ul>
+
+        <h2>Additional Practical Examples</h2>
+        <p><strong>Example 2 — Explaining Why a 1 TB SSD Shows ~931 GiB in Windows:</strong></p>
+        <pre><code>Input:  1 TB (1,000,000,000,000 bytes)
+Output: 1,000 GB (SI) · 931.322575 GiB (IEC binary) · 0.90949 TiB</code></pre>
+
+        <h2>Tips and Best Practices</h2>
+        <ul>
+          <li><strong>Remember 8 bits = 1 byte when reading ISP speeds:</strong> Network bandwidth is quoted in Mega<strong>bits</strong> per second (Mbps), while file sizes are measured in Mega<strong>bytes</strong> (MB)—divide Mbps by 8 for theoretical max MB/s.</li>
+          <li><strong>Check cloud provider billing units:</strong> AWS S3, Cloudflare R2, and many object stores quote storage in binary GiB or decimal GB differently—verify whether your quota is <code>1024³</code> or <code>1000³</code>.</li>
+        </ul>
+
+        <h2>SI Decimal vs. IEC Binary Multipliers</h2>
+        <div class="data-table-wrap"><table class="data-table"><thead><tr><th>Unit</th><th>Exact Bytes</th><th>Used By</th></tr></thead><tbody>
+        <tr><td><code>1 MB</code> (Decimal SI)</td><td><code>1,000,000 B</code></td><td>Storage drive manufacturers, macOS Finder, networking</td></tr>
+        <tr><td><code>1 MiB</code> (Binary IEC)</td><td><code>1,048,576 B</code></td><td>RAM modules, Linux/Windows OS internals</td></tr>
+        </tbody></table></div>
+
+        <!-- tooljiva-enriched-v3 -->
+        <h2>Technical Implementation &amp; Limitations</h2>
+        <p>Under the hood, this utility runs on Dual-standard converter supporting both IEC binary prefixes (KiB, MiB, GiB — powers of 1024) and SI decimal prefixes (KB, MB, GB — powers of 1000), plus bit-rate transfer estimates. Because execution happens 100% locally in your browser's JavaScript runtime, response times are instantaneous with zero network latency.</p>
+        <ul>
+          <li><strong>Key Technical Limitation:</strong> Actual download durations in production depend on TCP/TLS handshake latency, packet loss, and server throttling rather than raw link bandwidth alone.</li>
+          <li><strong>Edge-Case Handling:</strong> Formats tiny byte counts, multi-terabyte storage pools, and decimal inputs without scientific-notation confusion.</li>
+        </ul>
+
+        <h2>Practical Workflow &amp; Pro Tip</h2>
+        <p>Check both 1000-based (drive manufacturer) and 1024-based (OS reporting) units when sizing cloud storage volumes. Use the <strong>Copy</strong>, <strong>Download</strong>, and <strong>Reset</strong> toolbar actions—or press <code>Expand</code> for a wider workspace—whenever you are working with multi-line inputs or larger files.</p>
+
+        <h2>Privacy and Security</h2>
+        <p>All processing for the File Size Converter runs strictly inside your web browser using native JavaScript and Web APIs. ToolJiva does not transmit, log, or store your input data on any external server.</p>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list" style="margin:var(--space-4) 0 var(--space-8);"><details class="faq-item"><summary>What is the difference between MB and MiB?</summary><div class="faq-answer">1 MB = 1,000,000 bytes; 1 MiB = 1,048,576 bytes.<details class="faq-item"><summary>How do I calculate download time for my exact internet speed?</summary><div class="faq-answer">Enter your connection speed in the <strong>Custom Speed (Mbps)</strong> box in the toolbar—the fourth transfer-time card updates automatically.</div></details><details class="faq-item"><summary>Can I click any converted unit card to copy it?</summary><div class="faq-answer">Yes. Clicking any unit card copies the formatted number and unit directly to your clipboard.</div></details><details class="faq-item"><summary>Does it support Petabytes and Pebibytes?</summary><div class="faq-answer">Yes, both <code>PB</code> (10¹⁵ B) and <code>PiB</code> (1024⁵ B) are supported.</div></details></div></details><details class="faq-item"><summary>Does it update as I type?</summary><div class="faq-answer">Yes, all 8 units recalculate instantaneously.</div></details><details class="faq-item"><summary>Does it support decimals?</summary><div class="faq-answer">Yes, enter fractional values like <code>2.5</code>.</div></details><details class="faq-item"><summary>Is it private?</summary><div class="faq-answer">Yes, purely client-side.</div></details><details class="faq-item"><summary>Which standard do hard drive makers use?</summary><div class="faq-answer">Decimal SI units (powers of 1,000).</div></details></div>
+
+        <h2>Related Tools</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:var(--space-6);"><a class="chip" href="/tools/image-compressor">Image Compressor</a><a class="chip" href="/tools/json-minifier">JSON Minifier</a><a class="chip" href="/tools/csv-viewer">CSV Viewer</a></div>
+
+        <h2>Further Reading</h2>
+        <ul><li><a href="/blog/json-formatter-vs-json-minifier">JSON Formatter vs JSON Minifier</a></li></ul>
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-logo" href="/">
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+            <span>ToolJiva</span>
+          </a>
+          <p>Fast, free, privacy-first online tools for developers, writers, SEO specialists, and everyday tasks. Processing happens locally inside your browser.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="/category/developer-tools">Developer Tools</a></li>
+            <li><a href="/category/text-tools">Text Tools</a></li>
+            <li><a href="/category/image-tools">Image Tools</a></li>
+            <li><a href="/category/web-seo-tools">Web &amp; SEO Tools</a></li>
+            <li><a href="/category/security-tools">Security Tools</a></li>
+            <li><a href="/category/productivity-tools">Productivity Tools</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Popular Tools</h4>
+          <ul>
+            <li><a href="/tools/json-formatter">JSON Formatter</a></li>
+            <li><a href="/tools/jwt-decoder">JWT Decoder</a></li>
+            <li><a href="/tools/base64-encoder">Base64 Encoder</a></li>
+            <li><a href="/tools/regex-tester">Regex Tester</a></li>
+            <li><a href="/tools/password-generator">Password Generator</a></li>
+            <li><a href="/tools/meta-tag-generator">Meta Tag Generator</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="/tools/">All Tools Directory</a></li>
+            <li><a href="/blog/">Educational Blog</a></li>
+            <li><a href="/blog/how-to-format-json-online">Format JSON Guide</a></li>
+            <li><a href="/blog/json-formatter-vs-json-minifier">Formatter vs Minifier</a></li>
+            <li><a href="/blog/how-to-decode-jwt-tokens">JWT Decoding Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Trust &amp; Legal</h4>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+            <li><a href="/editorial-guidelines">Editorial Guidelines</a></li>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms &amp; Conditions</a></li>
+            <li><a href="/disclaimer">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-current-year>2026</span> ToolJiva. All rights reserved.</span>
+        <span>Built with pure HTML5, CSS3 &amp; Vanilla JavaScript · Client-side privacy by default.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/tools-data.js"></script>
+  <script src="/assets/js/theme.js"></script>
+  <script src="/assets/js/favorites.js"></script>
+  <script src="/assets/js/analytics.js"></script>
+  <script src="/assets/js/ads-config.js"></script>
+  <script src="/assets/js/search.js"></script>
+  <script src="/assets/js/app.js"></script>
+  <script src="/assets/js/tools/file-size-converter.js"></script>
+  <script src="/assets/js/tool-ui.js"></script>
+</body>
+</html>

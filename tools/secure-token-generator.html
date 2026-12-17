@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Secure Token Generator — API Keys, CSRF &amp; Secrets | ToolJiva</title>
+  <meta name="description" content="Generate cryptographically secure API keys, session secrets, and CSRF tokens locally using crypto.getRandomValues() in Hex or Base64URL.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tooljiva.com/tools/secure-token-generator">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ToolJiva">
+  <meta property="og:title" content="Secure Token Generator — API Keys, CSRF &amp; Secrets | ToolJiva">
+  <meta property="og:description" content="Generate cryptographically secure API keys, session secrets, and CSRF tokens locally using crypto.getRandomValues() in Hex or Base64URL.">
+  <meta property="og:url" content="https://tooljiva.com/tools/secure-token-generator">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Secure Token Generator — API Keys, CSRF &amp; Secrets | ToolJiva">
+  <meta name="twitter:description" content="Generate cryptographically secure API keys, session secrets, and CSRF tokens locally using crypto.getRandomValues() in Hex or Base64URL.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/themes.css">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <script>(function(){try{var t=localStorage.getItem('tooljiva-theme');if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)t='dark';document.documentElement.setAttribute('data-theme',t||'light');}catch(e){}})();</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Secure Token Generator", "url": "https://tooljiva.com/tools/secure-token-generator", "applicationCategory": "UtilityApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Generate cryptographically secure API keys, session secrets, and CSRF tokens locally using crypto.getRandomValues() in Hex or Base64URL."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tooljiva.com/"}, {"@type": "ListItem", "position": 2, "name": "Security & Privacy Tools", "item": "https://tooljiva.com/category/security-tools"}, {"@type": "ListItem", "position": 3, "name": "Secure Token Generator", "item": "https://tooljiva.com/tools/secure-token-generator"}]}</script>
+
+  <meta property="og:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ToolJiva — 50 Free Client-Side Online Tools">
+  <meta name="twitter:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta name="author" content="ToolJiva">
+  <meta name="theme-color" content="#635BFF">
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many bytes should a JWT secret be?", "acceptedAnswer": {"@type": "Answer", "text": "At least 32 bytes (256 bits) for HS256."}}, {"@type": "Question", "name": "Are tokens stored or logged?", "acceptedAnswer": {"@type": "Answer", "text": "No, generated purely in browser memory."}}, {"@type": "Question", "name": "Base64URL vs Hex?", "acceptedAnswer": {"@type": "Answer", "text": "Base64URL is shorter for the same entropy; Hex is simpler in some legacy configs."}}, {"@type": "Question", "name": "Why add a prefix?", "acceptedAnswer": {"@type": "Answer", "text": "Prefixes make secret scanning and debugging easier without reducing entropy."}}, {"@type": "Question", "name": "Free to use?", "acceptedAnswer": {"@type": "Answer", "text": "Yes."}}, {"@type": "Question", "name": "How many bytes should I use for a JWT HS256 secret or webhook key?", "acceptedAnswer": {"@type": "Answer", "text": "Use at least 32 bytes (256 bits) for HS256 and 64 bytes (512 bits) for HS512 or high-security master secrets."}}, {"@type": "Question", "name": "Does adding a prefix like sk_live_ reduce token security?", "acceptedAnswer": {"@type": "Answer", "text": "No. The prefix is prepended outside the random byte payload, so a 32-byte token still carries full 256-bit cryptographic entropy."}}, {"@type": "Question", "name": "Are generated tokens logged or sent anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. Random bytes are allocated and encoded solely inside your browser tab."}}]}</script>
+  <link rel="stylesheet" href="/assets/css/tool-ui.css">
+  <link rel="stylesheet" href="/assets/css/tools/secure-token-generator.css">
+</head>
+<body data-tj-kind="generator" data-tool-slug="secure-token-generator">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="/" aria-label="ToolJiva Home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+        <span>ToolJiva</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/tools/">All Tools</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">
+            Categories
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a class="dropdown-item" href="/category/developer-tools"><div><strong>Developer Tools</strong><span>Format, validate, encode, decode, and debug JSON, JWT, URLs, U…</span></div></a><a class="dropdown-item" href="/category/text-tools"><div><strong>Text Tools</strong><span>Count words and characters, convert letter casing, clean up wh…</span></div></a><a class="dropdown-item" href="/category/image-tools"><div><strong>Image Tools</strong><span>Compress, resize, crop, convert formats, encode to Base64, and…</span></div></a><a class="dropdown-item" href="/category/web-seo-tools"><div><strong>Web & SEO Tools</strong><span>Generate meta tags, robots.txt, sitemaps, Open Graph previews,…</span></div></a><a class="dropdown-item" href="/category/security-tools"><div><strong>Security & Privacy Tools</strong><span>Generate strong passwords, cryptographic hashes, random string…</span></div></a><a class="dropdown-item" href="/category/productivity-tools"><div><strong>Productivity Tools</strong><span>Convert Unix timestamps, calculate date differences, compare t…</span></div></a>
+          </div>
+        </div>
+        <a class="nav-link" href="/category/developer-tools">Developer</a>
+        <a class="nav-link" href="/category/text-tools">Text</a>
+        <a class="nav-link" href="/category/web-seo-tools">SEO</a>
+        <a class="nav-link" href="/category/security-tools" aria-current="page">Security</a>
+        <a class="nav-link" href="/blog/">Blog</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Search tools">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+          <span class="search-label">Search</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme"></button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <nav class="mobile-nav-list">
+      <a class="mobile-nav-link" href="/">Home</a>
+      <a class="mobile-nav-link" href="/tools/">All Tools (50)</a>
+      <a class="mobile-nav-link" href="/blog/">Educational Blog</a>
+      <div class="mobile-nav-section-label">Categories</div>
+      <a class="mobile-nav-link" href="/category/developer-tools">Developer Tools</a><a class="mobile-nav-link" href="/category/text-tools">Text Tools</a><a class="mobile-nav-link" href="/category/image-tools">Image Tools</a><a class="mobile-nav-link" href="/category/web-seo-tools">Web & SEO Tools</a><a class="mobile-nav-link" href="/category/security-tools">Security & Privacy Tools</a><a class="mobile-nav-link" href="/category/productivity-tools">Productivity Tools</a>
+      <div class="mobile-nav-section-label">Company</div>
+      <a class="mobile-nav-link" href="/about">About Us</a>
+      <a class="mobile-nav-link" href="/contact">Contact</a>
+      <a class="mobile-nav-link" href="/privacy-policy">Privacy Policy</a>
+    </nav>
+  </div>
+  <div class="search-modal-backdrop" id="search-modal-backdrop" role="dialog" aria-modal="true" aria-label="Search ToolJiva">
+    <div class="search-modal">
+      <div class="search-modal-input-wrap">
+        <svg class="hero-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input class="search-modal-input" id="search-modal-input" type="search" placeholder="Search 50 tools (JSON, Base64, JWT, Regex, Password…)" autocomplete="off">
+        <span class="hero-search-kbd">Esc</span>
+      </div>
+      <div class="search-modal-list" id="search-modal-list"></div>
+    </div>
+  </div>
+  <main id="main-content">
+
+    <section class="tool-page-header">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/category/security-tools">Security &amp; Privacy Tools</a><span aria-hidden="true">/</span><span aria-current="page">Secure Token Generator</span></nav>
+        <h1>Secure Token Generator</h1>
+        <p class="tool-page-intro">Generate high-entropy API keys, CSRF tokens, and session secrets using your browser's cryptographically secure CSPRNG.</p>
+        <div class="tool-meta-bar">
+          <span class="badge badge-live">Live &amp; Tested</span>
+          <span class="badge badge-category">Security & Privacy Tools</span>
+          <span>100% Client-Side · Zero Uploads · Free</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="tool-workspace">
+        <div class="tool-toolbar"><div class="tool-toolbar-group"><label for="st-bytes" style="font-size:0.84rem;font-weight:600;">Bytes:</label><input class="tool-input" id="st-bytes" type="number" min="8" max="128" value="32" style="width:76px;padding:5px 8px;"><label for="st-count" style="font-size:0.84rem;font-weight:600;">Qty:</label><input class="tool-input" id="st-count" type="number" min="1" max="25" value="1" style="width:66px;padding:5px 8px;"><select class="tool-select" id="st-format" aria-label="Token format" style="width:auto;padding:5px 10px;font-size:0.84rem;"><option value="base64url">Base64URL</option><option value="base64">Base64 (Standard)</option><option value="hex">Hexadecimal</option></select><input class="tool-input mono" id="st-prefix" aria-label="Token prefix" placeholder="Prefix (e.g. sk_live_)" style="width:150px;padding:5px 8px;font-size:0.84rem;"></div><div class="tool-toolbar-group"><button class="btn btn-primary btn-sm" id="btn-generate" type="button">Generate</button><button class="btn btn-secondary btn-sm" id="btn-copy" type="button">Copy Token</button><button class="btn btn-secondary btn-sm" id="btn-download" type="button">Download</button></div></div><div class="tool-body"><div class="control-row" style="gap:8px;margin-bottom:var(--space-3);"><span style="font-size:0.78rem;font-weight:600;color:var(--color-text-secondary);">Presets:</span><button class="chip" type="button" data-st-preset="32:base64url:sk_live_">API Key (32B)</button><button class="chip" type="button" data-st-preset="64:base64url:">JWT Secret (64B)</button><button class="chip" type="button" data-st-preset="16:hex:csrf_">CSRF Token (16B)</button><button class="chip" type="button" data-st-preset="32:base64:">Webhook Secret (32B)</button></div><pre class="tool-output-box" id="st-output" style="min-height:84px;font-size:1.02rem;font-weight:600;" aria-live="polite"></pre><div class="tool-status" id="tool-status" role="status"></div></div>
+      </div>
+
+      <div class="ad-slot" data-ad-slot="afterTool" aria-label="Advertisement placeholder">
+  <span class="ad-slot-label">Advertisement Placeholder</span>
+  <span>AdSense placeholder — disabled until publisher approval. Never placed inside tool inputs.</span>
+</div>
+
+      <article class="prose" style="padding:var(--space-6) 0 var(--space-16);">
+        <div class="quick-answer-box">
+          <strong>Quick Answer</strong>
+          <p>A Secure Token Generator uses crypto.getRandomValues() to output random bytes encoded as URL-safe Base64URL or hexadecimal strings with optional prefixes.</p>
+        </div>
+
+        <h2>What Is the Secure Token Generator?</h2>
+        <p>Application secrets like JWT signing keys, webhook secrets, and API tokens should always come from a cryptographically secure random byte source (at least 32 bytes / 256 bits).</p>
+
+        <h2>How to Use This Tool</h2>
+        <ol><li>Select byte length (32 bytes = 256 bits is recommended).</li><li>Choose Base64URL or Hexadecimal.</li><li>Optionally add a prefix such as <code>tok_</code>, then generate and copy.</li></ol>
+
+        <h2>How Does It Work?</h2>
+        <p>Allocates a <code>Uint8Array(byteLen)</code> filled via <code>crypto.getRandomValues()</code> and encodes directly without server communication.</p>
+
+        <h2>Practical Example</h2>
+        <p><strong>Input:</strong></p>
+        <pre><code>32 bytes, Base64URL, prefix: tok_</code></pre>
+        <p><strong>Output:</strong></p>
+        <pre><code>tok_&lt;43 URL-safe random characters&gt; (256 bits of entropy)</code></pre>
+
+        <h2>Common Problems and Solutions</h2>
+        <ul><li><strong>Committing generated tokens to Git:</strong> Store secrets in environment variables or a secrets manager, never in source control.</li></ul>
+
+        <h2>Practical Use Cases</h2>
+        <ul><li>Generating JWT HMAC secrets.</li><li>Creating webhook signing keys.</li><li>Minting CSRF or session tokens.</li></ul>
+
+        <!-- tooljiva-enriched-v2 -->
+<h2>Features and Capabilities</h2>
+        <ul>
+          <li><strong>Cryptographic Byte Lengths (8–128 Bytes):</strong> Allocates 64-bit to 1,024-bit random byte buffers via <code>crypto.getRandomValues()</code>—ideal for 256-bit (32-byte) API keys and 512-bit (64-byte) JWT HMAC secrets.</li>
+          <li><strong>3 Encodings, Prefixes &amp; Batch Export:</strong> Format as <code>Base64URL</code>, standard <code>Base64</code>, or <code>Hexadecimal</code>, add identifiable key prefixes (like <code>sk_live_</code> or <code>csrf_</code>), generate up to 25 tokens at once, and download <code>tokens.txt</code>.</li>
+        </ul>
+
+        <h2>Additional Practical Examples</h2>
+        <p><strong>Example 2 — Minting a 64-Byte (512-Bit) HS256/HS512 JWT Signing Secret:</strong></p>
+        <pre><code>Bytes: 64 | Qty: 1 | Format: Base64URL | Prefix: (none)
+Output: 86 URL-safe random characters (512 bits of cryptographic entropy)</code></pre>
+
+        <h2>Tips and Best Practices</h2>
+        <ul>
+          <li><strong>Add recognizable prefixes to API keys:</strong> Prefixes like <code>pk_</code> or <code>sk_live_</code> let automated secret scanners (such as GitHub Secret Scanning) catch accidental commits before attackers exploit them.</li>
+          <li><strong>Never hardcode generated tokens in client-side JS:</strong> Store secret tokens in environment variables (<code>.env</code>) or a cloud secrets manager.</li>
+        </ul>
+
+        <h2>Encoding Length Comparison (for 32 Bytes / 256 Bits)</h2>
+        <div class="data-table-wrap"><table class="data-table"><thead><tr><th>Format</th><th>Output Length</th><th>URL-Safe?</th></tr></thead><tbody>
+        <tr><td><strong>Base64URL</strong></td><td>43 chars</td><td>Yes (no <code>+ / =</code>)</td></tr>
+        <tr><td><strong>Base64 (Standard)</strong></td><td>44 chars (with <code>=</code>)</td><td>No (requires URL encoding)</td></tr>
+        <tr><td><strong>Hexadecimal</strong></td><td>64 chars</td><td>Yes (<code>0–9, a–f</code>)</td></tr>
+        </tbody></table></div>
+
+        <!-- tooljiva-enriched-v3 -->
+        <h2>Technical Implementation &amp; Limitations</h2>
+        <p>Under the hood, this utility runs on Web Crypto API (<code>crypto.getRandomValues()</code>) token generator producing Hex, Base64, Base64URL, or Alphanumeric secrets from 128 to 512 bits with entropy readouts. Because execution happens 100% locally in your browser's JavaScript runtime, response times are instantaneous with zero network latency.</p>
+        <ul>
+          <li><strong>Key Technical Limitation:</strong> Client-side generation keeps secrets private on your device, but you must still store only hashed digests in databases and avoid committing raw tokens to Git.</li>
+          <li><strong>Edge-Case Handling:</strong> Generates single secrets or batches of up to 50 tokens with optional vendor prefixes.</li>
+        </ul>
+
+        <h2>Practical Workflow &amp; Pro Tip</h2>
+        <p>Use 256-bit Base64URL or Hex tokens for API keys, webhook signing secrets, and JWT HMAC keys. Use the <strong>Copy</strong>, <strong>Download</strong>, and <strong>Reset</strong> toolbar actions—or press <code>Expand</code> for a wider workspace—whenever you are working with multi-line inputs or larger files.</p>
+
+        <h2>Privacy and Security</h2>
+        <p>All processing for the Secure Token Generator runs strictly inside your web browser using native JavaScript and Web APIs. ToolJiva does not transmit, log, or store your input data on any external server.</p>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list" style="margin:var(--space-4) 0 var(--space-8);"><details class="faq-item"><summary>How many bytes should a JWT secret be?</summary><div class="faq-answer">At least 32 bytes (256 bits) for HS256.<details class="faq-item"><summary>How many bytes should I use for a JWT HS256 secret or webhook key?</summary><div class="faq-answer">Use at least 32 bytes (256 bits) for HS256 and 64 bytes (512 bits) for HS512 or high-security master secrets.</div></details><details class="faq-item"><summary>Does adding a prefix like sk_live_ reduce token security?</summary><div class="faq-answer">No. The prefix is prepended outside the random byte payload, so a 32-byte token still carries full 256-bit cryptographic entropy.</div></details><details class="faq-item"><summary>Are generated tokens logged or sent anywhere?</summary><div class="faq-answer">No. Random bytes are allocated and encoded solely inside your browser tab.</div></details></div></details><details class="faq-item"><summary>Are tokens stored or logged?</summary><div class="faq-answer">No, generated purely in browser memory.</div></details><details class="faq-item"><summary>Base64URL vs Hex?</summary><div class="faq-answer">Base64URL is shorter for the same entropy; Hex is simpler in some legacy configs.</div></details><details class="faq-item"><summary>Why add a prefix?</summary><div class="faq-answer">Prefixes make secret scanning and debugging easier without reducing entropy.</div></details><details class="faq-item"><summary>Free to use?</summary><div class="faq-answer">Yes.</div></details></div>
+
+        <h2>Related Tools</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:var(--space-6);"><a class="chip" href="/tools/password-generator">Password Generator</a><a class="chip" href="/tools/random-string-generator">Random String Generator</a><a class="chip" href="/tools/hash-generator">Hash Generator</a></div>
+
+        <h2>Further Reading</h2>
+        <ul><li><a href="/blog/how-to-decode-jwt-tokens">How to Decode JWT Tokens Safely</a></li></ul>
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-logo" href="/">
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+            <span>ToolJiva</span>
+          </a>
+          <p>Fast, free, privacy-first online tools for developers, writers, SEO specialists, and everyday tasks. Processing happens locally inside your browser.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="/category/developer-tools">Developer Tools</a></li>
+            <li><a href="/category/text-tools">Text Tools</a></li>
+            <li><a href="/category/image-tools">Image Tools</a></li>
+            <li><a href="/category/web-seo-tools">Web &amp; SEO Tools</a></li>
+            <li><a href="/category/security-tools">Security Tools</a></li>
+            <li><a href="/category/productivity-tools">Productivity Tools</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Popular Tools</h4>
+          <ul>
+            <li><a href="/tools/json-formatter">JSON Formatter</a></li>
+            <li><a href="/tools/jwt-decoder">JWT Decoder</a></li>
+            <li><a href="/tools/base64-encoder">Base64 Encoder</a></li>
+            <li><a href="/tools/regex-tester">Regex Tester</a></li>
+            <li><a href="/tools/password-generator">Password Generator</a></li>
+            <li><a href="/tools/meta-tag-generator">Meta Tag Generator</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="/tools/">All Tools Directory</a></li>
+            <li><a href="/blog/">Educational Blog</a></li>
+            <li><a href="/blog/how-to-format-json-online">Format JSON Guide</a></li>
+            <li><a href="/blog/json-formatter-vs-json-minifier">Formatter vs Minifier</a></li>
+            <li><a href="/blog/how-to-decode-jwt-tokens">JWT Decoding Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Trust &amp; Legal</h4>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+            <li><a href="/editorial-guidelines">Editorial Guidelines</a></li>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms &amp; Conditions</a></li>
+            <li><a href="/disclaimer">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-current-year>2026</span> ToolJiva. All rights reserved.</span>
+        <span>Built with pure HTML5, CSS3 &amp; Vanilla JavaScript · Client-side privacy by default.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/tools-data.js"></script>
+  <script src="/assets/js/theme.js"></script>
+  <script src="/assets/js/favorites.js"></script>
+  <script src="/assets/js/analytics.js"></script>
+  <script src="/assets/js/ads-config.js"></script>
+  <script src="/assets/js/search.js"></script>
+  <script src="/assets/js/app.js"></script>
+  <script src="/assets/js/tools/secure-token-generator.js"></script>
+  <script src="/assets/js/tool-ui.js"></script>
+</body>
+</html>

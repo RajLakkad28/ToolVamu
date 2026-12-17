@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Robots.txt Generator Online — SEO Crawl Rules Builder | ToolJiva</title>
+  <meta name="description" content="Generate a valid robots.txt file with User-agent, Allow, Disallow, Crawl-delay, and Sitemap directives ready to upload.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tooljiva.com/tools/robots-txt-generator">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ToolJiva">
+  <meta property="og:title" content="Robots.txt Generator Online — SEO Crawl Rules Builder | ToolJiva">
+  <meta property="og:description" content="Generate a valid robots.txt file with User-agent, Allow, Disallow, Crawl-delay, and Sitemap directives ready to upload.">
+  <meta property="og:url" content="https://tooljiva.com/tools/robots-txt-generator">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Robots.txt Generator Online — SEO Crawl Rules Builder | ToolJiva">
+  <meta name="twitter:description" content="Generate a valid robots.txt file with User-agent, Allow, Disallow, Crawl-delay, and Sitemap directives ready to upload.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/themes.css">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <script>(function(){try{var t=localStorage.getItem('tooljiva-theme');if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)t='dark';document.documentElement.setAttribute('data-theme',t||'light');}catch(e){}})();</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Robots.txt Generator", "url": "https://tooljiva.com/tools/robots-txt-generator", "applicationCategory": "UtilityApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Generate a valid robots.txt file with User-agent, Allow, Disallow, Crawl-delay, and Sitemap directives ready to upload."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tooljiva.com/"}, {"@type": "ListItem", "position": 2, "name": "Web & SEO Tools", "item": "https://tooljiva.com/category/web-seo-tools"}, {"@type": "ListItem", "position": 3, "name": "Robots.txt Generator", "item": "https://tooljiva.com/tools/robots-txt-generator"}]}</script>
+
+  <meta property="og:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ToolJiva — 50 Free Client-Side Online Tools">
+  <meta name="twitter:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta name="author" content="ToolJiva">
+  <meta name="theme-color" content="#635BFF">
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where should I upload robots.txt?", "acceptedAnswer": {"@type": "Answer", "text": "Place it directly at the root of your domain: https://yourdomain.com/robots.txt ."}}, {"@type": "Question", "name": "Does Disallow remove a page from Google?", "acceptedAnswer": {"@type": "Answer", "text": "Not always. To guarantee deindexing, use a noindex meta tag or HTTP header on the page."}}, {"@type": "Question", "name": "Does Google honor Crawl-delay?", "acceptedAnswer": {"@type": "Answer", "text": "Google ignores Crawl-delay; other bots like Bing may respect it."}}, {"@type": "Question", "name": "Should I block CSS or JS files?", "acceptedAnswer": {"@type": "Answer", "text": "No. Search engines need CSS and JS to render and understand your pages properly."}}, {"@type": "Question", "name": "Is my sitemap URL required?", "acceptedAnswer": {"@type": "Answer", "text": "No, but adding it helps search engines discover your URLs faster."}}, {"@type": "Question", "name": "How do I allow search engines while blocking AI training bots?", "acceptedAnswer": {"@type": "Answer", "text": "Click the Block AI Scrapers preset in the toolbar to add explicit Disallow: / blocks for GPTBot , CCBot , Google-Extended , and ClaudeBot ."}}, {"@type": "Question", "name": "Where must robots.txt be hosted?", "acceptedAnswer": {"@type": "Answer", "text": "It must live at the exact root path of your host: https://yourdomain.com/robots.txt ."}}, {"@type": "Question", "name": "Does Google follow Crawl-delay?", "acceptedAnswer": {"@type": "Answer", "text": "Googlebot ignores Crawl-delay (manage crawl rate in Search Console if needed), while Bing and other crawlers may honor it."}}]}</script>
+  <link rel="stylesheet" href="/assets/css/tool-ui.css">
+  <link rel="stylesheet" href="/assets/css/tools/robots-txt-generator.css">
+</head>
+<body data-tj-kind="seo" data-tool-slug="robots-txt-generator">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="/" aria-label="ToolJiva Home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+        <span>ToolJiva</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/tools/">All Tools</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">
+            Categories
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a class="dropdown-item" href="/category/developer-tools"><div><strong>Developer Tools</strong><span>Format, validate, encode, decode, and debug JSON, JWT, URLs, U…</span></div></a><a class="dropdown-item" href="/category/text-tools"><div><strong>Text Tools</strong><span>Count words and characters, convert letter casing, clean up wh…</span></div></a><a class="dropdown-item" href="/category/image-tools"><div><strong>Image Tools</strong><span>Compress, resize, crop, convert formats, encode to Base64, and…</span></div></a><a class="dropdown-item" href="/category/web-seo-tools"><div><strong>Web & SEO Tools</strong><span>Generate meta tags, robots.txt, sitemaps, Open Graph previews,…</span></div></a><a class="dropdown-item" href="/category/security-tools"><div><strong>Security & Privacy Tools</strong><span>Generate strong passwords, cryptographic hashes, random string…</span></div></a><a class="dropdown-item" href="/category/productivity-tools"><div><strong>Productivity Tools</strong><span>Convert Unix timestamps, calculate date differences, compare t…</span></div></a>
+          </div>
+        </div>
+        <a class="nav-link" href="/category/developer-tools">Developer</a>
+        <a class="nav-link" href="/category/text-tools">Text</a>
+        <a class="nav-link" href="/category/web-seo-tools" aria-current="page">SEO</a>
+        <a class="nav-link" href="/category/security-tools">Security</a>
+        <a class="nav-link" href="/blog/">Blog</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Search tools">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+          <span class="search-label">Search</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme"></button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <nav class="mobile-nav-list">
+      <a class="mobile-nav-link" href="/">Home</a>
+      <a class="mobile-nav-link" href="/tools/">All Tools (50)</a>
+      <a class="mobile-nav-link" href="/blog/">Educational Blog</a>
+      <div class="mobile-nav-section-label">Categories</div>
+      <a class="mobile-nav-link" href="/category/developer-tools">Developer Tools</a><a class="mobile-nav-link" href="/category/text-tools">Text Tools</a><a class="mobile-nav-link" href="/category/image-tools">Image Tools</a><a class="mobile-nav-link" href="/category/web-seo-tools">Web & SEO Tools</a><a class="mobile-nav-link" href="/category/security-tools">Security & Privacy Tools</a><a class="mobile-nav-link" href="/category/productivity-tools">Productivity Tools</a>
+      <div class="mobile-nav-section-label">Company</div>
+      <a class="mobile-nav-link" href="/about">About Us</a>
+      <a class="mobile-nav-link" href="/contact">Contact</a>
+      <a class="mobile-nav-link" href="/privacy-policy">Privacy Policy</a>
+    </nav>
+  </div>
+  <div class="search-modal-backdrop" id="search-modal-backdrop" role="dialog" aria-modal="true" aria-label="Search ToolJiva">
+    <div class="search-modal">
+      <div class="search-modal-input-wrap">
+        <svg class="hero-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input class="search-modal-input" id="search-modal-input" type="search" placeholder="Search 50 tools (JSON, Base64, JWT, Regex, Password…)" autocomplete="off">
+        <span class="hero-search-kbd">Esc</span>
+      </div>
+      <div class="search-modal-list" id="search-modal-list"></div>
+    </div>
+  </div>
+  <main id="main-content">
+
+    <section class="tool-page-header">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/category/web-seo-tools">Web &amp; SEO Tools</a><span aria-hidden="true">/</span><span aria-current="page">Robots.txt Generator</span></nav>
+        <h1>Robots.txt Generator</h1>
+        <p class="tool-page-intro">Create a clean, standards-compliant <code>robots.txt</code> file with allow/disallow paths, crawl delay, and sitemap references.</p>
+        <div class="tool-meta-bar">
+          <span class="badge badge-live">Live &amp; Tested</span>
+          <span class="badge badge-category">Web & SEO Tools</span>
+          <span>100% Client-Side · Zero Uploads · Free</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="tool-workspace">
+        
+        <div class="tool-toolbar">
+          <div class="tool-toolbar-group" style="gap:6px;">
+            <span style="font-size:0.8rem;font-weight:600;color:var(--color-text-secondary);">Presets:</span>
+            <button class="chip" type="button" data-rb-preset="allow">Allow All</button>
+            <button class="chip" type="button" data-rb-preset="private">Block /admin</button>
+            <button class="chip" type="button" data-rb-preset="staging">Block All (Staging)</button>
+            <button class="chip" type="button" data-rb-preset="wp">WordPress</button>
+            <button class="chip" type="button" data-rb-preset="block-ai">Block AI Scrapers</button>
+          </div>
+          <div class="tool-toolbar-group">
+            <button class="btn btn-primary btn-sm" id="btn-copy" type="button">Copy robots.txt</button>
+            <button class="btn btn-secondary btn-sm" id="btn-download" type="button">Download</button>
+          </div>
+        </div>
+        <div class="tool-body">
+          <div class="tool-panes">
+            <div class="tool-pane" style="gap:var(--space-3);">
+              <div>
+                <label class="tool-label" for="rb-ua"><span>User-agent</span></label>
+                <input class="tool-input mono" id="rb-ua" type="text" value="*">
+                <div class="chip-bar" style="margin-top:6px;">
+                  <button class="chip-btn" type="button" data-rb-ua="*">* (All)</button>
+                  <button class="chip-btn" type="button" data-rb-ua="Googlebot">Googlebot</button>
+                  <button class="chip-btn" type="button" data-rb-ua="Bingbot">Bingbot</button>
+                  <button class="chip-btn" type="button" data-rb-ua="OAI-SearchBot">OAI-SearchBot</button>
+                  <button class="chip-btn" type="button" data-rb-ua="GPTBot">GPTBot</button>
+                  <button class="chip-btn" type="button" data-rb-ua="PerplexityBot">PerplexityBot</button>
+                </div>
+              </div>
+              <div>
+                <label class="tool-label" for="rb-access"><span>Default Access</span></label>
+                <select class="tool-select" id="rb-access">
+                  <option value="allow">Allow crawling (use rules below)</option>
+                  <option value="disallow-all">Block all crawlers (Disallow: /)</option>
+                </select>
+              </div>
+              <div>
+                <label class="tool-label" for="rb-disallow"><span>Disallow Paths (one per line)</span></label>
+                <textarea class="tool-textarea mono" id="rb-disallow" style="min-height:80px;" placeholder="/admin/&#10;/private/"></textarea>
+              </div>
+              <div>
+                <label class="tool-label" for="rb-allow"><span>Allow Paths (optional, one per line)</span></label>
+                <textarea class="tool-textarea mono" id="rb-allow" style="min-height:64px;" placeholder="/assets/"></textarea>
+              </div>
+              <div style="display:grid;grid-template-columns:2fr 1fr;gap:var(--space-3);">
+                <div>
+                  <label class="tool-label" for="rb-sitemap"><span>Sitemap URL</span></label>
+                  <input class="tool-input mono" id="rb-sitemap" type="url" placeholder="https://example.com/sitemap.xml">
+                </div>
+                <div>
+                  <label class="tool-label" for="rb-delay"><span>Crawl-delay (s)</span></label>
+                  <input class="tool-input" id="rb-delay" type="number" min="0" placeholder="0">
+                </div>
+              </div>
+            </div>
+            <div class="tool-pane">
+              <div class="tool-label"><span>Generated robots.txt</span></div>
+              <pre class="tool-output-box" id="rb-output" style="min-height:360px;" aria-live="polite"></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ad-slot" data-ad-slot="afterTool" aria-label="Advertisement placeholder">
+  <span class="ad-slot-label">Advertisement Placeholder</span>
+  <span>AdSense placeholder — disabled until publisher approval. Never placed inside tool inputs.</span>
+</div>
+
+      <article class="prose" style="padding:var(--space-6) 0 var(--space-16);">
+        <div class="quick-answer-box">
+          <strong>Quick Answer</strong>
+          <p>A robots.txt file sits at the root of your website (/robots.txt) and tells search engine crawlers which paths they are permitted or discouraged from crawling, plus where to find your XML sitemap.</p>
+        </div>
+
+        <h2>What Is the Robots.txt Generator?</h2>
+        <p>Search engine bots check <code>/robots.txt</code> before crawling your site. Proper rules save crawl budget on internal admin or search result pages while pointing crawlers directly to your sitemap.</p>
+
+        <h2>How to Use This Tool</h2>
+        <ol><li>Keep <code>User-agent: *</code> to apply rules to all crawlers.</li><li>List any private paths under Disallow (one per line).</li><li>Enter your absolute Sitemap URL.</li><li>Download <code>robots.txt</code> and upload it to your website's root directory.</li></ol>
+
+        <h2>How Does It Work?</h2>
+        <p>Form inputs are formatted directly according to the Robots Exclusion Protocol (RFC 9309).</p>
+
+        <h2>Practical Example</h2>
+        <p><strong>Input:</strong></p>
+        <pre><code>User-agent: * | Disallow: /admin/ | Sitemap: https://example.com/sitemap.xml</code></pre>
+        <p><strong>Output:</strong></p>
+        <pre><code>User-agent: *
+Disallow: /admin/
+
+Sitemap: https://example.com/sitemap.xml</code></pre>
+
+        <h2>Common Problems and Solutions</h2>
+        <ul><li><strong>Using robots.txt for security:</strong> <code>robots.txt</code> is public and does NOT protect private data. Use real authentication for sensitive routes.</li><li><strong>Accidentally leaving Disallow: / live:</strong> Always verify staging rules are removed when launching to production.</li></ul>
+
+        <h2>Practical Use Cases</h2>
+        <ul><li>Pointing Googlebot and Bingbot to your XML sitemap.</li><li>Keeping staging sites from being crawled.</li><li>Preventing crawlers from wasting requests on internal search parameters.</li></ul>
+
+        <!-- tooljiva-enriched-v2 -->
+<h2>Features and Capabilities</h2>
+        <ul>
+          <li><strong>Search &amp; AI Crawler Presets:</strong> Switch quickly between <code>*</code>, <code>Googlebot</code>, <code>Bingbot</code>, <code>OAI-SearchBot</code>, <code>GPTBot</code>, and <code>PerplexityBot</code>, or apply the <strong>Block AI Scrapers</strong> multi-agent preset.</li>
+          <li><strong>Clean Directive Normalization:</strong> Normalizes paths automatically, deduplicates Allow/Disallow rules, validates HTTPS Sitemap URLs, and supports optional <code>Crawl-delay</code>.</li>
+        </ul>
+
+        <h2>Additional Practical Examples</h2>
+        <p><strong>Example 2 — Allowing Search Engines While Blocking AI Training Crawlers:</strong></p>
+        <pre><code>User-agent: *
+Disallow: /admin/
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+Sitemap: https://example.com/sitemap.xml</code></pre>
+
+        <h2>Tips and Best Practices</h2>
+        <ul>
+          <li><strong>Never use <code>robots.txt</code> to hide sensitive data:</strong> <code>robots.txt</code> is publicly readable at <code>/robots.txt</code>; protect private routes with authentication and <code>noindex</code> headers instead.</li>
+          <li><strong>Never block CSS or JS assets needed for rendering:</strong> Search engines render pages like a modern browser—blocking <code>/assets/</code> prevents proper mobile and layout indexing.</li>
+        </ul>
+
+        <h2>robots.txt vs. meta robots noindex</h2>
+        <div class="data-table-wrap"><table class="data-table"><thead><tr><th>Mechanism</th><th>Prevents Crawling?</th><th>Removes Indexed URL?</th></tr></thead><tbody>
+        <tr><td><code>robots.txt Disallow</code></td><td>Yes</td><td>Not if linked externally (must allow crawl to read <code>noindex</code>)</td></tr>
+        <tr><td><code>&lt;meta name="robots" content="noindex"&gt;</code></td><td>No (bot must fetch page)</td><td>Yes (drops URL from search index)</td></tr>
+        </tbody></table></div>
+
+        <!-- tooljiva-enriched-v3 -->
+        <h2>Technical Implementation &amp; Limitations</h2>
+        <p>Under the hood, this utility runs on Interactive generator for Search &amp; AI crawler rules (Googlebot, Bingbot, GPTBot, ClaudeBot, OAI-SearchBot), Allow/Disallow paths, Crawl-Delay, and Sitemap directives. Because execution happens 100% locally in your browser's JavaScript runtime, response times are instantaneous with zero network latency.</p>
+        <ul>
+          <li><strong>Key Technical Limitation:</strong> <code>robots.txt</code> controls crawler access, not guaranteed de-indexing—use <code>noindex</code> meta tags or HTTP headers to keep URLs out of search results, and authentication to protect private data.</li>
+          <li><strong>Edge-Case Handling:</strong> Formats clean multi-agent blocks and validates leading slashes on path rules.</li>
+        </ul>
+
+        <h2>Practical Workflow &amp; Pro Tip</h2>
+        <p>Always include your absolute <code>Sitemap: https://yourdomain.com/sitemap.xml</code> line at the bottom of your file. Use the <strong>Copy</strong>, <strong>Download</strong>, and <strong>Reset</strong> toolbar actions—or press <code>Expand</code> for a wider workspace—whenever you are working with multi-line inputs or larger files.</p>
+
+        <h2>Privacy and Security</h2>
+        <p>All processing for the Robots.txt Generator runs strictly inside your web browser using native JavaScript and Web APIs. ToolJiva does not transmit, log, or store your input data on any external server.</p>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list" style="margin:var(--space-4) 0 var(--space-8);"><details class="faq-item"><summary>Where should I upload robots.txt?</summary><div class="faq-answer">Place it directly at the root of your domain: <code>https://yourdomain.com/robots.txt</code>.<details class="faq-item"><summary>How do I allow search engines while blocking AI training bots?</summary><div class="faq-answer">Click the <strong>Block AI Scrapers</strong> preset in the toolbar to add explicit <code>Disallow: /</code> blocks for <code>GPTBot</code>, <code>CCBot</code>, <code>Google-Extended</code>, and <code>ClaudeBot</code>.</div></details><details class="faq-item"><summary>Where must robots.txt be hosted?</summary><div class="faq-answer">It must live at the exact root path of your host: <code>https://yourdomain.com/robots.txt</code>.</div></details><details class="faq-item"><summary>Does Google follow Crawl-delay?</summary><div class="faq-answer">Googlebot ignores <code>Crawl-delay</code> (manage crawl rate in Search Console if needed), while Bing and other crawlers may honor it.</div></details></div></details><details class="faq-item"><summary>Does Disallow remove a page from Google?</summary><div class="faq-answer">Not always. To guarantee deindexing, use a <code>noindex</code> meta tag or HTTP header on the page.</div></details><details class="faq-item"><summary>Does Google honor Crawl-delay?</summary><div class="faq-answer">Google ignores Crawl-delay; other bots like Bing may respect it.</div></details><details class="faq-item"><summary>Should I block CSS or JS files?</summary><div class="faq-answer">No. Search engines need CSS and JS to render and understand your pages properly.</div></details><details class="faq-item"><summary>Is my sitemap URL required?</summary><div class="faq-answer">No, but adding it helps search engines discover your URLs faster.</div></details></div>
+
+        <h2>Related Tools</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:var(--space-6);"><a class="chip" href="/tools/meta-tag-generator">Meta Tag Generator</a><a class="chip" href="/tools/html-entity-encoder">HTML Entity Encoder</a><a class="chip" href="/tools/xml-formatter">XML Formatter</a></div>
+
+        <h2>Further Reading</h2>
+        <ul><li><a href="/blog/json-formatter-vs-json-minifier">JSON Formatter vs JSON Minifier</a></li></ul>
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-logo" href="/">
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+            <span>ToolJiva</span>
+          </a>
+          <p>Fast, free, privacy-first online tools for developers, writers, SEO specialists, and everyday tasks. Processing happens locally inside your browser.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="/category/developer-tools">Developer Tools</a></li>
+            <li><a href="/category/text-tools">Text Tools</a></li>
+            <li><a href="/category/image-tools">Image Tools</a></li>
+            <li><a href="/category/web-seo-tools">Web &amp; SEO Tools</a></li>
+            <li><a href="/category/security-tools">Security Tools</a></li>
+            <li><a href="/category/productivity-tools">Productivity Tools</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Popular Tools</h4>
+          <ul>
+            <li><a href="/tools/json-formatter">JSON Formatter</a></li>
+            <li><a href="/tools/jwt-decoder">JWT Decoder</a></li>
+            <li><a href="/tools/base64-encoder">Base64 Encoder</a></li>
+            <li><a href="/tools/regex-tester">Regex Tester</a></li>
+            <li><a href="/tools/password-generator">Password Generator</a></li>
+            <li><a href="/tools/meta-tag-generator">Meta Tag Generator</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="/tools/">All Tools Directory</a></li>
+            <li><a href="/blog/">Educational Blog</a></li>
+            <li><a href="/blog/how-to-format-json-online">Format JSON Guide</a></li>
+            <li><a href="/blog/json-formatter-vs-json-minifier">Formatter vs Minifier</a></li>
+            <li><a href="/blog/how-to-decode-jwt-tokens">JWT Decoding Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Trust &amp; Legal</h4>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+            <li><a href="/editorial-guidelines">Editorial Guidelines</a></li>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms &amp; Conditions</a></li>
+            <li><a href="/disclaimer">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-current-year>2026</span> ToolJiva. All rights reserved.</span>
+        <span>Built with pure HTML5, CSS3 &amp; Vanilla JavaScript · Client-side privacy by default.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/tools-data.js"></script>
+  <script src="/assets/js/theme.js"></script>
+  <script src="/assets/js/favorites.js"></script>
+  <script src="/assets/js/analytics.js"></script>
+  <script src="/assets/js/ads-config.js"></script>
+  <script src="/assets/js/search.js"></script>
+  <script src="/assets/js/app.js"></script>
+  <script src="/assets/js/tools/robots-txt-generator.js"></script>
+  <script src="/assets/js/tool-ui.js"></script>
+</body>
+</html>

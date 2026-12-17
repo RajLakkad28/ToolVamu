@@ -1,1 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Base64 Encoder &amp; Decoder (UTF-8 &amp; URL-Safe) | ToolJiva</title>
+  <meta name="description" content="Encode text to Base64 or decode Base64 back to readable UTF-8 text online. Supports URL-safe Base64 and runs 100% locally in your browser.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tooljiva.com/tools/base64-encoder">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ToolJiva">
+  <meta property="og:title" content="Base64 Encoder &amp; Decoder (UTF-8 &amp; URL-Safe) | ToolJiva">
+  <meta property="og:description" content="Encode text to Base64 or decode Base64 back to readable UTF-8 text online. Supports URL-safe Base64 and runs 100% locally in your browser.">
+  <meta property="og:url" content="https://tooljiva.com/tools/base64-encoder">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Base64 Encoder &amp; Decoder (UTF-8 &amp; URL-Safe) | ToolJiva">
+  <meta name="twitter:description" content="Encode text to Base64 or decode Base64 back to readable UTF-8 text online. Supports URL-safe Base64 and runs 100% locally in your browser.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/themes.css">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <script>(function(){try{var t=localStorage.getItem('tooljiva-theme');if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)t='dark';document.documentElement.setAttribute('data-theme',t||'light');}catch(e){}})();</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Base64 Encoder & Decoder", "url": "https://tooljiva.com/tools/base64-encoder", "applicationCategory": "UtilityApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Encode text to Base64 or decode Base64 back to readable UTF-8 text online. Supports URL-safe Base64 and runs 100% locally in your browser."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tooljiva.com/"}, {"@type": "ListItem", "position": 2, "name": "Developer Tools", "item": "https://tooljiva.com/category/developer-tools"}, {"@type": "ListItem", "position": 3, "name": "Base64 Encoder & Decoder", "item": "https://tooljiva.com/tools/base64-encoder"}]}</script>
 
+  <meta property="og:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ToolJiva — 50 Free Client-Side Online Tools">
+  <meta name="twitter:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta name="author" content="ToolJiva">
+  <meta name="theme-color" content="#635BFF">
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Base64 encryption?", "acceptedAnswer": {"@type": "Answer", "text": "No. Base64 provides zero confidentiality — it is strictly an encoding format for transporting bytes as text."}}, {"@type": "Question", "name": "Why does Base64 increase size by ~33%?", "acceptedAnswer": {"@type": "Answer", "text": "Every 3 input bytes (24 bits) are encoded as 4 Base64 ASCII characters (32 bits)."}}, {"@type": "Question", "name": "What does the = sign at the end do?", "acceptedAnswer": {"@type": "Answer", "text": "The equals sign is padding so the encoded string length is a multiple of 4."}}, {"@type": "Question", "name": "What is URL-safe Base64?", "acceptedAnswer": {"@type": "Answer", "text": "It swaps + and / for - and _ so the string is safe inside URLs without percent-encoding."}}, {"@type": "Question", "name": "Does this tool work offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Once loaded, encoding and decoding happen entirely in your browser."}}, {"@type": "Question", "name": "Why does plain JavaScript btoa() fail on emojis or accents?", "acceptedAnswer": {"@type": "Answer", "text": "window.btoa() only accepts single-byte Latin-1 characters. ToolJiva converts text to UTF-8 bytes via TextEncoder first so every Unicode character encodes cleanly."}}, {"@type": "Question", "name": "How much larger is Base64 than raw data?", "acceptedAnswer": {"@type": "Answer", "text": "Base64 expands binary or UTF-8 byte length by roughly 33% (4 ASCII characters for every 3 bytes)."}}, {"@type": "Question", "name": "Can I preview a Base64-encoded image here?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Paste a Base64 image string or data:image/* URI and click Decode to inspect the rendered image."}}]}</script>
+  <link rel="stylesheet" href="/assets/css/tool-ui.css">
+  <link rel="stylesheet" href="/assets/css/tools/base64-encoder.css">
+</head>
+<body data-tj-kind="code" data-tool-slug="base64-encoder">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="/" aria-label="ToolJiva Home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+        <span>ToolJiva</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/tools/">All Tools</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">
+            Categories
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a class="dropdown-item" href="/category/developer-tools"><div><strong>Developer Tools</strong><span>Format, validate, encode, decode, and debug JSON, JWT, URLs, U…</span></div></a><a class="dropdown-item" href="/category/text-tools"><div><strong>Text Tools</strong><span>Count words and characters, convert letter casing, clean up wh…</span></div></a><a class="dropdown-item" href="/category/image-tools"><div><strong>Image Tools</strong><span>Compress, resize, crop, convert formats, encode to Base64, and…</span></div></a><a class="dropdown-item" href="/category/web-seo-tools"><div><strong>Web & SEO Tools</strong><span>Generate meta tags, robots.txt, sitemaps, Open Graph previews,…</span></div></a><a class="dropdown-item" href="/category/security-tools"><div><strong>Security & Privacy Tools</strong><span>Generate strong passwords, cryptographic hashes, random string…</span></div></a><a class="dropdown-item" href="/category/productivity-tools"><div><strong>Productivity Tools</strong><span>Convert Unix timestamps, calculate date differences, compare t…</span></div></a>
+          </div>
+        </div>
+        <a class="nav-link" href="/category/developer-tools" aria-current="page">Developer</a>
+        <a class="nav-link" href="/category/text-tools">Text</a>
+        <a class="nav-link" href="/category/web-seo-tools">SEO</a>
+        <a class="nav-link" href="/category/security-tools">Security</a>
+        <a class="nav-link" href="/blog/">Blog</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Search tools">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+          <span class="search-label">Search</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme"></button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <nav class="mobile-nav-list">
+      <a class="mobile-nav-link" href="/">Home</a>
+      <a class="mobile-nav-link" href="/tools/">All Tools (50)</a>
+      <a class="mobile-nav-link" href="/blog/">Educational Blog</a>
+      <div class="mobile-nav-section-label">Categories</div>
+      <a class="mobile-nav-link" href="/category/developer-tools">Developer Tools</a><a class="mobile-nav-link" href="/category/text-tools">Text Tools</a><a class="mobile-nav-link" href="/category/image-tools">Image Tools</a><a class="mobile-nav-link" href="/category/web-seo-tools">Web & SEO Tools</a><a class="mobile-nav-link" href="/category/security-tools">Security & Privacy Tools</a><a class="mobile-nav-link" href="/category/productivity-tools">Productivity Tools</a>
+      <div class="mobile-nav-section-label">Company</div>
+      <a class="mobile-nav-link" href="/about">About Us</a>
+      <a class="mobile-nav-link" href="/contact">Contact</a>
+      <a class="mobile-nav-link" href="/privacy-policy">Privacy Policy</a>
+    </nav>
+  </div>
+  <div class="search-modal-backdrop" id="search-modal-backdrop" role="dialog" aria-modal="true" aria-label="Search ToolJiva">
+    <div class="search-modal">
+      <div class="search-modal-input-wrap">
+        <svg class="hero-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input class="search-modal-input" id="search-modal-input" type="search" placeholder="Search 50 tools (JSON, Base64, JWT, Regex, Password…)" autocomplete="off">
+        <span class="hero-search-kbd">Esc</span>
+      </div>
+      <div class="search-modal-list" id="search-modal-list"></div>
+    </div>
+  </div>
+  <main id="main-content">
+
+    <section class="tool-page-header">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/category/developer-tools">Developer Tools</a><span aria-hidden="true">/</span><span aria-current="page">Base64 Encoder &amp; Decoder</span></nav>
+        <h1>Base64 Encoder &amp; Decoder</h1>
+        <p class="tool-page-intro">Convert UTF-8 text into standard or URL-safe Base64 strings, or decode Base64 back to readable text instantly inside your browser.</p>
+        <div class="tool-meta-bar">
+          <span class="badge badge-live">Live &amp; Tested</span>
+          <span class="badge badge-category">Developer Tools</span>
+          <span>100% Client-Side · Zero Uploads · Free</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="tool-workspace">
+        
+        <div class="tool-toolbar">
+          <div class="tool-toolbar-group">
+            <button class="btn btn-primary btn-sm" id="btn-encode" type="button">Encode →</button>
+            <button class="btn btn-secondary btn-sm" id="btn-decode" type="button">← Decode</button>
+            <button class="btn btn-ghost btn-sm" id="btn-swap" type="button">Swap</button>
+            <label class="checkbox-label" style="font-size:0.84rem;"><input type="checkbox" id="b64-urlsafe"> URL-safe (- and _)</label>
+            <label class="checkbox-label" style="font-size:0.84rem;"><input type="checkbox" id="b64-wrap"> Wrap 76 chars (MIME)</label>
+            <label class="checkbox-label" style="font-size:0.84rem;"><input type="checkbox" id="b64-line-mode"> Line-by-line</label>
+          </div>
+          <div class="tool-toolbar-group">
+            <input type="file" id="b64-file" style="max-width:190px;">
+            <button class="btn btn-secondary btn-sm" id="btn-sample" type="button">Load Sample</button>
+            <button class="btn btn-secondary btn-sm" id="btn-copy" type="button">Copy</button>
+            <button class="btn btn-secondary btn-sm" id="btn-download" type="button">Download</button>
+            <button class="btn btn-danger-ghost btn-sm" id="btn-clear" type="button">Clear</button>
+          </div>
+        </div>
+        <div class="tool-body">
+          <div class="tool-panes">
+            <div class="tool-pane">
+              <label class="tool-label" for="b64-input"><span>Input Text or Base64</span><span class="font-mono" style="font-weight:400;color:var(--color-text-muted);text-transform:none;">Ctrl+Enter · Drop any file</span></label>
+              <textarea class="tool-textarea mono" id="b64-input" placeholder="Enter UTF-8 text to encode or Base64 string to decode…" spellcheck="false"></textarea>
+            </div>
+            <div class="tool-pane">
+              <div class="tool-label"><span>Output</span></div>
+              <pre class="tool-output-box" id="b64-output" aria-live="polite"></pre>
+              <img id="b64-img-preview" alt="Decoded Base64 image preview" style="display:none;max-width:100%;max-height:200px;margin-top:8px;border:1px solid var(--color-border);border-radius:var(--radius-sm);object-fit:contain;">
+            </div>
+          </div>
+          <div class="tool-status" id="tool-status" role="status"></div>
+          <div class="tool-stats-grid" id="b64-stats" style="grid-template-columns:repeat(3,minmax(0,1fr));"></div>
+        </div>
+      </div>
+
+      <div class="ad-slot" data-ad-slot="afterTool" aria-label="Advertisement placeholder">
+  <span class="ad-slot-label">Advertisement Placeholder</span>
+  <span>AdSense placeholder — disabled until publisher approval. Never placed inside tool inputs.</span>
+</div>
+
+      <article class="prose" style="padding:var(--space-6) 0 var(--space-16);">
+        <div class="quick-answer-box">
+          <strong>Quick Answer</strong>
+          <p>Base64 is a binary-to-text encoding scheme that represents arbitrary bytes using 64 safe ASCII characters (A–Z, a–z, 0–9, +, / and = padding). It is encoding for safe transport, not encryption.</p>
+        </div>
+
+        <h2>What Is the Base64 Encoder &amp; Decoder?</h2>
+        <p>Unlike naive JavaScript <code>btoa()</code> calls that fail on emojis and international characters, this encoder uses <code>TextEncoder</code> and <code>TextDecoder</code> so multi-byte UTF-8 text encodes and decodes faithfully.</p>
+
+        <h2>How to Use This Tool</h2>
+        <ol><li>Paste plain text or a Base64 string into the input box.</li><li>Enable <strong>URL-safe</strong> if the result will be placed inside a query parameter, filename, or JWT segment.</li><li>Click <strong>Encode</strong> or <strong>Decode</strong>.</li><li>Use <strong>Swap</strong> to quickly round-trip test your result.</li></ol>
+
+        <h2>How Does It Work?</h2>
+        <p>UTF-8 strings are converted into raw byte arrays with <code>TextEncoder</code>, packed into 6-bit groups, and mapped onto the RFC 4648 Base64 alphabet. URL-safe mode replaces <code>+</code> with <code>-</code>, <code>/</code> with <code>_</code>, and trims trailing <code>=</code> padding.</p>
+
+        <h2>Practical Example</h2>
+        <p><strong>Input:</strong></p>
+        <pre><code>Hello, ToolJiva!</code></pre>
+        <p><strong>Output:</strong></p>
+        <pre><code>SGVsbG8sIFRvb2xKaXZhIQ==</code></pre>
+
+        <h2>Common Problems and Solutions</h2>
+        <ul><li><strong>Encoding Unicode fails in plain btoa():</strong> Standard <code>btoa()</code> only accepts Latin-1 characters. ToolJiva handles UTF-8 properly so accents and emojis work.</li><li><strong>Mistaking Base64 for encryption:</strong> Anyone can decode Base64 in seconds. Never use Base64 alone to hide passwords or secrets.</li></ul>
+
+        <h2>Practical Use Cases</h2>
+        <ul><li>Building HTTP Basic Auth headers.</li><li>Encoding inline data URLs and email attachments.</li><li>Inspecting URL-safe Base64 payloads inside APIs and JWTs.</li></ul>
+
+        <!-- tooljiva-enriched-v2 -->
+<h2>Features and Capabilities</h2>
+        <ul>
+          <li><strong>Full UTF-8 &amp; Emoji Support:</strong> Uses <code>TextEncoder</code> and <code>TextDecoder</code> instead of naive <code>btoa()</code>, preventing <code>InvalidCharacterError</code> on accented characters, CJK text, and emojis.</li>
+          <li><strong>URL-Safe Base64 &amp; Line-by-Line Batch Mode:</strong> Toggle URL-safe <code>-</code>/<code>_</code> encoding (RFC 4648 §5) for JWTs and URLs, or process each line independently.</li>
+          <li><strong>Automatic Image Preview:</strong> When decoding Base64 strings that start with PNG, JPEG, GIF, or WebP magic bytes (or <code>data:image/...</code> URIs), a live image preview renders automatically.</li>
+        </ul>
+
+        <h2>Additional Practical Examples</h2>
+        <p><strong>Example 2 — Encoding Unicode &amp; Emojis Safely:</strong></p>
+        <pre><code>Input:  Café 🚀
+Output: Q2Fmw6kg8J+agA==</code></pre>
+
+        <h2>Tips and Best Practices</h2>
+        <ul>
+          <li><strong>Remember Base64 is encoding, not encryption:</strong> Anyone can decode Base64 instantly; never use it alone to hide passwords or API secrets.</li>
+          <li><strong>Use URL-safe Base64 in query parameters:</strong> Standard Base64 uses <code>+</code>, <code>/</code>, and <code>=</code>, which have special meanings in URLs unless percent-encoded.</li>
+        </ul>
+
+        <h2>Standard vs. URL-Safe Base64</h2>
+        <div class="data-table-wrap"><table class="data-table"><thead><tr><th>Variant</th><th>62nd &amp; 63rd Chars</th><th>Padding</th><th>Common Usage</th></tr></thead><tbody>
+        <tr><td><strong>Standard (RFC 4648 §4)</strong></td><td><code>+</code> and <code>/</code></td><td><code>=</code> required</td><td>Data URIs, email MIME, Basic Auth headers</td></tr>
+        <tr><td><strong>Base64URL (RFC 4648 §5)</strong></td><td><code>-</code> and <code>_</code></td><td>Often omitted</td><td>JWT segments, OAuth PKCE challenges, URL tokens</td></tr>
+        </tbody></table></div>
+
+        <!-- tooljiva-enriched-v3 -->
+        <h2>Technical Implementation &amp; Limitations</h2>
+        <p>Under the hood, this utility runs on UTF-8 <code>TextEncoder</code> / <code>TextDecoder</code> paired with standard Base64 and RFC 4648 Base64URL mapping. Because execution happens 100% locally in your browser's JavaScript runtime, response times are instantaneous with zero network latency.</p>
+        <ul>
+          <li><strong>Key Technical Limitation:</strong> Base64 increases payload size by ~33% (4 output chars per 3 input bytes) and provides zero confidentiality—anyone can decode it without a key.</li>
+          <li><strong>Edge-Case Handling:</strong> Handles multi-byte emojis, accented UTF-8 characters, omitted <code>=</code> padding in Base64URL strings, and whitespace/newline stripping.</li>
+        </ul>
+
+        <h2>Practical Workflow &amp; Pro Tip</h2>
+        <p>Use Base64URL mode when inspecting JWT segments or OAuth PKCE parameters so <code>+</code> and <code>/</code> don't break query strings. Use the <strong>Copy</strong>, <strong>Download</strong>, and <strong>Reset</strong> toolbar actions—or press <code>Expand</code> for a wider workspace—whenever you are working with multi-line inputs or larger files.</p>
+
+        <h2>Privacy and Security</h2>
+        <p>All processing for the Base64 Encoder &amp; Decoder runs strictly inside your web browser using native JavaScript and Web APIs. ToolJiva does not transmit, log, or store your input data on any external server.</p>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list" style="margin:var(--space-4) 0 var(--space-8);"><details class="faq-item"><summary>Is Base64 encryption?</summary><div class="faq-answer">No. Base64 provides zero confidentiality — it is strictly an encoding format for transporting bytes as text.<details class="faq-item"><summary>Why does plain JavaScript btoa() fail on emojis or accents?</summary><div class="faq-answer"><code>window.btoa()</code> only accepts single-byte Latin-1 characters. ToolJiva converts text to UTF-8 bytes via <code>TextEncoder</code> first so every Unicode character encodes cleanly.</div></details><details class="faq-item"><summary>How much larger is Base64 than raw data?</summary><div class="faq-answer">Base64 expands binary or UTF-8 byte length by roughly 33% (4 ASCII characters for every 3 bytes).</div></details><details class="faq-item"><summary>Can I preview a Base64-encoded image here?</summary><div class="faq-answer">Yes. Paste a Base64 image string or <code>data:image/*</code> URI and click <strong>Decode</strong> to inspect the rendered image.</div></details></div></details><details class="faq-item"><summary>Why does Base64 increase size by ~33%?</summary><div class="faq-answer">Every 3 input bytes (24 bits) are encoded as 4 Base64 ASCII characters (32 bits).</div></details><details class="faq-item"><summary>What does the = sign at the end do?</summary><div class="faq-answer">The equals sign is padding so the encoded string length is a multiple of 4.</div></details><details class="faq-item"><summary>What is URL-safe Base64?</summary><div class="faq-answer">It swaps <code>+</code> and <code>/</code> for <code>-</code> and <code>_</code> so the string is safe inside URLs without percent-encoding.</div></details><details class="faq-item"><summary>Does this tool work offline?</summary><div class="faq-answer">Yes. Once loaded, encoding and decoding happen entirely in your browser.</div></details></div>
+
+        <h2>Related Tools</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:var(--space-6);"><a class="chip" href="/tools/url-encoder">URL Encoder &amp; Decoder</a><a class="chip" href="/tools/jwt-decoder">JWT Decoder</a><a class="chip" href="/tools/hash-generator">Hash Generator</a><a class="chip" href="/tools/json-formatter">JSON Formatter</a></div>
+
+        <h2>Further Reading</h2>
+        <ul><li><a href="/blog/how-to-decode-jwt-tokens">How to Decode JWT Tokens</a></li><li><a href="/blog/how-to-format-json-online">How to Format JSON Online Safely</a></li></ul>
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-logo" href="/">
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+            <span>ToolJiva</span>
+          </a>
+          <p>Fast, free, privacy-first online tools for developers, writers, SEO specialists, and everyday tasks. Processing happens locally inside your browser.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="/category/developer-tools">Developer Tools</a></li>
+            <li><a href="/category/text-tools">Text Tools</a></li>
+            <li><a href="/category/image-tools">Image Tools</a></li>
+            <li><a href="/category/web-seo-tools">Web &amp; SEO Tools</a></li>
+            <li><a href="/category/security-tools">Security Tools</a></li>
+            <li><a href="/category/productivity-tools">Productivity Tools</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Popular Tools</h4>
+          <ul>
+            <li><a href="/tools/json-formatter">JSON Formatter</a></li>
+            <li><a href="/tools/jwt-decoder">JWT Decoder</a></li>
+            <li><a href="/tools/base64-encoder">Base64 Encoder</a></li>
+            <li><a href="/tools/regex-tester">Regex Tester</a></li>
+            <li><a href="/tools/password-generator">Password Generator</a></li>
+            <li><a href="/tools/meta-tag-generator">Meta Tag Generator</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="/tools/">All Tools Directory</a></li>
+            <li><a href="/blog/">Educational Blog</a></li>
+            <li><a href="/blog/how-to-format-json-online">Format JSON Guide</a></li>
+            <li><a href="/blog/json-formatter-vs-json-minifier">Formatter vs Minifier</a></li>
+            <li><a href="/blog/how-to-decode-jwt-tokens">JWT Decoding Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Trust &amp; Legal</h4>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+            <li><a href="/editorial-guidelines">Editorial Guidelines</a></li>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms &amp; Conditions</a></li>
+            <li><a href="/disclaimer">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-current-year>2026</span> ToolJiva. All rights reserved.</span>
+        <span>Built with pure HTML5, CSS3 &amp; Vanilla JavaScript · Client-side privacy by default.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/tools-data.js"></script>
+  <script src="/assets/js/theme.js"></script>
+  <script src="/assets/js/favorites.js"></script>
+  <script src="/assets/js/analytics.js"></script>
+  <script src="/assets/js/ads-config.js"></script>
+  <script src="/assets/js/search.js"></script>
+  <script src="/assets/js/app.js"></script>
+  <script src="/assets/js/tools/base64-encoder.js"></script>
+  <script src="/assets/js/tool-ui.js"></script>
+</body>
+</html>

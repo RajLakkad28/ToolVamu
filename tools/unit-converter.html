@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unit Converter | ToolJiva</title>
+  <meta name="description" content="Convert instantly between metric and imperial units for length, weight, speed, and temperature directly in your browser.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tooljiva.com/tools/unit-converter">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ToolJiva">
+  <meta property="og:title" content="Unit Converter | ToolJiva">
+  <meta property="og:description" content="Convert instantly between metric and imperial units for length, weight, speed, and temperature directly in your browser.">
+  <meta property="og:url" content="https://tooljiva.com/tools/unit-converter">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Unit Converter | ToolJiva">
+  <meta name="twitter:description" content="Convert instantly between metric and imperial units for length, weight, speed, and temperature directly in your browser.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/themes.css">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <script>(function(){try{var t=localStorage.getItem('tooljiva-theme');if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)t='dark';document.documentElement.setAttribute('data-theme',t||'light');}catch(e){}})();</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Unit Converter", "url": "https://tooljiva.com/tools/unit-converter", "applicationCategory": "UtilityApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Convert instantly between metric and imperial units for length, weight, speed, and temperature directly in your browser."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tooljiva.com/"}, {"@type": "ListItem", "position": 2, "name": "Productivity Tools", "item": "https://tooljiva.com/category/productivity-tools"}, {"@type": "ListItem", "position": 3, "name": "Unit Converter", "item": "https://tooljiva.com/tools/unit-converter"}]}</script>
+
+  <meta property="og:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ToolJiva — 50 Free Client-Side Online Tools">
+  <meta name="twitter:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta name="author" content="ToolJiva">
+  <meta name="theme-color" content="#635BFF">
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Are imperial/metric factors exact?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, standard international definitions (1 in = 25.4 mm, 1 lb = 0.45359237 kg)."}}, {"@type": "Question", "name": "Does temperature support Kelvin?", "acceptedAnswer": {"@type": "Answer", "text": "Yes."}}, {"@type": "Question", "name": "Updates live as I type?", "acceptedAnswer": {"@type": "Answer", "text": "Yes."}}, {"@type": "Question", "name": "Works offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes."}}, {"@type": "Question", "name": "Need byte/MB/GB conversion?", "acceptedAnswer": {"@type": "Answer", "text": "Use our File Size Converter."}}, {"@type": "Question", "name": "How many unit categories are supported?", "acceptedAnswer": {"@type": "Answer", "text": "8 categories: Length, Weight/Mass, Speed, Temperature, Area, Volume, Time, and Pressure."}}, {"@type": "Question", "name": "Can I see all units in a category at the same time?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every unit in your selected category displays live in the comparison cards below the main output box—click any card to copy."}}, {"@type": "Question", "name": "Why does -300 °C show an error?", "acceptedAnswer": {"@type": "Answer", "text": "Absolute zero is -273.15 °C (0 Kelvin); temperatures below absolute zero are physically impossible."}}]}</script>
+  <link rel="stylesheet" href="/assets/css/tool-ui.css">
+  <link rel="stylesheet" href="/assets/css/tools/unit-converter.css">
+</head>
+<body data-tj-kind="convert" data-tool-slug="unit-converter">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="/" aria-label="ToolJiva Home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+        <span>ToolJiva</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/tools/">All Tools</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">
+            Categories
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a class="dropdown-item" href="/category/developer-tools"><div><strong>Developer Tools</strong><span>Format, validate, encode, decode, and debug JSON, JWT, URLs, U…</span></div></a><a class="dropdown-item" href="/category/text-tools"><div><strong>Text Tools</strong><span>Count words and characters, convert letter casing, clean up wh…</span></div></a><a class="dropdown-item" href="/category/image-tools"><div><strong>Image Tools</strong><span>Compress, resize, crop, convert formats, encode to Base64, and…</span></div></a><a class="dropdown-item" href="/category/web-seo-tools"><div><strong>Web & SEO Tools</strong><span>Generate meta tags, robots.txt, sitemaps, Open Graph previews,…</span></div></a><a class="dropdown-item" href="/category/security-tools"><div><strong>Security & Privacy Tools</strong><span>Generate strong passwords, cryptographic hashes, random string…</span></div></a><a class="dropdown-item" href="/category/productivity-tools"><div><strong>Productivity Tools</strong><span>Convert Unix timestamps, calculate date differences, compare t…</span></div></a>
+          </div>
+        </div>
+        <a class="nav-link" href="/category/developer-tools">Developer</a>
+        <a class="nav-link" href="/category/text-tools">Text</a>
+        <a class="nav-link" href="/category/web-seo-tools">SEO</a>
+        <a class="nav-link" href="/category/security-tools">Security</a>
+        <a class="nav-link" href="/blog/">Blog</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Search tools">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+          <span class="search-label">Search</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme"></button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <nav class="mobile-nav-list">
+      <a class="mobile-nav-link" href="/">Home</a>
+      <a class="mobile-nav-link" href="/tools/">All Tools (50)</a>
+      <a class="mobile-nav-link" href="/blog/">Educational Blog</a>
+      <div class="mobile-nav-section-label">Categories</div>
+      <a class="mobile-nav-link" href="/category/developer-tools">Developer Tools</a><a class="mobile-nav-link" href="/category/text-tools">Text Tools</a><a class="mobile-nav-link" href="/category/image-tools">Image Tools</a><a class="mobile-nav-link" href="/category/web-seo-tools">Web & SEO Tools</a><a class="mobile-nav-link" href="/category/security-tools">Security & Privacy Tools</a><a class="mobile-nav-link" href="/category/productivity-tools">Productivity Tools</a>
+      <div class="mobile-nav-section-label">Company</div>
+      <a class="mobile-nav-link" href="/about">About Us</a>
+      <a class="mobile-nav-link" href="/contact">Contact</a>
+      <a class="mobile-nav-link" href="/privacy-policy">Privacy Policy</a>
+    </nav>
+  </div>
+  <div class="search-modal-backdrop" id="search-modal-backdrop" role="dialog" aria-modal="true" aria-label="Search ToolJiva">
+    <div class="search-modal">
+      <div class="search-modal-input-wrap">
+        <svg class="hero-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input class="search-modal-input" id="search-modal-input" type="search" placeholder="Search 50 tools (JSON, Base64, JWT, Regex, Password…)" autocomplete="off">
+        <span class="hero-search-kbd">Esc</span>
+      </div>
+      <div class="search-modal-list" id="search-modal-list"></div>
+    </div>
+  </div>
+  <main id="main-content">
+
+    <section class="tool-page-header">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/category/productivity-tools">Productivity Tools</a><span aria-hidden="true">/</span><span aria-current="page">Unit Converter</span></nav>
+        <h1>Unit Converter</h1>
+        <p class="tool-page-intro">Convert quickly between metric and imperial units for length, weight, speed, and temperature with instant precision.</p>
+        <div class="tool-meta-bar">
+          <span class="badge badge-live">Live &amp; Tested</span>
+          <span class="badge badge-category">Productivity Tools</span>
+          <span>100% Client-Side · Zero Uploads · Free</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="tool-workspace">
+        <div class="tool-toolbar"><div class="tool-toolbar-group"><select class="tool-select" id="uc-cat" aria-label="Unit category" style="width:auto;padding:5px 10px;font-size:0.84rem;"><option value="length">Length</option><option value="weight">Weight / Mass</option><option value="speed">Speed</option><option value="temperature">Temperature</option><option value="area">Area</option><option value="volume">Volume</option><option value="time">Time</option><option value="pressure">Pressure</option></select></div><div class="tool-toolbar-group"><button class="btn btn-primary btn-sm" id="btn-copy" type="button">Copy Result</button></div></div><div class="tool-body"><div class="converter-grid"><div style="display:flex;gap:8px;align-items:center;"><input class="tool-input mono" id="uc-val" type="number" step="any" value="1" aria-label="Value to convert" style="flex:1;min-width:100px;font-size:1.1rem;font-weight:600;"><select class="tool-select" id="uc-from" aria-label="Source unit" style="max-width:140px;"></select></div><button class="btn btn-secondary btn-sm" id="btn-swap-units" type="button" title="Swap units" aria-label="Swap units" style="height:40px;padding:0 14px;">⇄ Swap</button><div><select class="tool-select" id="uc-to" aria-label="Target unit" style="width:100%;"></select></div></div><div class="result-panel" style="margin-bottom:var(--space-4);text-align:center;"><div class="panel-heading">Converted Result</div><div class="font-mono" id="uc-out" style="font-size:1.6rem;font-weight:700;color:var(--color-primary);" aria-live="polite"></div></div><div class="tool-stats-grid" id="uc-all" style="margin-top:var(--space-4);"></div></div>
+      </div>
+
+      <div class="ad-slot" data-ad-slot="afterTool" aria-label="Advertisement placeholder">
+  <span class="ad-slot-label">Advertisement Placeholder</span>
+  <span>AdSense placeholder — disabled until publisher approval. Never placed inside tool inputs.</span>
+</div>
+
+      <article class="prose" style="padding:var(--space-6) 0 var(--space-16);">
+        <div class="quick-answer-box">
+          <strong>Quick Answer</strong>
+          <p>A Unit Converter normalizes your input value into a standard base unit (meters, kilograms, m/s, or Celsius) and converts accurately to the target unit.</p>
+        </div>
+
+        <h2>What Is the Unit Converter?</h2>
+        <p>Quick everyday conversions for travel, engineering, shipping, and science—without popups or ads getting in the way.</p>
+
+        <h2>How to Use This Tool</h2>
+        <ol><li>Choose a category (Length, Weight, Speed, or Temperature).</li><li>Enter a value and select source and target units.</li><li>Copy the converted value.</li></ol>
+
+        <h2>How Does It Work?</h2>
+        <p>Linear units use exact international conversion factors; temperatures convert via exact Celsius/Fahrenheit/Kelvin formulas.</p>
+
+        <h2>Practical Example</h2>
+        <p><strong>Input:</strong></p>
+        <pre><code>1 mi → km</code></pre>
+        <p><strong>Output:</strong></p>
+        <pre><code>1.609344 km</code></pre>
+
+        <h2>Exact Reference Conversion Factors</h2>
+<div class="data-table-wrap"><table class="data-table"><thead><tr><th>Conversion</th><th>Exact Factor</th></tr></thead><tbody>
+<tr><td>1 inch (in) → millimeters (mm)</td><td><code>25.4 mm</code></td></tr>
+<tr><td>1 mile (mi) → kilometers (km)</td><td><code>1.609344 km</code></td></tr>
+<tr><td>1 pound (lb) → kilograms (kg)</td><td><code>0.45359237 kg</code></td></tr>
+<tr><td>Celsius (°C) → Fahrenheit (°F)</td><td><code>(°C × 9/5) + 32</code></td></tr>
+</tbody></table></div>
+<h2>Common Problems and Solutions</h2>
+        <ul><li><strong>Rounding precision:</strong> Results display up to 8 significant digits to stay accurate without floating-point clutter.</li></ul>
+
+        <h2>Practical Use Cases</h2>
+        <ul><li>Converting km ↔ miles for travel.</li><li>Converting kg ↔ lb for shipping.</li><li>Converting °C ↔ °F for weather and cooking.</li></ul>
+
+        <!-- tooljiva-enriched-v2 -->
+<h2>Features and Capabilities</h2>
+        <ul>
+          <li><strong>8 Engineering &amp; Everyday Categories:</strong> Convert <strong>Length</strong>, <strong>Weight / Mass</strong>, <strong>Speed</strong>, <strong>Temperature</strong>, <strong>Area</strong>, <strong>Volume</strong>, <strong>Time</strong>, and <strong>Pressure</strong> using exact NIST/SI international definitions.</li>
+          <li><strong>All-Units Live Comparison Grid:</strong> Every unit in the active category updates simultaneously below the main readout—click any card to copy that converted value.</li>
+          <li><strong>Physical Sanity Validation:</strong> Enforces absolute zero (<code>-273.15 °C</code> / <code>0 K</code>) for temperature and prevents invalid negative physical magnitudes.</li>
+        </ul>
+
+        <h2>Additional Practical Examples</h2>
+        <p><strong>Example 2 — Pressure &amp; Area Conversions:</strong></p>
+        <pre><code>Pressure: 1 atm = 101.325 kPa = 1.01325 bar = 14.69594878 psi
+Area:     1 acre = 4,046.856422 m² = 43,560 sq ft</code></pre>
+
+        <h2>Tips and Best Practices</h2>
+        <ul>
+          <li><strong>Use base SI units in engineering calculations:</strong> Converting intermediate inputs to meters, kilograms, seconds, and Pascals eliminates unit-mismatch errors across formulas.</li>
+          <li><strong>Verify US Customary vs. Imperial volume units:</strong> US liquid gallons (<code>3.785411784 L</code>) differ from UK Imperial gallons (<code>4.54609 L</code>); ToolJiva explicitly labels US volume units for clarity.</li>
+        </ul>
+
+        <h2>Exact International Definitions Used</h2>
+        <div class="data-table-wrap"><table class="data-table"><thead><tr><th>Unit Pair</th><th>Exact Factor</th></tr></thead><tbody>
+        <tr><td><code>1 inch → mm</code></td><td><code>25.4 mm</code></td></tr>
+        <tr><td><code>1 pound → kg</code></td><td><code>0.45359237 kg</code></td></tr>
+        <tr><td><code>1 atm → Pa</code></td><td><code>101,325 Pa</code></td></tr>
+        <tr><td><code>1 acre → m²</code></td><td><code>4,046.8564224 m²</code></td></tr>
+        </tbody></table></div>
+
+        <!-- tooljiva-enriched-v3 -->
+        <h2>Technical Implementation &amp; Limitations</h2>
+        <p>Under the hood, this utility runs on Precision metric/imperial converter covering Length, Weight/Mass, Temperature (°C/°F/K), Area, Volume, Speed, and Data Storage. Because execution happens 100% locally in your browser's JavaScript runtime, response times are instantaneous with zero network latency.</p>
+        <ul>
+          <li><strong>Key Technical Limitation:</strong> Display output rounds neatly for readability while preserving internal double-precision IEEE 754 math; check extreme scientific ratios independently.</li>
+          <li><strong>Edge-Case Handling:</strong> Handles negative temperatures (including -40° intersection), zero values, and decimal inputs cleanly.</li>
+        </ul>
+
+        <h2>Practical Workflow &amp; Pro Tip</h2>
+        <p>Switch categories at the top to jump between engineering, cooking, shipping, and physics conversions instantly. Use the <strong>Copy</strong>, <strong>Download</strong>, and <strong>Reset</strong> toolbar actions—or press <code>Expand</code> for a wider workspace—whenever you are working with multi-line inputs or larger files.</p>
+
+        <h2>Privacy and Security</h2>
+        <p>All processing for the Unit Converter runs strictly inside your web browser using native JavaScript and Web APIs. ToolJiva does not transmit, log, or store your input data on any external server.</p>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list" style="margin:var(--space-4) 0 var(--space-8);"><details class="faq-item"><summary>Are imperial/metric factors exact?</summary><div class="faq-answer">Yes, standard international definitions (1 in = 25.4 mm, 1 lb = 0.45359237 kg).<details class="faq-item"><summary>How many unit categories are supported?</summary><div class="faq-answer">8 categories: Length, Weight/Mass, Speed, Temperature, Area, Volume, Time, and Pressure.</div></details><details class="faq-item"><summary>Can I see all units in a category at the same time?</summary><div class="faq-answer">Yes. Every unit in your selected category displays live in the comparison cards below the main output box—click any card to copy.</div></details><details class="faq-item"><summary>Why does -300 °C show an error?</summary><div class="faq-answer">Absolute zero is -273.15 °C (0 Kelvin); temperatures below absolute zero are physically impossible.</div></details></div></details><details class="faq-item"><summary>Does temperature support Kelvin?</summary><div class="faq-answer">Yes.</div></details><details class="faq-item"><summary>Updates live as I type?</summary><div class="faq-answer">Yes.</div></details><details class="faq-item"><summary>Works offline?</summary><div class="faq-answer">Yes.</div></details><details class="faq-item"><summary>Need byte/MB/GB conversion?</summary><div class="faq-answer">Use our File Size Converter.</div></details></div>
+
+        <h2>Related Tools</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:var(--space-6);"><a class="chip" href="/tools/file-size-converter">File Size Converter</a><a class="chip" href="/tools/date-difference-calculator">Date Difference Calculator</a><a class="chip" href="/tools/time-zone-converter">Time Zone Converter</a></div>
+
+        <h2>Further Reading</h2>
+        <ul><li><a href="/blog/how-to-format-json-online">How to Format JSON Online Safely</a></li></ul>
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-logo" href="/">
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+            <span>ToolJiva</span>
+          </a>
+          <p>Fast, free, privacy-first online tools for developers, writers, SEO specialists, and everyday tasks. Processing happens locally inside your browser.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="/category/developer-tools">Developer Tools</a></li>
+            <li><a href="/category/text-tools">Text Tools</a></li>
+            <li><a href="/category/image-tools">Image Tools</a></li>
+            <li><a href="/category/web-seo-tools">Web &amp; SEO Tools</a></li>
+            <li><a href="/category/security-tools">Security Tools</a></li>
+            <li><a href="/category/productivity-tools">Productivity Tools</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Popular Tools</h4>
+          <ul>
+            <li><a href="/tools/json-formatter">JSON Formatter</a></li>
+            <li><a href="/tools/jwt-decoder">JWT Decoder</a></li>
+            <li><a href="/tools/base64-encoder">Base64 Encoder</a></li>
+            <li><a href="/tools/regex-tester">Regex Tester</a></li>
+            <li><a href="/tools/password-generator">Password Generator</a></li>
+            <li><a href="/tools/meta-tag-generator">Meta Tag Generator</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="/tools/">All Tools Directory</a></li>
+            <li><a href="/blog/">Educational Blog</a></li>
+            <li><a href="/blog/how-to-format-json-online">Format JSON Guide</a></li>
+            <li><a href="/blog/json-formatter-vs-json-minifier">Formatter vs Minifier</a></li>
+            <li><a href="/blog/how-to-decode-jwt-tokens">JWT Decoding Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Trust &amp; Legal</h4>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+            <li><a href="/editorial-guidelines">Editorial Guidelines</a></li>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms &amp; Conditions</a></li>
+            <li><a href="/disclaimer">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-current-year>2026</span> ToolJiva. All rights reserved.</span>
+        <span>Built with pure HTML5, CSS3 &amp; Vanilla JavaScript · Client-side privacy by default.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/tools-data.js"></script>
+  <script src="/assets/js/theme.js"></script>
+  <script src="/assets/js/favorites.js"></script>
+  <script src="/assets/js/analytics.js"></script>
+  <script src="/assets/js/ads-config.js"></script>
+  <script src="/assets/js/search.js"></script>
+  <script src="/assets/js/app.js"></script>
+  <script src="/assets/js/tools/unit-converter.js"></script>
+  <script src="/assets/js/tool-ui.js"></script>
+</body>
+</html>

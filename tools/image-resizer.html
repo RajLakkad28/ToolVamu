@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Resizer Online — Resize by Exact Pixels Locally | ToolJiva</title>
+  <meta name="description" content="Resize images to exact pixel width and height with optional aspect-ratio lock directly in your browser using HTML5 Canvas.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tooljiva.com/tools/image-resizer">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ToolJiva">
+  <meta property="og:title" content="Image Resizer Online — Resize by Exact Pixels Locally | ToolJiva">
+  <meta property="og:description" content="Resize images to exact pixel width and height with optional aspect-ratio lock directly in your browser using HTML5 Canvas.">
+  <meta property="og:url" content="https://tooljiva.com/tools/image-resizer">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Image Resizer Online — Resize by Exact Pixels Locally | ToolJiva">
+  <meta name="twitter:description" content="Resize images to exact pixel width and height with optional aspect-ratio lock directly in your browser using HTML5 Canvas.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/themes.css">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <script>(function(){try{var t=localStorage.getItem('tooljiva-theme');if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)t='dark';document.documentElement.setAttribute('data-theme',t||'light');}catch(e){}})();</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Image Resizer", "url": "https://tooljiva.com/tools/image-resizer", "applicationCategory": "UtilityApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Resize images to exact pixel width and height with optional aspect-ratio lock directly in your browser using HTML5 Canvas."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tooljiva.com/"}, {"@type": "ListItem", "position": 2, "name": "Image Tools", "item": "https://tooljiva.com/category/image-tools"}, {"@type": "ListItem", "position": 3, "name": "Image Resizer", "item": "https://tooljiva.com/tools/image-resizer"}]}</script>
+
+  <meta property="og:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ToolJiva — 50 Free Client-Side Online Tools">
+  <meta name="twitter:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta name="author" content="ToolJiva">
+  <meta name="theme-color" content="#635BFF">
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Are images uploaded?", "acceptedAnswer": {"@type": "Answer", "text": "No, completely client-side."}}, {"@type": "Question", "name": "Does Lock ratio prevent distortion?", "acceptedAnswer": {"@type": "Answer", "text": "Yes."}}, {"@type": "Question", "name": "Can I combine with Image Compressor?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, resize first and then compress to WebP for minimal size."}}, {"@type": "Question", "name": "Which input formats work?", "acceptedAnswer": {"@type": "Answer", "text": "PNG, JPEG, WebP, GIF, and SVG supported by your browser."}}, {"@type": "Question", "name": "Is there a watermark?", "acceptedAnswer": {"@type": "Answer", "text": "Never."}}, {"@type": "Question", "name": "What is the difference between Exact Fit, Cover, and Contain?", "acceptedAnswer": {"@type": "Answer", "text": "Exact Fit draws directly to target width/height; Cover scales proportionally and center-crops excess edges; Contain fits the entire image inside target bounds without cropping."}}, {"@type": "Question", "name": "Does Lock Aspect Ratio prevent distortion?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. When checked, changing width automatically computes the proportional height (and vice versa)."}}, {"@type": "Question", "name": "What is the maximum output dimension?", "acceptedAnswer": {"@type": "Answer", "text": "Outputs are safely capped at 8,192 × 8,192 pixels to stay within HTML5 Canvas memory limits across desktop and mobile browsers."}}]}</script>
+  <link rel="stylesheet" href="/assets/css/tool-ui.css">
+  <link rel="stylesheet" href="/assets/css/tools/image-resizer.css">
+</head>
+<body data-tj-kind="image" data-tool-slug="image-resizer">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="/" aria-label="ToolJiva Home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+        <span>ToolJiva</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/tools/">All Tools</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">
+            Categories
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a class="dropdown-item" href="/category/developer-tools"><div><strong>Developer Tools</strong><span>Format, validate, encode, decode, and debug JSON, JWT, URLs, U…</span></div></a><a class="dropdown-item" href="/category/text-tools"><div><strong>Text Tools</strong><span>Count words and characters, convert letter casing, clean up wh…</span></div></a><a class="dropdown-item" href="/category/image-tools"><div><strong>Image Tools</strong><span>Compress, resize, crop, convert formats, encode to Base64, and…</span></div></a><a class="dropdown-item" href="/category/web-seo-tools"><div><strong>Web & SEO Tools</strong><span>Generate meta tags, robots.txt, sitemaps, Open Graph previews,…</span></div></a><a class="dropdown-item" href="/category/security-tools"><div><strong>Security & Privacy Tools</strong><span>Generate strong passwords, cryptographic hashes, random string…</span></div></a><a class="dropdown-item" href="/category/productivity-tools"><div><strong>Productivity Tools</strong><span>Convert Unix timestamps, calculate date differences, compare t…</span></div></a>
+          </div>
+        </div>
+        <a class="nav-link" href="/category/developer-tools">Developer</a>
+        <a class="nav-link" href="/category/text-tools">Text</a>
+        <a class="nav-link" href="/category/web-seo-tools">SEO</a>
+        <a class="nav-link" href="/category/security-tools">Security</a>
+        <a class="nav-link" href="/blog/">Blog</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Search tools">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+          <span class="search-label">Search</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme"></button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <nav class="mobile-nav-list">
+      <a class="mobile-nav-link" href="/">Home</a>
+      <a class="mobile-nav-link" href="/tools/">All Tools (50)</a>
+      <a class="mobile-nav-link" href="/blog/">Educational Blog</a>
+      <div class="mobile-nav-section-label">Categories</div>
+      <a class="mobile-nav-link" href="/category/developer-tools">Developer Tools</a><a class="mobile-nav-link" href="/category/text-tools">Text Tools</a><a class="mobile-nav-link" href="/category/image-tools">Image Tools</a><a class="mobile-nav-link" href="/category/web-seo-tools">Web & SEO Tools</a><a class="mobile-nav-link" href="/category/security-tools">Security & Privacy Tools</a><a class="mobile-nav-link" href="/category/productivity-tools">Productivity Tools</a>
+      <div class="mobile-nav-section-label">Company</div>
+      <a class="mobile-nav-link" href="/about">About Us</a>
+      <a class="mobile-nav-link" href="/contact">Contact</a>
+      <a class="mobile-nav-link" href="/privacy-policy">Privacy Policy</a>
+    </nav>
+  </div>
+  <div class="search-modal-backdrop" id="search-modal-backdrop" role="dialog" aria-modal="true" aria-label="Search ToolJiva">
+    <div class="search-modal">
+      <div class="search-modal-input-wrap">
+        <svg class="hero-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input class="search-modal-input" id="search-modal-input" type="search" placeholder="Search 50 tools (JSON, Base64, JWT, Regex, Password…)" autocomplete="off">
+        <span class="hero-search-kbd">Esc</span>
+      </div>
+      <div class="search-modal-list" id="search-modal-list"></div>
+    </div>
+  </div>
+  <main id="main-content">
+
+    <section class="tool-page-header">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/category/image-tools">Image Tools</a><span aria-hidden="true">/</span><span aria-current="page">Image Resizer</span></nav>
+        <h1>Image Resizer</h1>
+        <p class="tool-page-intro">Resize photos and graphics to exact pixel dimensions with optional aspect-ratio lock — 100% locally in your browser.</p>
+        <div class="tool-meta-bar">
+          <span class="badge badge-live">Live &amp; Tested</span>
+          <span class="badge badge-category">Image Tools</span>
+          <span>100% Client-Side · Zero Uploads · Free</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="tool-workspace">
+        <div class="tool-toolbar"><div class="tool-toolbar-group"><input type="file" id="ir-file" accept="image/*" multiple aria-label="Upload one or more images to resize" style="font-size:0.84rem;max-width:200px;"><label style="font-size:0.82rem;font-weight:600;display:inline-flex;align-items:center;gap:4px;">W <input class="tool-input" id="ir-width" type="number" min="1" max="8192" placeholder="Width" style="width:88px;padding:5px 8px;"></label><label style="font-size:0.82rem;font-weight:600;display:inline-flex;align-items:center;gap:4px;">H <input class="tool-input" id="ir-height" type="number" min="1" max="8192" placeholder="Height" style="width:88px;padding:5px 8px;"></label><select class="tool-select" id="ir-fit" aria-label="Fit mode" style="width:auto;padding:5px 8px;font-size:0.84rem;"><option value="stretch">Exact Fit</option><option value="cover">Cover (Crop)</option><option value="contain">Contain (Pad)</option></select><select class="tool-select" id="ir-format" aria-label="Output format" style="width:auto;padding:5px 8px;font-size:0.84rem;"><option value="image/png">PNG</option><option value="image/webp">WebP</option><option value="image/jpeg">JPEG</option></select><label class="checkbox-label" style="font-size:0.84rem;"><input type="checkbox" id="ir-lock" checked> Lock ratio</label></div><div class="tool-toolbar-group"><button class="btn btn-primary btn-sm" id="btn-resize" type="button">Resize</button><button class="btn btn-secondary btn-sm" id="btn-download" type="button" disabled>Download</button></div></div><div class="tool-body"><div class="upload-dropzone" data-drop-trigger="ir-file" role="button" tabindex="0" aria-label="Drop images here or click to browse"><span class="upload-dropzone-title">Drop images here or click to browse</span><span class="upload-dropzone-hint">Supports PNG, JPEG, WebP · Single or batch resizing · Zero uploads</span></div><div class="control-row settings-panel" style="gap:8px;margin-bottom:var(--space-3);"><span style="font-size:0.78rem;font-weight:600;color:var(--color-text-secondary);">Presets:</span><button class="chip" type="button" data-preset-size="1200x630">1200×630 (OG)</button><button class="chip" type="button" data-preset-size="1080x1080">1080×1080 (Square)</button><button class="chip" type="button" data-preset-size="1920x1080">1920×1080 (HD)</button><button class="chip" type="button" data-preset-size="800x0">800px wide</button><span style="font-size:0.78rem;font-weight:600;color:var(--color-text-secondary);margin-left:6px;">Scale:</span><button class="chip-btn" type="button" data-scale-pct="25">25%</button><button class="chip-btn" type="button" data-scale-pct="50">50%</button><button class="chip-btn" type="button" data-scale-pct="75">75%</button><button class="chip-btn" type="button" data-scale-pct="150">150%</button><label style="margin-left:auto;font-size:0.8rem;display:inline-flex;align-items:center;gap:6px;">Quality <input id="ir-quality" type="range" min="20" max="100" value="92" style="width:90px;accent-color:var(--color-primary);"><span id="ir-quality-val" class="font-mono">92%</span></label></div><div class="sub-panel" id="ir-batch-wrap" style="display:none;margin-bottom:var(--space-3);"><div class="tool-label" style="margin-bottom:8px;"><span>Batch Queue (<span id="ir-batch-count">0</span> files)</span><span style="display:inline-flex;gap:6px;"><button class="btn btn-primary btn-sm" id="btn-ir-dl-all" type="button">Download All</button><button class="btn btn-danger-ghost btn-sm" id="btn-ir-clear-q" type="button">Clear Queue</button></span></div><div id="ir-batch-list" style="display:flex;flex-direction:column;gap:8px;"></div></div><div class="img-stage"><img id="ir-preview" alt="Resized image preview" style="display:none;max-height:360px;border-radius:4px;"></div><div class="tool-status" id="tool-status" role="status"></div></div>
+      </div>
+
+      <div class="ad-slot" data-ad-slot="afterTool" aria-label="Advertisement placeholder">
+  <span class="ad-slot-label">Advertisement Placeholder</span>
+  <span>AdSense placeholder — disabled until publisher approval. Never placed inside tool inputs.</span>
+</div>
+
+      <article class="prose" style="padding:var(--space-6) 0 var(--space-16);">
+        <div class="quick-answer-box">
+          <strong>Quick Answer</strong>
+          <p>An Image Resizer scales your image to exact width and height dimensions using HTML5 Canvas without uploading files to any server.</p>
+        </div>
+
+        <h2>What Is the Image Resizer?</h2>
+        <p>Exact image dimensions prevent layout shifts (CLS) and avoid shipping oversized multi-megapixel photos to small thumbnail slots.</p>
+
+        <h2>How to Use This Tool</h2>
+        <ol><li>Select an image from your device.</li><li>Enter the target width or height (keep <strong>Lock ratio</strong> checked to avoid stretching).</li><li>Click <strong>Resize</strong> and download.</li></ol>
+
+        <h2>How Does It Work?</h2>
+        <p>Uses HTML5 <code>&lt;canvas&gt;</code> drawing context to resample the image directly inside browser memory.</p>
+
+        <h2>Practical Example</h2>
+        <p><strong>Input:</strong></p>
+        <pre><code>2000×1000 image resized to width 1200</code></pre>
+        <p><strong>Output:</strong></p>
+        <pre><code>1200×600 PNG (aspect ratio preserved)</code></pre>
+
+        <h2>Common Problems and Solutions</h2>
+        <ul><li><strong>Upscaling small images:</strong> Enlarging a small image reduces sharpness; prefer resizing downward when possible.</li></ul>
+
+        <h2>Practical Use Cases</h2>
+        <ul><li>Creating 1200×630 Open Graph images.</li><li>Sizing blog thumbnails.</li><li>Preparing profile avatars.</li></ul>
+
+        <!-- tooljiva-enriched-v2 -->
+<h2>Features and Capabilities</h2>
+        <ul>
+          <li><strong>Exact Fit, Cover (Crop), and Contain (Pad) Modes:</strong> Stretch to exact pixels, center-crop to fill social aspect ratios without distortion, or letterbox inside exact dimensions.</li>
+          <li><strong>Social Presets &amp; Percentage Scaling:</strong> One-click presets for Open Graph (<code>1200×630</code>), Instagram Square (<code>1080×1080</code>), Full HD (<code>1920×1080</code>), plus quick <code>25%</code>, <code>50%</code>, <code>75%</code>, and <code>150%</code> scaling chips.</li>
+          <li><strong>Multi-Step Pyramid Downscaling:</strong> Halves dimensions iteratively when shrinking large images so text and edges stay crisp.</li>
+        </ul>
+
+        <h2>Additional Practical Examples</h2>
+        <p><strong>Example 2 — Preparing a 1200×630 Open Graph Social Banner:</strong></p>
+        <pre><code>Original: 2400×1800 (4:3 photo)
+Preset:   1200×630 (OG) + Fit Mode: Cover (Center Crop)
+Result:   1200×630 px WebP/PNG with zero stretching</code></pre>
+
+        <h2>Tips and Best Practices</h2>
+        <ul>
+          <li><strong>Use <em>Cover</em> instead of <em>Exact Fit</em> when changing aspect ratios:</strong> Stretching a square photo into a wide <code>1200×630</code> banner distorts faces and logos; Cover crops symmetrically from the center.</li>
+          <li><strong>Export at 2× display size only for icons/UI:</strong> For retina hero photos, resizing to <code>1200–1600px</code> wide balances sharpness and fast Largest Contentful Paint (LCP).</li>
+        </ul>
+
+        <h2>Social &amp; Web Image Dimension Reference</h2>
+        <div class="data-table-wrap"><table class="data-table"><thead><tr><th>Placement</th><th>Dimensions (px)</th><th>Aspect Ratio</th></tr></thead><tbody>
+        <tr><td><strong>Open Graph / Link Card</strong></td><td><code>1200 × 630</code></td><td>1.91:1</td></tr>
+        <tr><td><strong>Instagram / Square Post</strong></td><td><code>1080 × 1080</code></td><td>1:1</td></tr>
+        <tr><td><strong>Full HD / YouTube 1080p</strong></td><td><code>1920 × 1080</code></td><td>16:9</td></tr>
+        </tbody></table></div>
+
+        <!-- tooljiva-enriched-v3 -->
+        <h2>Technical Implementation &amp; Limitations</h2>
+        <p>Under the hood, this utility runs on Batch HTML5 Canvas resizer supporting locked aspect ratios, exact pixel dimensions, percentage scaling, social presets (OG 1200×630, Square 1080×1080, HD 1920×1080), and multi-file queues. Because execution happens 100% locally in your browser's JavaScript runtime, response times are instantaneous with zero network latency.</p>
+        <ul>
+          <li><strong>Key Technical Limitation:</strong> Upscaling a small image to much larger pixel dimensions interpolates existing pixels and cannot invent new photographic detail.</li>
+          <li><strong>Edge-Case Handling:</strong> Guards against extreme memory-exhausting canvas dimensions, handles portrait and landscape images, and exports PNG, JPEG, or WebP.</li>
+        </ul>
+
+        <h2>Practical Workflow &amp; Pro Tip</h2>
+        <p>Downscale 4000px camera photos to 1200–1600px before compressing them to cut page load times dramatically. Use the <strong>Copy</strong>, <strong>Download</strong>, and <strong>Reset</strong> toolbar actions—or press <code>Expand</code> for a wider workspace—whenever you are working with multi-line inputs or larger files.</p>
+
+        <h2>Privacy and Security</h2>
+        <p>All processing for the Image Resizer runs strictly inside your web browser using native JavaScript and Web APIs. ToolJiva does not transmit, log, or store your input data on any external server.</p>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list" style="margin:var(--space-4) 0 var(--space-8);"><details class="faq-item"><summary>Are images uploaded?</summary><div class="faq-answer">No, completely client-side.<details class="faq-item"><summary>What is the difference between Exact Fit, Cover, and Contain?</summary><div class="faq-answer"><strong>Exact Fit</strong> draws directly to target width/height; <strong>Cover</strong> scales proportionally and center-crops excess edges; <strong>Contain</strong> fits the entire image inside target bounds without cropping.</div></details><details class="faq-item"><summary>Does Lock Aspect Ratio prevent distortion?</summary><div class="faq-answer">Yes. When checked, changing width automatically computes the proportional height (and vice versa).</div></details><details class="faq-item"><summary>What is the maximum output dimension?</summary><div class="faq-answer">Outputs are safely capped at 8,192 × 8,192 pixels to stay within HTML5 Canvas memory limits across desktop and mobile browsers.</div></details></div></details><details class="faq-item"><summary>Does Lock ratio prevent distortion?</summary><div class="faq-answer">Yes.</div></details><details class="faq-item"><summary>Can I combine with Image Compressor?</summary><div class="faq-answer">Yes, resize first and then compress to WebP for minimal size.</div></details><details class="faq-item"><summary>Which input formats work?</summary><div class="faq-answer">PNG, JPEG, WebP, GIF, and SVG supported by your browser.</div></details><details class="faq-item"><summary>Is there a watermark?</summary><div class="faq-answer">Never.</div></details></div>
+
+        <h2>Related Tools</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:var(--space-6);"><a class="chip" href="/tools/image-compressor">Image Compressor</a><a class="chip" href="/tools/image-format-converter">Image Format Converter</a><a class="chip" href="/tools/image-cropper">Image Cropper</a></div>
+
+        <h2>Further Reading</h2>
+        <ul><li><a href="/blog/json-formatter-vs-json-minifier">JSON Formatter vs JSON Minifier</a></li></ul>
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-logo" href="/">
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+            <span>ToolJiva</span>
+          </a>
+          <p>Fast, free, privacy-first online tools for developers, writers, SEO specialists, and everyday tasks. Processing happens locally inside your browser.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="/category/developer-tools">Developer Tools</a></li>
+            <li><a href="/category/text-tools">Text Tools</a></li>
+            <li><a href="/category/image-tools">Image Tools</a></li>
+            <li><a href="/category/web-seo-tools">Web &amp; SEO Tools</a></li>
+            <li><a href="/category/security-tools">Security Tools</a></li>
+            <li><a href="/category/productivity-tools">Productivity Tools</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Popular Tools</h4>
+          <ul>
+            <li><a href="/tools/json-formatter">JSON Formatter</a></li>
+            <li><a href="/tools/jwt-decoder">JWT Decoder</a></li>
+            <li><a href="/tools/base64-encoder">Base64 Encoder</a></li>
+            <li><a href="/tools/regex-tester">Regex Tester</a></li>
+            <li><a href="/tools/password-generator">Password Generator</a></li>
+            <li><a href="/tools/meta-tag-generator">Meta Tag Generator</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="/tools/">All Tools Directory</a></li>
+            <li><a href="/blog/">Educational Blog</a></li>
+            <li><a href="/blog/how-to-format-json-online">Format JSON Guide</a></li>
+            <li><a href="/blog/json-formatter-vs-json-minifier">Formatter vs Minifier</a></li>
+            <li><a href="/blog/how-to-decode-jwt-tokens">JWT Decoding Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Trust &amp; Legal</h4>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+            <li><a href="/editorial-guidelines">Editorial Guidelines</a></li>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms &amp; Conditions</a></li>
+            <li><a href="/disclaimer">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-current-year>2026</span> ToolJiva. All rights reserved.</span>
+        <span>Built with pure HTML5, CSS3 &amp; Vanilla JavaScript · Client-side privacy by default.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/tools-data.js"></script>
+  <script src="/assets/js/theme.js"></script>
+  <script src="/assets/js/favorites.js"></script>
+  <script src="/assets/js/analytics.js"></script>
+  <script src="/assets/js/ads-config.js"></script>
+  <script src="/assets/js/search.js"></script>
+  <script src="/assets/js/app.js"></script>
+  <script src="/assets/js/tools/image-resizer.js"></script>
+  <script src="/assets/js/tool-ui.js"></script>
+</body>
+</html>

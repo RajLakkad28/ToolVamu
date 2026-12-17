@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Entity Encoder &amp; Decoder Online | ToolJiva</title>
+  <meta name="description" content="Safely encode HTML special characters (&amp;, &lt;, &gt;, quotes) into entities or decode HTML entities back to readable text in your browser.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tooljiva.com/tools/html-entity-encoder">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ToolJiva">
+  <meta property="og:title" content="HTML Entity Encoder &amp; Decoder Online | ToolJiva">
+  <meta property="og:description" content="Safely encode HTML special characters (&amp;, &lt;, &gt;, quotes) into entities or decode HTML entities back to readable text in your browser.">
+  <meta property="og:url" content="https://tooljiva.com/tools/html-entity-encoder">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="HTML Entity Encoder &amp; Decoder Online | ToolJiva">
+  <meta name="twitter:description" content="Safely encode HTML special characters (&amp;, &lt;, &gt;, quotes) into entities or decode HTML entities back to readable text in your browser.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/themes.css">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <script>(function(){try{var t=localStorage.getItem('tooljiva-theme');if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)t='dark';document.documentElement.setAttribute('data-theme',t||'light');}catch(e){}})();</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "HTML Entity Encoder & Decoder", "url": "https://tooljiva.com/tools/html-entity-encoder", "applicationCategory": "UtilityApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Safely encode HTML special characters (&, <, >, quotes) into entities or decode HTML entities back to readable text in your browser."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tooljiva.com/"}, {"@type": "ListItem", "position": 2, "name": "Web & SEO Tools", "item": "https://tooljiva.com/category/web-seo-tools"}, {"@type": "ListItem", "position": 3, "name": "HTML Entity Encoder & Decoder", "item": "https://tooljiva.com/tools/html-entity-encoder"}]}</script>
+
+  <meta property="og:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ToolJiva — 50 Free Client-Side Online Tools">
+  <meta name="twitter:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta name="author" content="ToolJiva">
+  <meta name="theme-color" content="#635BFF">
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why encode HTML characters?", "acceptedAnswer": {"@type": "Answer", "text": "To render literal code safely and prevent cross-site scripting (XSS) bugs."}}, {"@type": "Question", "name": "Does decoding execute scripts?", "acceptedAnswer": {"@type": "Answer", "text": "No. Decoding inside a detached textarea never executes JavaScript."}}, {"@type": "Question", "name": "Which five characters are essential to escape?", "acceptedAnswer": {"@type": "Answer", "text": "& , < , > , \" , and ' ."}}, {"@type": "Question", "name": "Is my text sent anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. Encoding and decoding happen strictly locally."}}, {"@type": "Question", "name": "Is HTML encoding the same as URL encoding?", "acceptedAnswer": {"@type": "Answer", "text": "No. URL encoding uses %20 syntax for web addresses; HTML encoding uses &lt; syntax for markup."}}, {"@type": "Question", "name": "How is the decoder safe from XSS if I paste malicious HTML entities?", "acceptedAnswer": {"@type": "Answer", "text": "Decoding runs through a pure-JavaScript regex and code-point lookup table into a textContent output element—no HTML is ever parsed or executed."}}, {"@type": "Question", "name": "What does the decoder do with invalid Unicode surrogate code points?", "acceptedAnswer": {"@type": "Answer", "text": "Out-of-range or lone surrogate code points ( 0xD800–0xDFFF ) map safely to the Unicode replacement character ( � )."}}, {"@type": "Question", "name": "Can I swap input and output to verify a round-trip?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Click Swap in the toolbar to move output back into the input box."}}]}</script>
+  <link rel="stylesheet" href="/assets/css/tool-ui.css">
+  <link rel="stylesheet" href="/assets/css/tools/html-entity-encoder.css">
+</head>
+<body data-tj-kind="code" data-tool-slug="html-entity-encoder">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="/" aria-label="ToolJiva Home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+        <span>ToolJiva</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/tools/">All Tools</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">
+            Categories
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a class="dropdown-item" href="/category/developer-tools"><div><strong>Developer Tools</strong><span>Format, validate, encode, decode, and debug JSON, JWT, URLs, U…</span></div></a><a class="dropdown-item" href="/category/text-tools"><div><strong>Text Tools</strong><span>Count words and characters, convert letter casing, clean up wh…</span></div></a><a class="dropdown-item" href="/category/image-tools"><div><strong>Image Tools</strong><span>Compress, resize, crop, convert formats, encode to Base64, and…</span></div></a><a class="dropdown-item" href="/category/web-seo-tools"><div><strong>Web & SEO Tools</strong><span>Generate meta tags, robots.txt, sitemaps, Open Graph previews,…</span></div></a><a class="dropdown-item" href="/category/security-tools"><div><strong>Security & Privacy Tools</strong><span>Generate strong passwords, cryptographic hashes, random string…</span></div></a><a class="dropdown-item" href="/category/productivity-tools"><div><strong>Productivity Tools</strong><span>Convert Unix timestamps, calculate date differences, compare t…</span></div></a>
+          </div>
+        </div>
+        <a class="nav-link" href="/category/developer-tools">Developer</a>
+        <a class="nav-link" href="/category/text-tools">Text</a>
+        <a class="nav-link" href="/category/web-seo-tools" aria-current="page">SEO</a>
+        <a class="nav-link" href="/category/security-tools">Security</a>
+        <a class="nav-link" href="/blog/">Blog</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Search tools">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+          <span class="search-label">Search</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme"></button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <nav class="mobile-nav-list">
+      <a class="mobile-nav-link" href="/">Home</a>
+      <a class="mobile-nav-link" href="/tools/">All Tools (50)</a>
+      <a class="mobile-nav-link" href="/blog/">Educational Blog</a>
+      <div class="mobile-nav-section-label">Categories</div>
+      <a class="mobile-nav-link" href="/category/developer-tools">Developer Tools</a><a class="mobile-nav-link" href="/category/text-tools">Text Tools</a><a class="mobile-nav-link" href="/category/image-tools">Image Tools</a><a class="mobile-nav-link" href="/category/web-seo-tools">Web & SEO Tools</a><a class="mobile-nav-link" href="/category/security-tools">Security & Privacy Tools</a><a class="mobile-nav-link" href="/category/productivity-tools">Productivity Tools</a>
+      <div class="mobile-nav-section-label">Company</div>
+      <a class="mobile-nav-link" href="/about">About Us</a>
+      <a class="mobile-nav-link" href="/contact">Contact</a>
+      <a class="mobile-nav-link" href="/privacy-policy">Privacy Policy</a>
+    </nav>
+  </div>
+  <div class="search-modal-backdrop" id="search-modal-backdrop" role="dialog" aria-modal="true" aria-label="Search ToolJiva">
+    <div class="search-modal">
+      <div class="search-modal-input-wrap">
+        <svg class="hero-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input class="search-modal-input" id="search-modal-input" type="search" placeholder="Search 50 tools (JSON, Base64, JWT, Regex, Password…)" autocomplete="off">
+        <span class="hero-search-kbd">Esc</span>
+      </div>
+      <div class="search-modal-list" id="search-modal-list"></div>
+    </div>
+  </div>
+  <main id="main-content">
+
+    <section class="tool-page-header">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/category/web-seo-tools">Web &amp; SEO Tools</a><span aria-hidden="true">/</span><span aria-current="page">HTML Entity Encoder &amp; Decoder</span></nav>
+        <h1>HTML Entity Encoder &amp; Decoder</h1>
+        <p class="tool-page-intro">Escape special HTML characters into safe entities (<code>&amp;lt;</code>, <code>&amp;gt;</code>, <code>&amp;amp;</code>) or decode entities back to plain text.</p>
+        <div class="tool-meta-bar">
+          <span class="badge badge-live">Live &amp; Tested</span>
+          <span class="badge badge-category">Web & SEO Tools</span>
+          <span>100% Client-Side · Zero Uploads · Free</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="tool-workspace">
+        
+        <div class="tool-toolbar">
+          <div class="tool-toolbar-group">
+            <button class="btn btn-primary btn-sm" id="btn-encode" type="button">Encode →</button>
+            <button class="btn btn-secondary btn-sm" id="btn-decode" type="button">← Decode</button>
+            <select class="tool-select" id="he-mode" aria-label="Encoding mode" style="width:auto;padding:5px 10px;font-size:0.84rem;">
+              <option value="minimal">Minimal (&lt;&gt;&amp;&quot;&#39;)</option>
+              <option value="decimal">Numeric Decimal (&amp;#...;)</option>
+              <option value="hex">Hexadecimal (&amp;#x...;)</option>
+              <option value="non-ascii">Reserved + Non-ASCII</option>
+            </select>
+            <button class="btn btn-ghost btn-sm" id="btn-swap" type="button">Swap</button>
+          </div>
+          <div class="tool-toolbar-group">
+            <button class="btn btn-secondary btn-sm" id="btn-sample" type="button">Load Sample</button>
+            <button class="btn btn-secondary btn-sm" id="btn-copy" type="button">Copy</button>
+            <button class="btn btn-danger-ghost btn-sm" id="btn-clear" type="button">Clear</button>
+          </div>
+        </div>
+        <div class="tool-body">
+          <div class="tool-panes">
+            <div class="tool-pane">
+              <label class="tool-label" for="he-input"><span>Input HTML or Entities</span></label>
+              <textarea class="tool-textarea mono" id="he-input" placeholder="<div class=&quot;demo&quot;>Hello &amp; Welcome</div>" spellcheck="false"></textarea>
+            </div>
+            <div class="tool-pane">
+              <div class="tool-label"><span>Output</span></div>
+              <pre class="tool-output-box" id="he-output" aria-live="polite"></pre>
+            </div>
+          </div>
+          <div class="tool-status" id="tool-status" role="status"></div>
+        </div>
+      </div>
+
+      <div class="ad-slot" data-ad-slot="afterTool" aria-label="Advertisement placeholder">
+  <span class="ad-slot-label">Advertisement Placeholder</span>
+  <span>AdSense placeholder — disabled until publisher approval. Never placed inside tool inputs.</span>
+</div>
+
+      <article class="prose" style="padding:var(--space-6) 0 var(--space-16);">
+        <div class="quick-answer-box">
+          <strong>Quick Answer</strong>
+          <p>HTML entity encoding replaces reserved markup characters (<, >, &, ", ') with entity codes so browsers display them as literal text rather than executing them as HTML tags.</p>
+        </div>
+
+        <h2>What Is the HTML Entity Encoder &amp; Decoder?</h2>
+        <p>When publishing code examples inside HTML documentation or escaping dynamic user text, unescaped angle brackets break layout or introduce XSS vulnerabilities.</p>
+
+        <h2>How to Use This Tool</h2>
+        <ol><li>Paste raw HTML or entity-escaped text into the left pane.</li><li>Click <strong>Encode</strong> to escape reserved characters, or <strong>Decode</strong> to restore them.</li><li>Copy the safe result.</li></ol>
+
+        <h2>How Does It Work?</h2>
+        <p>Encoding maps <code>&amp; &lt; &gt; " '</code> deterministically to named/numeric entities. Decoding uses an inert detached <code>&lt;textarea&gt;</code> element so scripts never execute.</p>
+
+        <h2>Practical Example</h2>
+        <p><strong>Input:</strong></p>
+        <pre><code>&lt;script&gt;alert(&quot;hi&quot;)&lt;/script&gt;</code></pre>
+        <p><strong>Output:</strong></p>
+        <pre><code>&amp;lt;script&amp;gt;alert(&amp;quot;hi&amp;quot;)&amp;lt;/script&amp;gt;</code></pre>
+
+        <h2>Common Problems and Solutions</h2>
+        <ul><li><strong>Double-escaping:</strong> Running Encode twice turns <code>&amp;lt;</code> into <code>&amp;amp;lt;</code>.</li></ul>
+
+        <h2>Practical Use Cases</h2>
+        <ul><li>Displaying HTML snippets inside blog posts and docs.</li><li>Escaping attribute values in meta tags.</li><li>Decoding HTML-escaped API strings.</li></ul>
+
+        <!-- tooljiva-enriched-v2 -->
+<h2>Features and Capabilities</h2>
+        <ul>
+          <li><strong>4 Deterministic Encoding Modes:</strong> Encode Minimal reserved characters (<code>&lt; &gt; &amp; &quot; &#39;</code>), Numeric Decimal (<code>&amp;#...;</code>), Hexadecimal (<code>&amp;#x...;</code>), or Reserved + Non-ASCII characters.</li>
+          <li><strong>Inert Pure-JS Entity Decoder:</strong> Decodes named HTML entities, decimal code points, and hex code points safely in pure JavaScript without injecting untrusted markup into the DOM.</li>
+        </ul>
+
+        <h2>Additional Practical Examples</h2>
+        <p><strong>Example 2 — Encoding Non-ASCII Symbols for Legacy Latin-1 Templates:</strong></p>
+        <pre><code>Input:  Price: €25 — Copyright © 2026
+Mode:   Reserved + Non-ASCII
+Output: Price: &amp;#8364;25 &amp;#8212; Copyright &amp;#169; 2026</code></pre>
+
+        <h2>Tips and Best Practices</h2>
+        <ul>
+          <li><strong>Always escape user-supplied strings in HTML attributes:</strong> Encoding both double (<code>&quot;</code>) and single (<code>&#39;</code>) quotes prevents attribute breakout attacks.</li>
+          <li><strong>Prefer UTF-8 over encoding every letter:</strong> Keep normal prose readable in UTF-8 and reserve Minimal encoding for literal code examples or untrusted text.</li>
+        </ul>
+
+        <h2>HTML Entity Mode Reference</h2>
+        <div class="data-table-wrap"><table class="data-table"><thead><tr><th>Mode</th><th>Input <code>&lt;A€&gt;</code></th><th>Best For</th></tr></thead><tbody>
+        <tr><td><strong>Minimal</strong></td><td><code>&amp;lt;A€&amp;gt;</code></td><td>Standard UTF-8 HTML templates &amp; code snippets</td></tr>
+        <tr><td><strong>Decimal / Hex</strong></td><td><code>&amp;#60;&amp;#65;&amp;#8364;&amp;#62;</code></td><td>XML/legacy parsers, email obfuscation</td></tr>
+        <tr><td><strong>Reserved + Non-ASCII</strong></td><td><code>&amp;lt;A&amp;#8364;&amp;gt;</code></td><td>ASCII-only systems needing readable English text</td></tr>
+        </tbody></table></div>
+
+        <!-- tooljiva-enriched-v3 -->
+        <h2>Technical Implementation &amp; Limitations</h2>
+        <p>Under the hood, this utility runs on Deterministic character-to-entity encoder/decoder mapping reserved HTML syntax characters (<code>&amp;</code>, <code>&lt;</code>, <code>&gt;</code>, <code>&quot;</code>, <code>&#39;</code>), named entities, and numeric/hex code points. Because execution happens 100% locally in your browser's JavaScript runtime, response times are instantaneous with zero network latency.</p>
+        <ul>
+          <li><strong>Key Technical Limitation:</strong> HTML entity encoding prevents markup injection inside element text and quoted attributes, but does not sanitize dangerous URL schemes (<code>javascript:</code>) or unquoted attribute contexts.</li>
+          <li><strong>Edge-Case Handling:</strong> Preserves valid emojis, Unicode symbols, and nested already-encoded entities when toggling between minimal and full non-ASCII encoding.</li>
+        </ul>
+
+        <h2>Practical Workflow &amp; Pro Tip</h2>
+        <p>Encode code snippets before pasting them inside HTML <code>&lt;pre&gt;&lt;code&gt;</code> blocks so browsers render tags literally instead of executing them. Use the <strong>Copy</strong>, <strong>Download</strong>, and <strong>Reset</strong> toolbar actions—or press <code>Expand</code> for a wider workspace—whenever you are working with multi-line inputs or larger files.</p>
+
+        <h2>Privacy and Security</h2>
+        <p>All processing for the HTML Entity Encoder &amp; Decoder runs strictly inside your web browser using native JavaScript and Web APIs. ToolJiva does not transmit, log, or store your input data on any external server.</p>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list" style="margin:var(--space-4) 0 var(--space-8);"><details class="faq-item"><summary>Why encode HTML characters?</summary><div class="faq-answer">To render literal code safely and prevent cross-site scripting (XSS) bugs.<details class="faq-item"><summary>How is the decoder safe from XSS if I paste malicious HTML entities?</summary><div class="faq-answer">Decoding runs through a pure-JavaScript regex and code-point lookup table into a <code>textContent</code> output element—no HTML is ever parsed or executed.</div></details><details class="faq-item"><summary>What does the decoder do with invalid Unicode surrogate code points?</summary><div class="faq-answer">Out-of-range or lone surrogate code points (<code>0xD800–0xDFFF</code>) map safely to the Unicode replacement character (<code>�</code>).</div></details><details class="faq-item"><summary>Can I swap input and output to verify a round-trip?</summary><div class="faq-answer">Yes. Click <strong>Swap</strong> in the toolbar to move output back into the input box.</div></details></div></details><details class="faq-item"><summary>Does decoding execute scripts?</summary><div class="faq-answer">No. Decoding inside a detached textarea never executes JavaScript.</div></details><details class="faq-item"><summary>Which five characters are essential to escape?</summary><div class="faq-answer"><code>&amp;</code>, <code>&lt;</code>, <code>&gt;</code>, <code>"</code>, and <code>'</code>.</div></details><details class="faq-item"><summary>Is my text sent anywhere?</summary><div class="faq-answer">No. Encoding and decoding happen strictly locally.</div></details><details class="faq-item"><summary>Is HTML encoding the same as URL encoding?</summary><div class="faq-answer">No. URL encoding uses <code>%20</code> syntax for web addresses; HTML encoding uses <code>&amp;lt;</code> syntax for markup.</div></details></div>
+
+        <h2>Related Tools</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:var(--space-6);"><a class="chip" href="/tools/url-encoder">URL Encoder &amp; Decoder</a><a class="chip" href="/tools/meta-tag-generator">Meta Tag Generator</a><a class="chip" href="/tools/xml-formatter">XML Formatter</a></div>
+
+        <h2>Further Reading</h2>
+        <ul><li><a href="/blog/how-to-format-json-online">How to Format JSON Online Safely</a></li></ul>
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-logo" href="/">
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+            <span>ToolJiva</span>
+          </a>
+          <p>Fast, free, privacy-first online tools for developers, writers, SEO specialists, and everyday tasks. Processing happens locally inside your browser.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="/category/developer-tools">Developer Tools</a></li>
+            <li><a href="/category/text-tools">Text Tools</a></li>
+            <li><a href="/category/image-tools">Image Tools</a></li>
+            <li><a href="/category/web-seo-tools">Web &amp; SEO Tools</a></li>
+            <li><a href="/category/security-tools">Security Tools</a></li>
+            <li><a href="/category/productivity-tools">Productivity Tools</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Popular Tools</h4>
+          <ul>
+            <li><a href="/tools/json-formatter">JSON Formatter</a></li>
+            <li><a href="/tools/jwt-decoder">JWT Decoder</a></li>
+            <li><a href="/tools/base64-encoder">Base64 Encoder</a></li>
+            <li><a href="/tools/regex-tester">Regex Tester</a></li>
+            <li><a href="/tools/password-generator">Password Generator</a></li>
+            <li><a href="/tools/meta-tag-generator">Meta Tag Generator</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="/tools/">All Tools Directory</a></li>
+            <li><a href="/blog/">Educational Blog</a></li>
+            <li><a href="/blog/how-to-format-json-online">Format JSON Guide</a></li>
+            <li><a href="/blog/json-formatter-vs-json-minifier">Formatter vs Minifier</a></li>
+            <li><a href="/blog/how-to-decode-jwt-tokens">JWT Decoding Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Trust &amp; Legal</h4>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+            <li><a href="/editorial-guidelines">Editorial Guidelines</a></li>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms &amp; Conditions</a></li>
+            <li><a href="/disclaimer">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-current-year>2026</span> ToolJiva. All rights reserved.</span>
+        <span>Built with pure HTML5, CSS3 &amp; Vanilla JavaScript · Client-side privacy by default.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/tools-data.js"></script>
+  <script src="/assets/js/theme.js"></script>
+  <script src="/assets/js/favorites.js"></script>
+  <script src="/assets/js/analytics.js"></script>
+  <script src="/assets/js/ads-config.js"></script>
+  <script src="/assets/js/search.js"></script>
+  <script src="/assets/js/app.js"></script>
+  <script src="/assets/js/tools/html-entity-encoder.js"></script>
+  <script src="/assets/js/tool-ui.js"></script>
+</body>
+</html>

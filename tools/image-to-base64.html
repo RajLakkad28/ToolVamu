@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image to Base64 Converter Online | ToolJiva</title>
+  <meta name="description" content="Convert local image files into Base64 Data URLs, HTML img tags, or CSS background-image snippets privately inside your browser.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tooljiva.com/tools/image-to-base64">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ToolJiva">
+  <meta property="og:title" content="Image to Base64 Converter Online | ToolJiva">
+  <meta property="og:description" content="Convert local image files into Base64 Data URLs, HTML img tags, or CSS background-image snippets privately inside your browser.">
+  <meta property="og:url" content="https://tooljiva.com/tools/image-to-base64">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Image to Base64 Converter Online | ToolJiva">
+  <meta name="twitter:description" content="Convert local image files into Base64 Data URLs, HTML img tags, or CSS background-image snippets privately inside your browser.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/themes.css">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <script>(function(){try{var t=localStorage.getItem('tooljiva-theme');if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)t='dark';document.documentElement.setAttribute('data-theme',t||'light');}catch(e){}})();</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Image to Base64 Converter", "url": "https://tooljiva.com/tools/image-to-base64", "applicationCategory": "UtilityApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Convert local image files into Base64 Data URLs, HTML img tags, or CSS background-image snippets privately inside your browser."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tooljiva.com/"}, {"@type": "ListItem", "position": 2, "name": "Image Tools", "item": "https://tooljiva.com/category/image-tools"}, {"@type": "ListItem", "position": 3, "name": "Image to Base64 Converter", "item": "https://tooljiva.com/tools/image-to-base64"}]}</script>
+
+  <meta property="og:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ToolJiva — 50 Free Client-Side Online Tools">
+  <meta name="twitter:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta name="author" content="ToolJiva">
+  <meta name="theme-color" content="#635BFF">
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the image uploaded to a server?", "acceptedAnswer": {"@type": "Answer", "text": "No. FileReader processes your image strictly inside your browser."}}, {"@type": "Question", "name": "Should I Base64-encode large hero images?", "acceptedAnswer": {"@type": "Answer", "text": "No. Large images load faster as normal compressed WebP/JPEG files served with browser caching."}}, {"@type": "Question", "name": "Which image formats are supported?", "acceptedAnswer": {"@type": "Answer", "text": "Any image format your browser supports, including PNG, JPEG, WebP, GIF, and SVG."}}, {"@type": "Question", "name": "What is the difference between Data URL and raw Base64?", "acceptedAnswer": {"@type": "Answer", "text": "A Data URL includes the data:image/...;base64, prefix so browsers can render it directly."}}, {"@type": "Question", "name": "Why is the output longer than the file size?", "acceptedAnswer": {"@type": "Answer", "text": "Base64 encoding uses 4 ASCII characters for every 3 binary bytes (~33% overhead)."}}, {"@type": "Question", "name": "How large does an image become when converted to Base64?", "acceptedAnswer": {"@type": "Answer", "text": "Base64 encoding increases file size by approximately 33% (4 ASCII characters per 3 binary bytes)."}}, {"@type": "Question", "name": "Can I generate an inline HTML favicon directly?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Choose HTML Favicon <link> from the format dropdown to copy a ready-to-paste <link rel='icon'> tag."}}, {"@type": "Question", "name": "Are my images uploaded to generate the Data URI?", "acceptedAnswer": {"@type": "Answer", "text": "No. FileReader.readAsDataURL() reads the file strictly inside browser memory."}}]}</script>
+  <link rel="stylesheet" href="/assets/css/tool-ui.css">
+  <link rel="stylesheet" href="/assets/css/tools/image-to-base64.css">
+</head>
+<body data-tj-kind="image" data-tool-slug="image-to-base64">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="/" aria-label="ToolJiva Home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+        <span>ToolJiva</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/tools/">All Tools</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">
+            Categories
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a class="dropdown-item" href="/category/developer-tools"><div><strong>Developer Tools</strong><span>Format, validate, encode, decode, and debug JSON, JWT, URLs, U…</span></div></a><a class="dropdown-item" href="/category/text-tools"><div><strong>Text Tools</strong><span>Count words and characters, convert letter casing, clean up wh…</span></div></a><a class="dropdown-item" href="/category/image-tools"><div><strong>Image Tools</strong><span>Compress, resize, crop, convert formats, encode to Base64, and…</span></div></a><a class="dropdown-item" href="/category/web-seo-tools"><div><strong>Web & SEO Tools</strong><span>Generate meta tags, robots.txt, sitemaps, Open Graph previews,…</span></div></a><a class="dropdown-item" href="/category/security-tools"><div><strong>Security & Privacy Tools</strong><span>Generate strong passwords, cryptographic hashes, random string…</span></div></a><a class="dropdown-item" href="/category/productivity-tools"><div><strong>Productivity Tools</strong><span>Convert Unix timestamps, calculate date differences, compare t…</span></div></a>
+          </div>
+        </div>
+        <a class="nav-link" href="/category/developer-tools">Developer</a>
+        <a class="nav-link" href="/category/text-tools">Text</a>
+        <a class="nav-link" href="/category/web-seo-tools">SEO</a>
+        <a class="nav-link" href="/category/security-tools">Security</a>
+        <a class="nav-link" href="/blog/">Blog</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Search tools">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+          <span class="search-label">Search</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme"></button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <nav class="mobile-nav-list">
+      <a class="mobile-nav-link" href="/">Home</a>
+      <a class="mobile-nav-link" href="/tools/">All Tools (50)</a>
+      <a class="mobile-nav-link" href="/blog/">Educational Blog</a>
+      <div class="mobile-nav-section-label">Categories</div>
+      <a class="mobile-nav-link" href="/category/developer-tools">Developer Tools</a><a class="mobile-nav-link" href="/category/text-tools">Text Tools</a><a class="mobile-nav-link" href="/category/image-tools">Image Tools</a><a class="mobile-nav-link" href="/category/web-seo-tools">Web & SEO Tools</a><a class="mobile-nav-link" href="/category/security-tools">Security & Privacy Tools</a><a class="mobile-nav-link" href="/category/productivity-tools">Productivity Tools</a>
+      <div class="mobile-nav-section-label">Company</div>
+      <a class="mobile-nav-link" href="/about">About Us</a>
+      <a class="mobile-nav-link" href="/contact">Contact</a>
+      <a class="mobile-nav-link" href="/privacy-policy">Privacy Policy</a>
+    </nav>
+  </div>
+  <div class="search-modal-backdrop" id="search-modal-backdrop" role="dialog" aria-modal="true" aria-label="Search ToolJiva">
+    <div class="search-modal">
+      <div class="search-modal-input-wrap">
+        <svg class="hero-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input class="search-modal-input" id="search-modal-input" type="search" placeholder="Search 50 tools (JSON, Base64, JWT, Regex, Password…)" autocomplete="off">
+        <span class="hero-search-kbd">Esc</span>
+      </div>
+      <div class="search-modal-list" id="search-modal-list"></div>
+    </div>
+  </div>
+  <main id="main-content">
+
+    <section class="tool-page-header">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/category/image-tools">Image Tools</a><span aria-hidden="true">/</span><span aria-current="page">Image to Base64 Converter</span></nav>
+        <h1>Image to Base64 Converter</h1>
+        <p class="tool-page-intro">Convert small icons, logos, or photos into Base64 Data URLs, ready-to-paste HTML <code>&lt;img&gt;</code> tags, or CSS snippets locally.</p>
+        <div class="tool-meta-bar">
+          <span class="badge badge-live">Live &amp; Tested</span>
+          <span class="badge badge-category">Image Tools</span>
+          <span>100% Client-Side · Zero Uploads · Free</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="tool-workspace">
+        
+        <div class="tool-toolbar">
+          <div class="tool-toolbar-group">
+            <input type="file" id="i2b-file" accept="image/*" style="font-size:0.84rem;max-width:220px;">
+            <select class="tool-select" id="i2b-format" aria-label="Output format" style="width:auto;padding:5px 10px;font-size:0.84rem;">
+              <option value="dataurl">Data URL (data:image/...)</option>
+              <option value="raw">Raw Base64 only</option>
+              <option value="img">HTML &lt;img&gt; Tag</option>
+              <option value="css">CSS background-image</option>
+              <option value="favicon">HTML &lt;link rel=&quot;icon&quot;&gt;</option>
+              <option value="markdown">Markdown Image</option>
+            </select>
+          </div>
+          <div class="tool-toolbar-group">
+            <button class="btn btn-secondary btn-sm" id="btn-sample" type="button">Try Sample</button>
+            <button class="btn btn-primary btn-sm" id="btn-copy" type="button">Copy Output</button>
+            <button class="btn btn-secondary btn-sm" id="btn-download" type="button">Download</button>
+            <button class="btn btn-danger-ghost btn-sm" id="btn-clear" type="button">Clear</button>
+          </div>
+        </div>
+        <div class="tool-body">
+          <div class="upload-dropzone" data-drop-trigger="i2b-file" role="button" tabindex="0" aria-label="Drop an image here or click to encode">
+            <span class="upload-dropzone-title">Drop an image here or click to encode to Base64</span>
+            <span class="upload-dropzone-hint">Outputs Data URL, raw Base64, HTML &lt;img&gt;, CSS, or Favicon link</span>
+          </div>
+          <div style="margin-bottom:var(--space-4);display:flex;align-items:center;gap:var(--space-4);">
+            <img id="i2b-preview" alt="Selected image preview" style="display:none;max-height:96px;border-radius:6px;border:1px solid var(--color-border);">
+            <div class="tool-stats-grid" id="i2b-stats" style="flex:1;grid-template-columns:repeat(3,minmax(0,1fr));margin:0;"></div>
+          </div>
+          <pre class="tool-output-box" id="i2b-output" style="min-height:200px;" aria-live="polite"></pre>
+          <div class="tool-status" id="tool-status" role="status"></div>
+        </div>
+      </div>
+
+      <div class="ad-slot" data-ad-slot="afterTool" aria-label="Advertisement placeholder">
+  <span class="ad-slot-label">Advertisement Placeholder</span>
+  <span>AdSense placeholder — disabled until publisher approval. Never placed inside tool inputs.</span>
+</div>
+
+      <article class="prose" style="padding:var(--space-6) 0 var(--space-16);">
+        <div class="quick-answer-box">
+          <strong>Quick Answer</strong>
+          <p>An Image to Base64 Converter encodes a local image file as an ASCII Data URL string so you can embed small graphics directly inside HTML, CSS, or JSON without a separate HTTP request.</p>
+        </div>
+
+        <h2>What Is the Image to Base64 Converter?</h2>
+        <p>Embedding tiny icons or SVGs as Data URLs eliminates extra network round trips in single-file HTML emails or portable templates.</p>
+
+        <h2>How to Use This Tool</h2>
+        <ol><li>Select an image file from your device.</li><li>Choose Data URL, Raw Base64, HTML <code>&lt;img&gt;</code>, or CSS snippet.</li><li>Copy the output or download it as a text file.</li></ol>
+
+        <h2>How Does It Work?</h2>
+        <p>The browser's <code>FileReader.readAsDataURL()</code> reads the file bytes locally and generates a Base64-encoded Data URI with the matching MIME type.</p>
+
+        <h2>Practical Example</h2>
+        <p><strong>Input:</strong></p>
+        <pre><code>tiny-icon.png (1 KB)</code></pre>
+        <p><strong>Output:</strong></p>
+        <pre><code>data:image/png;base64,iVBORw0KGgoAAAANSUhEUg…</code></pre>
+
+        <h2>Common Problems and Solutions</h2>
+        <ul><li><strong>Embedding huge photos as Base64:</strong> Base64 increases size by ~33% and blocks browser image caching. Use it only for small assets under a few kilobytes.</li></ul>
+
+        <h2>Practical Use Cases</h2>
+        <ul><li>Inlining small logos in single-file HTML reports.</li><li>Embedding tiny icons inside CSS stylesheets.</li><li>Including test image fixtures inside JSON payloads.</li></ul>
+
+        <!-- tooljiva-enriched-v2 -->
+<h2>Features and Capabilities</h2>
+        <ul>
+          <li><strong>4 Ready-to-Paste Output Formats:</strong> Generate a complete <code>data:image/...;base64,...</code> Data URI, raw Base64 payload, ready-made HTML <code>&lt;img&gt;</code> tag, CSS <code>background-image</code> rule, or <code>&lt;link rel="icon"&gt;</code> Favicon snippet.</li>
+          <li><strong>Instant Inline SVG Sample:</strong> Click <strong>Try Sample</strong> to test Base64 encoding immediately without picking a local file.</li>
+        </ul>
+
+        <h2>Additional Practical Examples</h2>
+        <p><strong>Example 2 — Embedding a Small SVG Icon in CSS:</strong></p>
+        <pre><code>.badge-icon {
+  background-image: url('data:image/svg+xml;base64,PHN2ZyB4...');
+}</code></pre>
+
+        <h2>Tips and Best Practices</h2>
+        <ul>
+          <li><strong>Reserve Base64 Data URIs for tiny assets (&lt; 4–8 KB):</strong> Base64 adds ~33% byte overhead and prevents browsers from caching the image separately from your HTML/CSS file.</li>
+          <li><strong>Compress images before encoding:</strong> Running small icons through our <a href="/tools/image-compressor">Image Compressor</a> first reduces Base64 string length noticeably.</li>
+        </ul>
+
+        <h2>When to Use Base64 vs. External Image Files</h2>
+        <div class="data-table-wrap"><table class="data-table"><thead><tr><th>Asset Size</th><th>Recommended Delivery</th><th>Reason</th></tr></thead><tbody>
+        <tr><td><strong>&lt; 4 KB (favicons, tiny icons)</strong></td><td>Base64 Data URI / inline SVG</td><td>Eliminates extra HTTP round trip</td></tr>
+        <tr><td><strong>&gt; 10 KB (photos, banners)</strong></td><td>External <code>.webp</code> / <code>.avif</code> file</td><td>Avoids 33% Base64 bloat &amp; enables HTTP caching</td></tr>
+        </tbody></table></div>
+
+        <!-- tooljiva-enriched-v3 -->
+        <h2>Technical Implementation &amp; Limitations</h2>
+        <p>Under the hood, this utility runs on <code>FileReader.readAsDataURL()</code> encoder producing ready-to-paste Data URIs, HTML <code>&lt;img&gt;</code> tags, CSS <code>background-image</code> snippets, and raw Base64 strings. Because execution happens 100% locally in your browser's JavaScript runtime, response times are instantaneous with zero network latency.</p>
+        <ul>
+          <li><strong>Key Technical Limitation:</strong> Base64 Data URIs inflate file weight by ~33% and cannot be cached separately by the browser—avoid embedding large photos over a few kilobytes.</li>
+          <li><strong>Edge-Case Handling:</strong> Works with PNG, JPEG, WebP, SVG, and ICO files and warns clearly on oversized images.</li>
+        </ul>
+
+        <h2>Practical Workflow &amp; Pro Tip</h2>
+        <p>Use Data URIs for tiny UI icons, single-file HTML emails, or offline CSS fallbacks. Use the <strong>Copy</strong>, <strong>Download</strong>, and <strong>Reset</strong> toolbar actions—or press <code>Expand</code> for a wider workspace—whenever you are working with multi-line inputs or larger files.</p>
+
+        <h2>Privacy and Security</h2>
+        <p>All processing for the Image to Base64 Converter runs strictly inside your web browser using native JavaScript and Web APIs. ToolJiva does not transmit, log, or store your input data on any external server.</p>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list" style="margin:var(--space-4) 0 var(--space-8);"><details class="faq-item"><summary>Is the image uploaded to a server?</summary><div class="faq-answer">No. FileReader processes your image strictly inside your browser.<details class="faq-item"><summary>How large does an image become when converted to Base64?</summary><div class="faq-answer">Base64 encoding increases file size by approximately 33% (4 ASCII characters per 3 binary bytes).</div></details><details class="faq-item"><summary>Can I generate an inline HTML favicon directly?</summary><div class="faq-answer">Yes. Choose <strong>HTML Favicon &lt;link&gt;</strong> from the format dropdown to copy a ready-to-paste <code>&lt;link rel='icon'&gt;</code> tag.</div></details><details class="faq-item"><summary>Are my images uploaded to generate the Data URI?</summary><div class="faq-answer">No. <code>FileReader.readAsDataURL()</code> reads the file strictly inside browser memory.</div></details></div></details><details class="faq-item"><summary>Should I Base64-encode large hero images?</summary><div class="faq-answer">No. Large images load faster as normal compressed WebP/JPEG files served with browser caching.</div></details><details class="faq-item"><summary>Which image formats are supported?</summary><div class="faq-answer">Any image format your browser supports, including PNG, JPEG, WebP, GIF, and SVG.</div></details><details class="faq-item"><summary>What is the difference between Data URL and raw Base64?</summary><div class="faq-answer">A Data URL includes the <code>data:image/...;base64,</code> prefix so browsers can render it directly.</div></details><details class="faq-item"><summary>Why is the output longer than the file size?</summary><div class="faq-answer">Base64 encoding uses 4 ASCII characters for every 3 binary bytes (~33% overhead).</div></details></div>
+
+        <h2>Related Tools</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:var(--space-6);"><a class="chip" href="/tools/image-compressor">Image Compressor</a><a class="chip" href="/tools/base64-encoder">Base64 Encoder &amp; Decoder</a><a class="chip" href="/tools/url-encoder">URL Encoder &amp; Decoder</a></div>
+
+        <h2>Further Reading</h2>
+        <ul><li><a href="/blog/how-to-format-json-online">How to Format JSON Online Safely</a></li></ul>
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-logo" href="/">
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+            <span>ToolJiva</span>
+          </a>
+          <p>Fast, free, privacy-first online tools for developers, writers, SEO specialists, and everyday tasks. Processing happens locally inside your browser.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="/category/developer-tools">Developer Tools</a></li>
+            <li><a href="/category/text-tools">Text Tools</a></li>
+            <li><a href="/category/image-tools">Image Tools</a></li>
+            <li><a href="/category/web-seo-tools">Web &amp; SEO Tools</a></li>
+            <li><a href="/category/security-tools">Security Tools</a></li>
+            <li><a href="/category/productivity-tools">Productivity Tools</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Popular Tools</h4>
+          <ul>
+            <li><a href="/tools/json-formatter">JSON Formatter</a></li>
+            <li><a href="/tools/jwt-decoder">JWT Decoder</a></li>
+            <li><a href="/tools/base64-encoder">Base64 Encoder</a></li>
+            <li><a href="/tools/regex-tester">Regex Tester</a></li>
+            <li><a href="/tools/password-generator">Password Generator</a></li>
+            <li><a href="/tools/meta-tag-generator">Meta Tag Generator</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="/tools/">All Tools Directory</a></li>
+            <li><a href="/blog/">Educational Blog</a></li>
+            <li><a href="/blog/how-to-format-json-online">Format JSON Guide</a></li>
+            <li><a href="/blog/json-formatter-vs-json-minifier">Formatter vs Minifier</a></li>
+            <li><a href="/blog/how-to-decode-jwt-tokens">JWT Decoding Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Trust &amp; Legal</h4>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+            <li><a href="/editorial-guidelines">Editorial Guidelines</a></li>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms &amp; Conditions</a></li>
+            <li><a href="/disclaimer">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-current-year>2026</span> ToolJiva. All rights reserved.</span>
+        <span>Built with pure HTML5, CSS3 &amp; Vanilla JavaScript · Client-side privacy by default.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/tools-data.js"></script>
+  <script src="/assets/js/theme.js"></script>
+  <script src="/assets/js/favorites.js"></script>
+  <script src="/assets/js/analytics.js"></script>
+  <script src="/assets/js/ads-config.js"></script>
+  <script src="/assets/js/search.js"></script>
+  <script src="/assets/js/app.js"></script>
+  <script src="/assets/js/tools/image-to-base64.js"></script>
+  <script src="/assets/js/tool-ui.js"></script>
+</body>
+</html>

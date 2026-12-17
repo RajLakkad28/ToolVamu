@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hash Generator Online | ToolJiva</title>
+  <meta name="description" content="Generate SHA-256, SHA-384, SHA-512, and SHA-1 cryptographic hashes locally using the browser&#x27;s Web Crypto API.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tooljiva.com/tools/hash-generator">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ToolJiva">
+  <meta property="og:title" content="Hash Generator Online | ToolJiva">
+  <meta property="og:description" content="Generate SHA-256, SHA-384, SHA-512, and SHA-1 cryptographic hashes locally using the browser&#x27;s Web Crypto API.">
+  <meta property="og:url" content="https://tooljiva.com/tools/hash-generator">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hash Generator Online | ToolJiva">
+  <meta name="twitter:description" content="Generate SHA-256, SHA-384, SHA-512, and SHA-1 cryptographic hashes locally using the browser&#x27;s Web Crypto API.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/themes.css">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <script>(function(){try{var t=localStorage.getItem('tooljiva-theme');if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)t='dark';document.documentElement.setAttribute('data-theme',t||'light');}catch(e){}})();</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Hash Generator (SHA-256, SHA-384, SHA-512)", "url": "https://tooljiva.com/tools/hash-generator", "applicationCategory": "UtilityApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Generate SHA-256, SHA-384, SHA-512, and SHA-1 cryptographic hashes locally using the browser's Web Crypto API."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tooljiva.com/"}, {"@type": "ListItem", "position": 2, "name": "Security & Privacy Tools", "item": "https://tooljiva.com/category/security-tools"}, {"@type": "ListItem", "position": 3, "name": "Hash Generator (SHA-256, SHA-384, SHA-512)", "item": "https://tooljiva.com/tools/hash-generator"}]}</script>
+
+  <meta property="og:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ToolJiva — 50 Free Client-Side Online Tools">
+  <meta name="twitter:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta name="author" content="ToolJiva">
+  <meta name="theme-color" content="#635BFF">
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I decrypt a SHA-256 hash?", "acceptedAnswer": {"@type": "Answer", "text": "No. SHA-256 is a one-way cryptographic hash function, not encryption."}}, {"@type": "Question", "name": "Should I use SHA-256 directly to store user passwords?", "acceptedAnswer": {"@type": "Answer", "text": "No. For password storage, use dedicated slow password-hashing algorithms like Argon2id, bcrypt, or scrypt on your backend."}}, {"@type": "Question", "name": "Why is SHA-1 labeled legacy?", "acceptedAnswer": {"@type": "Answer", "text": "Practical collision attacks against SHA-1 exist, so it should not be used for new security systems."}}, {"@type": "Question", "name": "Does Web Crypto require HTTPS?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — browsers enable crypto.subtle on HTTPS origins and localhost ."}}, {"@type": "Question", "name": "Is my input sent to a server?", "acceptedAnswer": {"@type": "Answer", "text": "No. Hashing executes entirely inside your browser."}}, {"@type": "Question", "name": "Can I hash a binary file like a ZIP or ISO without uploading it?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Pick a local file (up to 100 MB) in the toolbar—your browser reads the raw bytes via FileReader.readAsArrayBuffer() and hashes them locally."}}, {"@type": "Question", "name": "How do I compute an HMAC-SHA256 signature?", "acceptedAnswer": {"@type": "Answer", "text": "Type or paste your signing secret into the HMAC Secret Key field above the Verify box; all SHA digests automatically switch to keyed HMAC mode."}}, {"@type": "Question", "name": "Why is MD5 marked as legacy checksum?", "acceptedAnswer": {"@type": "Answer", "text": "MD5 has practical collision vulnerabilities and should not be used for digital signatures or password hashing, though it remains useful for verifying legacy archive checksums."}}]}</script>
+  <link rel="stylesheet" href="/assets/css/tool-ui.css">
+  <link rel="stylesheet" href="/assets/css/tools/hash-generator.css">
+</head>
+<body data-tj-kind="security" data-tool-slug="hash-generator">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="/" aria-label="ToolJiva Home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+        <span>ToolJiva</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/tools/">All Tools</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">
+            Categories
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a class="dropdown-item" href="/category/developer-tools"><div><strong>Developer Tools</strong><span>Format, validate, encode, decode, and debug JSON, JWT, URLs, U…</span></div></a><a class="dropdown-item" href="/category/text-tools"><div><strong>Text Tools</strong><span>Count words and characters, convert letter casing, clean up wh…</span></div></a><a class="dropdown-item" href="/category/image-tools"><div><strong>Image Tools</strong><span>Compress, resize, crop, convert formats, encode to Base64, and…</span></div></a><a class="dropdown-item" href="/category/web-seo-tools"><div><strong>Web & SEO Tools</strong><span>Generate meta tags, robots.txt, sitemaps, Open Graph previews,…</span></div></a><a class="dropdown-item" href="/category/security-tools"><div><strong>Security & Privacy Tools</strong><span>Generate strong passwords, cryptographic hashes, random string…</span></div></a><a class="dropdown-item" href="/category/productivity-tools"><div><strong>Productivity Tools</strong><span>Convert Unix timestamps, calculate date differences, compare t…</span></div></a>
+          </div>
+        </div>
+        <a class="nav-link" href="/category/developer-tools">Developer</a>
+        <a class="nav-link" href="/category/text-tools">Text</a>
+        <a class="nav-link" href="/category/web-seo-tools">SEO</a>
+        <a class="nav-link" href="/category/security-tools" aria-current="page">Security</a>
+        <a class="nav-link" href="/blog/">Blog</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Search tools">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+          <span class="search-label">Search</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme"></button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <nav class="mobile-nav-list">
+      <a class="mobile-nav-link" href="/">Home</a>
+      <a class="mobile-nav-link" href="/tools/">All Tools (50)</a>
+      <a class="mobile-nav-link" href="/blog/">Educational Blog</a>
+      <div class="mobile-nav-section-label">Categories</div>
+      <a class="mobile-nav-link" href="/category/developer-tools">Developer Tools</a><a class="mobile-nav-link" href="/category/text-tools">Text Tools</a><a class="mobile-nav-link" href="/category/image-tools">Image Tools</a><a class="mobile-nav-link" href="/category/web-seo-tools">Web & SEO Tools</a><a class="mobile-nav-link" href="/category/security-tools">Security & Privacy Tools</a><a class="mobile-nav-link" href="/category/productivity-tools">Productivity Tools</a>
+      <div class="mobile-nav-section-label">Company</div>
+      <a class="mobile-nav-link" href="/about">About Us</a>
+      <a class="mobile-nav-link" href="/contact">Contact</a>
+      <a class="mobile-nav-link" href="/privacy-policy">Privacy Policy</a>
+    </nav>
+  </div>
+  <div class="search-modal-backdrop" id="search-modal-backdrop" role="dialog" aria-modal="true" aria-label="Search ToolJiva">
+    <div class="search-modal">
+      <div class="search-modal-input-wrap">
+        <svg class="hero-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input class="search-modal-input" id="search-modal-input" type="search" placeholder="Search 50 tools (JSON, Base64, JWT, Regex, Password…)" autocomplete="off">
+        <span class="hero-search-kbd">Esc</span>
+      </div>
+      <div class="search-modal-list" id="search-modal-list"></div>
+    </div>
+  </div>
+  <main id="main-content">
+
+    <section class="tool-page-header">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/category/security-tools">Security &amp; Privacy Tools</a><span aria-hidden="true">/</span><span aria-current="page">Hash Generator (SHA-256, SHA-384, SHA-512)</span></nav>
+        <h1>Hash Generator (SHA-256, SHA-384, SHA-512)</h1>
+        <p class="tool-page-intro">Compute SHA-256, SHA-384, SHA-512, and SHA-1 hexadecimal digests locally using the native Web Crypto API with zero server uploads.</p>
+        <div class="tool-meta-bar">
+          <span class="badge badge-live">Live &amp; Tested</span>
+          <span class="badge badge-category">Security & Privacy Tools</span>
+          <span>100% Client-Side · Zero Uploads · Free</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="tool-workspace">
+        
+        <div class="tool-toolbar">
+          <div class="tool-toolbar-group">
+            <select class="tool-select" id="hash-algo" aria-label="Hash algorithm" style="width:auto;padding:5px 10px;font-size:0.84rem;">
+              <option value="SHA-256">SHA-256</option>
+              <option value="SHA-384">SHA-384</option>
+              <option value="SHA-512">SHA-512</option>
+              <option value="MD5">MD5 (legacy checksum)</option>
+              <option value="SHA-1">SHA-1 (legacy only)</option>
+            </select>
+            <button class="btn btn-primary btn-sm" id="btn-hash" type="button">Compute Hash</button>
+            <label class="checkbox-label" style="font-size:0.84rem;"><input type="checkbox" id="hash-upper"> Uppercase</label>
+          </div>
+          <div class="tool-toolbar-group">
+            <input type="file" id="hash-file" aria-label="Hash a local file" style="max-width:190px;">
+            <button class="btn btn-secondary btn-sm" id="btn-sample" type="button">Load Sample</button>
+            <button class="btn btn-secondary btn-sm" id="btn-copy" type="button">Copy Selected</button>
+            <button class="btn btn-danger-ghost btn-sm" id="btn-clear" type="button">Clear</button>
+          </div>
+        </div>
+        <div class="tool-body">
+          <div class="upload-dropzone" data-drop-trigger="hash-file" role="button" tabindex="0" aria-label="Drop any local file to hash or click to browse">
+            <span class="upload-dropzone-title">Drop any local file to compute SHA-256 / SHA-512 / MD5 checksums</span>
+            <span class="upload-dropzone-hint">Files are hashed locally via Web Crypto ArrayBuffer — zero uploads</span>
+          </div>
+          <div class="tool-pane" style="margin-bottom:var(--space-4);">
+            <label class="tool-label" for="hash-input"><span>Input Text</span></label>
+            <textarea class="tool-textarea mono" id="hash-input" style="min-height:130px;" placeholder="Enter text to hash…" spellcheck="false"></textarea>
+          </div>
+          <div class="tool-pane" style="margin-bottom:var(--space-4);">
+            <div class="tool-label"><span>Selected Algorithm Digest</span></div>
+            <pre class="tool-output-box" id="hash-output" style="min-height:64px;" aria-live="polite"></pre>
+          </div>
+          <div class="tool-pane" style="margin-bottom:var(--space-4);">
+            <label class="tool-label" for="hash-hmac-key"><span>HMAC Secret Key (optional — computes keyed HMAC-SHA256 / 384 / 512)</span></label>
+            <input class="tool-input mono" id="hash-hmac-key" type="text" placeholder="Leave blank for standard digest, or enter HMAC signing key…">
+          </div>
+          <div class="tool-pane" style="margin-bottom:var(--space-4);">
+            <label class="tool-label" for="hash-compare"><span>Verify Checksum (optional — paste expected hash to compare)</span></label>
+            <input class="tool-input mono" id="hash-compare" type="text" placeholder="Paste expected SHA-256 / 384 / 512 / MD5 / SHA-1 digest…">
+          </div>
+          <div class="tool-stats-grid" id="hash-all" style="grid-template-columns:1fr;"></div>
+          <div class="tool-status" id="tool-status" role="status"></div>
+        </div>
+      </div>
+
+      <div class="ad-slot" data-ad-slot="afterTool" aria-label="Advertisement placeholder">
+  <span class="ad-slot-label">Advertisement Placeholder</span>
+  <span>AdSense placeholder — disabled until publisher approval. Never placed inside tool inputs.</span>
+</div>
+
+      <article class="prose" style="padding:var(--space-6) 0 var(--space-16);">
+        <div class="quick-answer-box">
+          <strong>Quick Answer</strong>
+          <p>A cryptographic hash function converts any input text into a fixed-length hexadecimal fingerprint (digest). It is one-way — you cannot reverse a SHA-256 hash back into the original text.</p>
+        </div>
+
+        <h2>What Is the Hash Generator (SHA-256, SHA-384, SHA-512)?</h2>
+        <p>Cryptographic hashes produce unique fixed-length digests used to verify integrity, compare strings without storing raw values, and generate deterministic checksums. All four digests update instantly as you type.</p>
+
+        <h2>How to Use This Tool</h2>
+        <ol><li>Select your primary algorithm (SHA-256 is recommended for most modern uses).</li><li>Type or paste your input text.</li><li>Copy the selected digest or inspect all four algorithms side by side below.</li></ol>
+
+        <h2>How Does It Work?</h2>
+        <p>Input text is UTF-8 encoded via <code>TextEncoder</code> and hashed through the browser's hardware-accelerated <code>crypto.subtle.digest()</code> API.</p>
+
+        <h2>Practical Example</h2>
+        <p><strong>Input:</strong></p>
+        <pre><code>hello</code></pre>
+        <p><strong>Output:</strong></p>
+        <pre><code>SHA-256: 2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824</code></pre>
+
+        <h2>Common Problems and Solutions</h2>
+        <ul><li><strong>Using SHA-1 for security:</strong> SHA-1 is vulnerable to collision attacks and is included strictly for legacy checksum compatibility. Prefer SHA-256 or SHA-512.</li></ul>
+
+        <h2>Practical Use Cases</h2>
+        <ul><li>Generating quick text checksums.</li><li>Verifying webhook or API digest examples.</li><li>Comparing exact text equality across systems.</li></ul>
+
+        <!-- tooljiva-enriched-v2 -->
+<h2>Features and Capabilities</h2>
+        <ul>
+          <li><strong>5 Algorithms + Local Binary File Checksums:</strong> Computes <code>SHA-256</code>, <code>SHA-384</code>, <code>SHA-512</code>, <code>SHA-1</code> (via hardware-accelerated Web Crypto) and <code>MD5</code> (pure-JS RFC 1321) for both text and uploaded binary files (up to 100 MB).</li>
+          <li><strong>Optional Keyed HMAC Signing:</strong> Enter an <strong>HMAC Secret Key</strong> to compute keyed <code>HMAC-SHA256</code>, <code>HMAC-SHA384</code>, <code>HMAC-SHA512</code>, or <code>HMAC-SHA1</code> signatures locally.</li>
+          <li><strong>Checksum Verifier &amp; Click-to-Copy Cards:</strong> Paste an expected digest into <strong>Verify Checksum</strong> for instant case-insensitive MATCH/MISMATCH confirmation, or click any digest card to copy.</li>
+        </ul>
+
+        <h2>Additional Practical Examples</h2>
+        <p><strong>Example 2 — Verifying a Webhook HMAC-SHA256 Signature:</strong></p>
+        <pre><code>Input Text:      {"event":"invoice.paid"}
+HMAC Secret Key: whsec_test_secret
+SHA-256 Output:  Computes exact hex HMAC-SHA256 digest without uploading your secret</code></pre>
+
+        <h2>Tips and Best Practices</h2>
+        <ul>
+          <li><strong>Use SHA-256 or SHA-512 for integrity checks:</strong> Avoid MD5 and SHA-1 for security-critical signatures due to known collision attacks; use them only when verifying legacy file checksums.</li>
+          <li><strong>Never use raw SHA-256 alone for storing user passwords:</strong> Password storage requires salted slow key-derivation functions such as Argon2id or bcrypt, not fast single-pass hashes.</li>
+        </ul>
+
+        <h2>Hash Algorithm Comparison</h2>
+        <div class="data-table-wrap"><table class="data-table"><thead><tr><th>Algorithm</th><th>Digest Length</th><th>HMAC Support</th><th>Status</th></tr></thead><tbody>
+        <tr><td><strong>SHA-256 / SHA-512</strong></td><td>64 / 128 hex chars</td><td>Yes</td><td>Recommended standard</td></tr>
+        <tr><td><strong>SHA-384</strong></td><td>96 hex chars</td><td>Yes</td><td>Recommended (truncated SHA-512)</td></tr>
+        <tr><td><strong>MD5 / SHA-1</strong></td><td>32 / 40 hex chars</td><td>SHA-1 only</td><td>Legacy file checksums only</td></tr>
+        </tbody></table></div>
+
+        <!-- tooljiva-enriched-v3 -->
+        <h2>Technical Implementation &amp; Limitations</h2>
+        <p>Under the hood, this utility runs on Browser-native Web Crypto API (<code>crypto.subtle.digest</code>) computing SHA-256, SHA-384, and SHA-512 digests over UTF-8 bytes. Because execution happens 100% locally in your browser's JavaScript runtime, response times are instantaneous with zero network latency.</p>
+        <ul>
+          <li><strong>Key Technical Limitation:</strong> SHA-2 family hashes are fast one-way integrity digests, not password-hashing KDFs—never store user passwords with raw SHA-256 without per-user salt and slow KDF stretching (Argon2id/bcrypt).</li>
+          <li><strong>Edge-Case Handling:</strong> Processes empty strings, multi-byte Unicode text, and large multi-line inputs deterministically with uppercase/lowercase hex toggles.</li>
+        </ul>
+
+        <h2>Practical Workflow &amp; Pro Tip</h2>
+        <p>Verify downloaded software checksums or compare API payload digests locally without exposing confidential text to third-party hash lookup sites. Use the <strong>Copy</strong>, <strong>Download</strong>, and <strong>Reset</strong> toolbar actions—or press <code>Expand</code> for a wider workspace—whenever you are working with multi-line inputs or larger files.</p>
+
+        <h2>Privacy and Security</h2>
+        <p>All processing for the Hash Generator (SHA-256, SHA-384, SHA-512) runs strictly inside your web browser using native JavaScript and Web APIs. ToolJiva does not transmit, log, or store your input data on any external server.</p>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list" style="margin:var(--space-4) 0 var(--space-8);"><details class="faq-item"><summary>Can I decrypt a SHA-256 hash?</summary><div class="faq-answer">No. SHA-256 is a one-way cryptographic hash function, not encryption.<details class="faq-item"><summary>Can I hash a binary file like a ZIP or ISO without uploading it?</summary><div class="faq-answer">Yes. Pick a local file (up to 100 MB) in the toolbar—your browser reads the raw bytes via <code>FileReader.readAsArrayBuffer()</code> and hashes them locally.</div></details><details class="faq-item"><summary>How do I compute an HMAC-SHA256 signature?</summary><div class="faq-answer">Type or paste your signing secret into the <strong>HMAC Secret Key</strong> field above the Verify box; all SHA digests automatically switch to keyed HMAC mode.</div></details><details class="faq-item"><summary>Why is MD5 marked as legacy checksum?</summary><div class="faq-answer">MD5 has practical collision vulnerabilities and should not be used for digital signatures or password hashing, though it remains useful for verifying legacy archive checksums.</div></details></div></details><details class="faq-item"><summary>Should I use SHA-256 directly to store user passwords?</summary><div class="faq-answer">No. For password storage, use dedicated slow password-hashing algorithms like Argon2id, bcrypt, or scrypt on your backend.</div></details><details class="faq-item"><summary>Why is SHA-1 labeled legacy?</summary><div class="faq-answer">Practical collision attacks against SHA-1 exist, so it should not be used for new security systems.</div></details><details class="faq-item"><summary>Does Web Crypto require HTTPS?</summary><div class="faq-answer">Yes — browsers enable <code>crypto.subtle</code> on HTTPS origins and <code>localhost</code>.</div></details><details class="faq-item"><summary>Is my input sent to a server?</summary><div class="faq-answer">No. Hashing executes entirely inside your browser.</div></details></div>
+
+        <h2>Related Tools</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:var(--space-6);"><a class="chip" href="/tools/password-generator">Password Generator</a><a class="chip" href="/tools/uuid-generator">UUID Generator</a><a class="chip" href="/tools/base64-encoder">Base64 Encoder &amp; Decoder</a></div>
+
+        <h2>Further Reading</h2>
+        <ul><li><a href="/blog/how-to-decode-jwt-tokens">How to Decode JWT Tokens Safely</a></li></ul>
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-logo" href="/">
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+            <span>ToolJiva</span>
+          </a>
+          <p>Fast, free, privacy-first online tools for developers, writers, SEO specialists, and everyday tasks. Processing happens locally inside your browser.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="/category/developer-tools">Developer Tools</a></li>
+            <li><a href="/category/text-tools">Text Tools</a></li>
+            <li><a href="/category/image-tools">Image Tools</a></li>
+            <li><a href="/category/web-seo-tools">Web &amp; SEO Tools</a></li>
+            <li><a href="/category/security-tools">Security Tools</a></li>
+            <li><a href="/category/productivity-tools">Productivity Tools</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Popular Tools</h4>
+          <ul>
+            <li><a href="/tools/json-formatter">JSON Formatter</a></li>
+            <li><a href="/tools/jwt-decoder">JWT Decoder</a></li>
+            <li><a href="/tools/base64-encoder">Base64 Encoder</a></li>
+            <li><a href="/tools/regex-tester">Regex Tester</a></li>
+            <li><a href="/tools/password-generator">Password Generator</a></li>
+            <li><a href="/tools/meta-tag-generator">Meta Tag Generator</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="/tools/">All Tools Directory</a></li>
+            <li><a href="/blog/">Educational Blog</a></li>
+            <li><a href="/blog/how-to-format-json-online">Format JSON Guide</a></li>
+            <li><a href="/blog/json-formatter-vs-json-minifier">Formatter vs Minifier</a></li>
+            <li><a href="/blog/how-to-decode-jwt-tokens">JWT Decoding Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Trust &amp; Legal</h4>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+            <li><a href="/editorial-guidelines">Editorial Guidelines</a></li>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms &amp; Conditions</a></li>
+            <li><a href="/disclaimer">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-current-year>2026</span> ToolJiva. All rights reserved.</span>
+        <span>Built with pure HTML5, CSS3 &amp; Vanilla JavaScript · Client-side privacy by default.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/tools-data.js"></script>
+  <script src="/assets/js/theme.js"></script>
+  <script src="/assets/js/favorites.js"></script>
+  <script src="/assets/js/analytics.js"></script>
+  <script src="/assets/js/ads-config.js"></script>
+  <script src="/assets/js/search.js"></script>
+  <script src="/assets/js/app.js"></script>
+  <script src="/assets/js/tools/hash-generator.js"></script>
+  <script src="/assets/js/tool-ui.js"></script>
+</body>
+</html>

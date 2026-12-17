@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>URL Encoder &amp; Decoder Online (Percent-Encoding) | ToolJiva</title>
+  <meta name="description" content="Encode query parameters or full URLs using RFC 3986 percent-encoding, or decode encoded URLs safely in your browser.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tooljiva.com/tools/url-encoder">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ToolJiva">
+  <meta property="og:title" content="URL Encoder &amp; Decoder Online (Percent-Encoding) | ToolJiva">
+  <meta property="og:description" content="Encode query parameters or full URLs using RFC 3986 percent-encoding, or decode encoded URLs safely in your browser.">
+  <meta property="og:url" content="https://tooljiva.com/tools/url-encoder">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="URL Encoder &amp; Decoder Online (Percent-Encoding) | ToolJiva">
+  <meta name="twitter:description" content="Encode query parameters or full URLs using RFC 3986 percent-encoding, or decode encoded URLs safely in your browser.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/themes.css">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <script>(function(){try{var t=localStorage.getItem('tooljiva-theme');if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)t='dark';document.documentElement.setAttribute('data-theme',t||'light');}catch(e){}})();</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "URL Encoder & Decoder", "url": "https://tooljiva.com/tools/url-encoder", "applicationCategory": "UtilityApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Encode query parameters or full URLs using RFC 3986 percent-encoding, or decode encoded URLs safely in your browser."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tooljiva.com/"}, {"@type": "ListItem", "position": 2, "name": "Developer Tools", "item": "https://tooljiva.com/category/developer-tools"}, {"@type": "ListItem", "position": 3, "name": "URL Encoder & Decoder", "item": "https://tooljiva.com/tools/url-encoder"}]}</script>
+
+  <meta property="og:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ToolJiva — 50 Free Client-Side Online Tools">
+  <meta name="twitter:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta name="author" content="ToolJiva">
+  <meta name="theme-color" content="#635BFF">
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "When should I use encodeURIComponent vs encodeURI?", "acceptedAnswer": {"@type": "Answer", "text": "Use encodeURIComponent for individual query values; use encodeURI for a complete URL whose structure should stay intact."}}, {"@type": "Question", "name": "Why did my space turn into %20 instead of +?", "acceptedAnswer": {"@type": "Answer", "text": "%20 is the standard RFC 3986 percent-encoding for spaces and works reliably in both paths and query strings."}}, {"@type": "Question", "name": "Does this support UTF-8 characters?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. International characters are encoded into multi-byte UTF-8 percent sequences."}}, {"@type": "Question", "name": "Why do I get a malformed URI error when decoding?", "acceptedAnswer": {"@type": "Answer", "text": "That happens when the input contains a stray % symbol not followed by two valid hex digits."}}, {"@type": "Question", "name": "Is my URL sent to any server?", "acceptedAnswer": {"@type": "Answer", "text": "No. Everything runs locally in your browser."}}, {"@type": "Question", "name": "When should spaces become %20 vs +?", "acceptedAnswer": {"@type": "Answer", "text": "Path segments and standard RFC 3986 URIs use %20 ; HTML form submissions ( application/x-www-form-urlencoded ) use + in query strings."}}, {"@type": "Question", "name": "How do I inspect all query parameters in a long URL?", "acceptedAnswer": {"@type": "Answer", "text": "Use our URL Parser to split protocol, host, path, and editable query parameters into a table."}}, {"@type": "Question", "name": "Does decoding handle malformed % sequences safely?", "acceptedAnswer": {"@type": "Answer", "text": "Invalid percent sequences like %ZZ trigger a clear error message instead of crashing the page."}}]}</script>
+  <link rel="stylesheet" href="/assets/css/tool-ui.css">
+  <link rel="stylesheet" href="/assets/css/tools/url-encoder.css">
+</head>
+<body data-tj-kind="code" data-tool-slug="url-encoder">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="/" aria-label="ToolJiva Home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+        <span>ToolJiva</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/tools/">All Tools</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">
+            Categories
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a class="dropdown-item" href="/category/developer-tools"><div><strong>Developer Tools</strong><span>Format, validate, encode, decode, and debug JSON, JWT, URLs, U…</span></div></a><a class="dropdown-item" href="/category/text-tools"><div><strong>Text Tools</strong><span>Count words and characters, convert letter casing, clean up wh…</span></div></a><a class="dropdown-item" href="/category/image-tools"><div><strong>Image Tools</strong><span>Compress, resize, crop, convert formats, encode to Base64, and…</span></div></a><a class="dropdown-item" href="/category/web-seo-tools"><div><strong>Web & SEO Tools</strong><span>Generate meta tags, robots.txt, sitemaps, Open Graph previews,…</span></div></a><a class="dropdown-item" href="/category/security-tools"><div><strong>Security & Privacy Tools</strong><span>Generate strong passwords, cryptographic hashes, random string…</span></div></a><a class="dropdown-item" href="/category/productivity-tools"><div><strong>Productivity Tools</strong><span>Convert Unix timestamps, calculate date differences, compare t…</span></div></a>
+          </div>
+        </div>
+        <a class="nav-link" href="/category/developer-tools" aria-current="page">Developer</a>
+        <a class="nav-link" href="/category/text-tools">Text</a>
+        <a class="nav-link" href="/category/web-seo-tools">SEO</a>
+        <a class="nav-link" href="/category/security-tools">Security</a>
+        <a class="nav-link" href="/blog/">Blog</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Search tools">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+          <span class="search-label">Search</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme"></button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <nav class="mobile-nav-list">
+      <a class="mobile-nav-link" href="/">Home</a>
+      <a class="mobile-nav-link" href="/tools/">All Tools (50)</a>
+      <a class="mobile-nav-link" href="/blog/">Educational Blog</a>
+      <div class="mobile-nav-section-label">Categories</div>
+      <a class="mobile-nav-link" href="/category/developer-tools">Developer Tools</a><a class="mobile-nav-link" href="/category/text-tools">Text Tools</a><a class="mobile-nav-link" href="/category/image-tools">Image Tools</a><a class="mobile-nav-link" href="/category/web-seo-tools">Web & SEO Tools</a><a class="mobile-nav-link" href="/category/security-tools">Security & Privacy Tools</a><a class="mobile-nav-link" href="/category/productivity-tools">Productivity Tools</a>
+      <div class="mobile-nav-section-label">Company</div>
+      <a class="mobile-nav-link" href="/about">About Us</a>
+      <a class="mobile-nav-link" href="/contact">Contact</a>
+      <a class="mobile-nav-link" href="/privacy-policy">Privacy Policy</a>
+    </nav>
+  </div>
+  <div class="search-modal-backdrop" id="search-modal-backdrop" role="dialog" aria-modal="true" aria-label="Search ToolJiva">
+    <div class="search-modal">
+      <div class="search-modal-input-wrap">
+        <svg class="hero-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input class="search-modal-input" id="search-modal-input" type="search" placeholder="Search 50 tools (JSON, Base64, JWT, Regex, Password…)" autocomplete="off">
+        <span class="hero-search-kbd">Esc</span>
+      </div>
+      <div class="search-modal-list" id="search-modal-list"></div>
+    </div>
+  </div>
+  <main id="main-content">
+
+    <section class="tool-page-header">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/category/developer-tools">Developer Tools</a><span aria-hidden="true">/</span><span aria-current="page">URL Encoder &amp; Decoder</span></nav>
+        <h1>URL Encoder &amp; Decoder</h1>
+        <p class="tool-page-intro">Safely percent-encode query parameter values or full URLs, and decode messy percent-encoded strings back to human-readable text.</p>
+        <div class="tool-meta-bar">
+          <span class="badge badge-live">Live &amp; Tested</span>
+          <span class="badge badge-category">Developer Tools</span>
+          <span>100% Client-Side · Zero Uploads · Free</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="tool-workspace">
+        
+        <div class="tool-toolbar">
+          <div class="tool-toolbar-group">
+            <button class="btn btn-primary btn-sm" id="btn-encode" type="button">Encode</button>
+            <button class="btn btn-secondary btn-sm" id="btn-decode" type="button">Decode</button>
+            <button class="btn btn-ghost btn-sm" id="btn-swap" type="button">Swap</button>
+            <select class="tool-select" id="url-mode" aria-label="Encoding mode" style="width:auto;padding:5px 10px;font-size:0.84rem;">
+              <option value="component">Query Parameter (encodeURIComponent)</option>
+              <option value="full">Full URL (encodeURI)</option>
+            </select>
+            <label class="checkbox-label" style="font-size:0.84rem;"><input type="checkbox" id="url-plus"> Spaces as +</label>
+            <label class="checkbox-label" style="font-size:0.84rem;"><input type="checkbox" id="url-line-mode"> Line-by-line</label>
+          </div>
+          <div class="tool-toolbar-group">
+            <button class="btn btn-secondary btn-sm" id="btn-sample" type="button">Load Sample</button>
+            <button class="btn btn-secondary btn-sm" id="btn-copy" type="button">Copy</button>
+            <button class="btn btn-secondary btn-sm" id="btn-download" type="button">Download</button>
+            <button class="btn btn-danger-ghost btn-sm" id="btn-clear" type="button">Clear</button>
+          </div>
+        </div>
+        <div class="tool-body">
+          <div class="tool-panes">
+            <div class="tool-pane">
+              <label class="tool-label" for="url-input"><span>Input URL or Text</span><span class="font-mono" style="font-weight:400;color:var(--color-text-muted);text-transform:none;">Ctrl+Enter</span></label>
+              <textarea class="tool-textarea mono" id="url-input" placeholder="https://example.com/search?q=hello world&tag=a&b" spellcheck="false"></textarea>
+            </div>
+            <div class="tool-pane">
+              <div class="tool-label"><span>Output</span></div>
+              <pre class="tool-output-box" id="url-output" aria-live="polite"></pre>
+            </div>
+          </div>
+          <div class="tool-status" id="tool-status" role="status"></div>
+          <div class="tool-stats-grid" id="url-stats" style="grid-template-columns:repeat(3,minmax(0,1fr));"></div>
+        </div>
+      </div>
+
+      <div class="ad-slot" data-ad-slot="afterTool" aria-label="Advertisement placeholder">
+  <span class="ad-slot-label">Advertisement Placeholder</span>
+  <span>AdSense placeholder — disabled until publisher approval. Never placed inside tool inputs.</span>
+</div>
+
+      <article class="prose" style="padding:var(--space-6) 0 var(--space-16);">
+        <div class="quick-answer-box">
+          <strong>Quick Answer</strong>
+          <p>URL encoding replaces unsafe characters (spaces, &, ?, =, and non-ASCII letters) with % followed by two hexadecimal digits. Use encodeURIComponent for query values and encodeURI for complete URLs.</p>
+        </div>
+
+        <h2>What Is the URL Encoder &amp; Decoder?</h2>
+        <p>URLs only allow a limited set of ASCII characters natively. Characters like spaces, ampersands, question marks, and international letters must be percent-encoded so browsers and servers do not confuse data with URL structure.</p>
+
+        <h2>How to Use This Tool</h2>
+        <ol><li>Choose <strong>Query Parameter</strong> mode when encoding a single value (like a redirect URL or search term).</li><li>Choose <strong>Full URL</strong> mode when you want to keep <code>https://</code>, <code>/</code>, <code>?</code>, and <code>=</code> intact.</li><li>Click <strong>Encode</strong> or <strong>Decode</strong>, then copy the result.</li></ol>
+
+        <h2>How Does It Work?</h2>
+        <p>In component mode, JavaScript's <code>encodeURIComponent()</code> encodes every reserved character except unreserved RFC 3986 letters, digits, and <code>- _ . ! ~ * ' ( )</code>. In full mode, <code>encodeURI()</code> preserves structural URL delimiters.</p>
+
+        <h2>Practical Example</h2>
+        <p><strong>Input:</strong></p>
+        <pre><code>json formatter &amp; validator</code></pre>
+        <p><strong>Output:</strong></p>
+        <pre><code>json%20formatter%20%26%20validator</code></pre>
+
+        <h2>Common Problems and Solutions</h2>
+        <ul><li><strong>Double-encoding:</strong> Encoding an already-encoded string turns <code>%20</code> into <code>%2520</code>. Always encode raw values once.</li><li><strong>Plus signs vs %20:</strong> In form query strings, <code>+</code> represents a space. Component decode mode converts <code>+</code> back to spaces automatically.</li></ul>
+
+        <h2>Practical Use Cases</h2>
+        <ul><li>Building OAuth redirect URLs.</li><li>Encoding search terms for REST API query strings.</li><li>Debugging analytics tracking URLs and UTM parameters.</li></ul>
+
+        <!-- tooljiva-enriched-v2 -->
+<h2>Features and Capabilities</h2>
+        <ul>
+          <li><strong>Component vs. Full-URL Encoding:</strong> Switch between <code>encodeURIComponent</code> (for query values containing <code>&amp;</code>, <code>=</code>, <code>/</code>, and spaces) and <code>encodeURI</code> (preserving full URL structure).</li>
+          <li><strong>Query-String <code>+</code> Space Handling &amp; Line-by-Line Batch:</strong> Optionally convert spaces to <code>+</code> (<code>application/x-www-form-urlencoded</code>) or encode/decode multiple URLs line by line.</li>
+        </ul>
+
+        <h2>Additional Practical Examples</h2>
+        <p><strong>Example 2 — Encoding a Nested Redirect URL Safely:</strong></p>
+        <pre><code>Input:  https://tooljiva.com/tools/?q=a&b=1
+Component Output: https%3A%2F%2Ftooljiva.com%2Ftools%2F%3Fq%3Da%26b%3D1</code></pre>
+
+        <h2>Tips and Best Practices</h2>
+        <ul>
+          <li><strong>Always use <code>encodeURIComponent</code> for query values:</strong> If a parameter value contains <code>&amp;</code> or <code>=</code>, failing to encode it splits your query string into unintended parameters.</li>
+          <li><strong>Avoid double-encoding:</strong> Passing an already encoded string through Encode a second time turns <code>%20</code> into <code>%2520</code>, breaking server parameter lookups.</li>
+        </ul>
+
+        <h2>encodeURIComponent vs. encodeURI</h2>
+        <div class="data-table-wrap"><table class="data-table"><thead><tr><th>Function</th><th>Preserves <code>:/?#&amp;=</code></th><th>Best Used For</th></tr></thead><tbody>
+        <tr><td><strong>encodeURIComponent</strong></td><td>No (encodes them)</td><td>Individual query parameter keys and values</td></tr>
+        <tr><td><strong>encodeURI</strong></td><td>Yes (keeps URL syntax)</td><td>Complete URLs containing spaces or non-ASCII paths</td></tr>
+        </tbody></table></div>
+
+        <!-- tooljiva-enriched-v3 -->
+        <h2>Technical Implementation &amp; Limitations</h2>
+        <p>Under the hood, this utility runs on RFC 3986 percent-encoder/decoder (<code>encodeURIComponent</code> / <code>decodeURIComponent</code>) plus full-URL (<code>encodeURI</code>) and form <code>+</code> space handling. Because execution happens 100% locally in your browser's JavaScript runtime, response times are instantaneous with zero network latency.</p>
+        <ul>
+          <li><strong>Key Technical Limitation:</strong> Double-encoding an already percent-encoded URL turns <code>%20</code> into <code>%2520</code>; inspect decoded previews before copying.</li>
+          <li><strong>Edge-Case Handling:</strong> Catches malformed <code>%</code> sequences gracefully without throwing uncaught exceptions and handles UTF-8 emojis accurately.</li>
+        </ul>
+
+        <h2>Practical Workflow &amp; Pro Tip</h2>
+        <p>Use Component mode for query parameter values and redirect URLs, and Full URL mode when fixing spaces in complete links. Use the <strong>Copy</strong>, <strong>Download</strong>, and <strong>Reset</strong> toolbar actions—or press <code>Expand</code> for a wider workspace—whenever you are working with multi-line inputs or larger files.</p>
+
+        <h2>Privacy and Security</h2>
+        <p>All processing for the URL Encoder &amp; Decoder runs strictly inside your web browser using native JavaScript and Web APIs. ToolJiva does not transmit, log, or store your input data on any external server.</p>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list" style="margin:var(--space-4) 0 var(--space-8);"><details class="faq-item"><summary>When should I use encodeURIComponent vs encodeURI?</summary><div class="faq-answer">Use encodeURIComponent for individual query values; use encodeURI for a complete URL whose structure should stay intact.<details class="faq-item"><summary>When should spaces become %20 vs +?</summary><div class="faq-answer">Path segments and standard RFC 3986 URIs use <code>%20</code>; HTML form submissions (<code>application/x-www-form-urlencoded</code>) use <code>+</code> in query strings.</div></details><details class="faq-item"><summary>How do I inspect all query parameters in a long URL?</summary><div class="faq-answer">Use our <a href='/tools/url-parser'>URL Parser</a> to split protocol, host, path, and editable query parameters into a table.</div></details><details class="faq-item"><summary>Does decoding handle malformed % sequences safely?</summary><div class="faq-answer">Invalid percent sequences like <code>%ZZ</code> trigger a clear error message instead of crashing the page.</div></details></div></details><details class="faq-item"><summary>Why did my space turn into %20 instead of +?</summary><div class="faq-answer">%20 is the standard RFC 3986 percent-encoding for spaces and works reliably in both paths and query strings.</div></details><details class="faq-item"><summary>Does this support UTF-8 characters?</summary><div class="faq-answer">Yes. International characters are encoded into multi-byte UTF-8 percent sequences.</div></details><details class="faq-item"><summary>Why do I get a malformed URI error when decoding?</summary><div class="faq-answer">That happens when the input contains a stray <code>%</code> symbol not followed by two valid hex digits.</div></details><details class="faq-item"><summary>Is my URL sent to any server?</summary><div class="faq-answer">No. Everything runs locally in your browser.</div></details></div>
+
+        <h2>Related Tools</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:var(--space-6);"><a class="chip" href="/tools/base64-encoder">Base64 Encoder &amp; Decoder</a><a class="chip" href="/tools/meta-tag-generator">Meta Tag Generator</a><a class="chip" href="/tools/jwt-decoder">JWT Decoder</a><a class="chip" href="/tools/json-formatter">JSON Formatter</a></div>
+
+        <h2>Further Reading</h2>
+        <ul><li><a href="/blog/how-to-format-json-online">How to Format JSON Online Safely</a></li></ul>
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-logo" href="/">
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+            <span>ToolJiva</span>
+          </a>
+          <p>Fast, free, privacy-first online tools for developers, writers, SEO specialists, and everyday tasks. Processing happens locally inside your browser.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="/category/developer-tools">Developer Tools</a></li>
+            <li><a href="/category/text-tools">Text Tools</a></li>
+            <li><a href="/category/image-tools">Image Tools</a></li>
+            <li><a href="/category/web-seo-tools">Web &amp; SEO Tools</a></li>
+            <li><a href="/category/security-tools">Security Tools</a></li>
+            <li><a href="/category/productivity-tools">Productivity Tools</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Popular Tools</h4>
+          <ul>
+            <li><a href="/tools/json-formatter">JSON Formatter</a></li>
+            <li><a href="/tools/jwt-decoder">JWT Decoder</a></li>
+            <li><a href="/tools/base64-encoder">Base64 Encoder</a></li>
+            <li><a href="/tools/regex-tester">Regex Tester</a></li>
+            <li><a href="/tools/password-generator">Password Generator</a></li>
+            <li><a href="/tools/meta-tag-generator">Meta Tag Generator</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="/tools/">All Tools Directory</a></li>
+            <li><a href="/blog/">Educational Blog</a></li>
+            <li><a href="/blog/how-to-format-json-online">Format JSON Guide</a></li>
+            <li><a href="/blog/json-formatter-vs-json-minifier">Formatter vs Minifier</a></li>
+            <li><a href="/blog/how-to-decode-jwt-tokens">JWT Decoding Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Trust &amp; Legal</h4>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+            <li><a href="/editorial-guidelines">Editorial Guidelines</a></li>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms &amp; Conditions</a></li>
+            <li><a href="/disclaimer">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-current-year>2026</span> ToolJiva. All rights reserved.</span>
+        <span>Built with pure HTML5, CSS3 &amp; Vanilla JavaScript · Client-side privacy by default.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/tools-data.js"></script>
+  <script src="/assets/js/theme.js"></script>
+  <script src="/assets/js/favorites.js"></script>
+  <script src="/assets/js/analytics.js"></script>
+  <script src="/assets/js/ads-config.js"></script>
+  <script src="/assets/js/search.js"></script>
+  <script src="/assets/js/app.js"></script>
+  <script src="/assets/js/tools/url-encoder.js"></script>
+  <script src="/assets/js/tool-ui.js"></script>
+</body>
+</html>

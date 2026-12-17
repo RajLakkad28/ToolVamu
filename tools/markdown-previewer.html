@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Markdown Previewer Online | ToolJiva</title>
+  <meta name="description" content="Write Markdown and preview rendered HTML side by side with safe escaping, copy HTML, and download .md support.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tooljiva.com/tools/markdown-previewer">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ToolJiva">
+  <meta property="og:title" content="Markdown Previewer Online | ToolJiva">
+  <meta property="og:description" content="Write Markdown and preview rendered HTML side by side with safe escaping, copy HTML, and download .md support.">
+  <meta property="og:url" content="https://tooljiva.com/tools/markdown-previewer">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Markdown Previewer Online | ToolJiva">
+  <meta name="twitter:description" content="Write Markdown and preview rendered HTML side by side with safe escaping, copy HTML, and download .md support.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/themes.css">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <script>(function(){try{var t=localStorage.getItem('tooljiva-theme');if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)t='dark';document.documentElement.setAttribute('data-theme',t||'light');}catch(e){}})();</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Markdown Previewer", "url": "https://tooljiva.com/tools/markdown-previewer", "applicationCategory": "UtilityApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Write Markdown and preview rendered HTML side by side with safe escaping, copy HTML, and download .md support."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tooljiva.com/"}, {"@type": "ListItem", "position": 2, "name": "Developer Tools", "item": "https://tooljiva.com/category/developer-tools"}, {"@type": "ListItem", "position": 3, "name": "Markdown Previewer", "item": "https://tooljiva.com/tools/markdown-previewer"}]}</script>
+
+  <meta property="og:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ToolJiva — 50 Free Client-Side Online Tools">
+  <meta name="twitter:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta name="author" content="ToolJiva">
+  <meta name="theme-color" content="#635BFF">
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is my Markdown draft saved on a server?", "acceptedAnswer": {"@type": "Answer", "text": "No, rendering happens locally in your browser."}}, {"@type": "Question", "name": "Can I export the rendered HTML?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, click Copy HTML ."}}, {"@type": "Question", "name": "Does it support fenced code blocks?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, triple-backtick blocks render as formatted <pre><code> ."}}, {"@type": "Question", "name": "Are links safe?", "acceptedAnswer": {"@type": "Answer", "text": "Only http:// , https:// , and relative links are rendered."}}, {"@type": "Question", "name": "Can I download the Markdown file?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, click Download .md ."}}, {"@type": "Question", "name": "Does the Markdown Previewer sanitize unsafe HTML?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Dangerous tags like <script> , event-handler attributes, and javascript: URLs are stripped before previewing or copying HTML."}}, {"@type": "Question", "name": "Can I export the rendered HTML instead of raw Markdown?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Click Copy HTML or Download HTML in the toolbar to export clean HTML markup."}}, {"@type": "Question", "name": "Are GitHub-style tables and task checklists supported?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, both pipe-delimited Markdown tables and - [ ] / - [x] task lists render cleanly."}}]}</script>
+  <link rel="stylesheet" href="/assets/css/tool-ui.css">
+  <link rel="stylesheet" href="/assets/css/tools/markdown-previewer.css">
+</head>
+<body data-tj-kind="text" data-tool-slug="markdown-previewer">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="/" aria-label="ToolJiva Home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+        <span>ToolJiva</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/tools/">All Tools</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">
+            Categories
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a class="dropdown-item" href="/category/developer-tools"><div><strong>Developer Tools</strong><span>Format, validate, encode, decode, and debug JSON, JWT, URLs, U…</span></div></a><a class="dropdown-item" href="/category/text-tools"><div><strong>Text Tools</strong><span>Count words and characters, convert letter casing, clean up wh…</span></div></a><a class="dropdown-item" href="/category/image-tools"><div><strong>Image Tools</strong><span>Compress, resize, crop, convert formats, encode to Base64, and…</span></div></a><a class="dropdown-item" href="/category/web-seo-tools"><div><strong>Web & SEO Tools</strong><span>Generate meta tags, robots.txt, sitemaps, Open Graph previews,…</span></div></a><a class="dropdown-item" href="/category/security-tools"><div><strong>Security & Privacy Tools</strong><span>Generate strong passwords, cryptographic hashes, random string…</span></div></a><a class="dropdown-item" href="/category/productivity-tools"><div><strong>Productivity Tools</strong><span>Convert Unix timestamps, calculate date differences, compare t…</span></div></a>
+          </div>
+        </div>
+        <a class="nav-link" href="/category/developer-tools" aria-current="page">Developer</a>
+        <a class="nav-link" href="/category/text-tools">Text</a>
+        <a class="nav-link" href="/category/web-seo-tools">SEO</a>
+        <a class="nav-link" href="/category/security-tools">Security</a>
+        <a class="nav-link" href="/blog/">Blog</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Search tools">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+          <span class="search-label">Search</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme"></button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <nav class="mobile-nav-list">
+      <a class="mobile-nav-link" href="/">Home</a>
+      <a class="mobile-nav-link" href="/tools/">All Tools (50)</a>
+      <a class="mobile-nav-link" href="/blog/">Educational Blog</a>
+      <div class="mobile-nav-section-label">Categories</div>
+      <a class="mobile-nav-link" href="/category/developer-tools">Developer Tools</a><a class="mobile-nav-link" href="/category/text-tools">Text Tools</a><a class="mobile-nav-link" href="/category/image-tools">Image Tools</a><a class="mobile-nav-link" href="/category/web-seo-tools">Web & SEO Tools</a><a class="mobile-nav-link" href="/category/security-tools">Security & Privacy Tools</a><a class="mobile-nav-link" href="/category/productivity-tools">Productivity Tools</a>
+      <div class="mobile-nav-section-label">Company</div>
+      <a class="mobile-nav-link" href="/about">About Us</a>
+      <a class="mobile-nav-link" href="/contact">Contact</a>
+      <a class="mobile-nav-link" href="/privacy-policy">Privacy Policy</a>
+    </nav>
+  </div>
+  <div class="search-modal-backdrop" id="search-modal-backdrop" role="dialog" aria-modal="true" aria-label="Search ToolJiva">
+    <div class="search-modal">
+      <div class="search-modal-input-wrap">
+        <svg class="hero-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input class="search-modal-input" id="search-modal-input" type="search" placeholder="Search 50 tools (JSON, Base64, JWT, Regex, Password…)" autocomplete="off">
+        <span class="hero-search-kbd">Esc</span>
+      </div>
+      <div class="search-modal-list" id="search-modal-list"></div>
+    </div>
+  </div>
+  <main id="main-content">
+
+    <section class="tool-page-header">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/category/developer-tools">Developer Tools</a><span aria-hidden="true">/</span><span aria-current="page">Markdown Previewer</span></nav>
+        <h1>Markdown Previewer</h1>
+        <p class="tool-page-intro">Write Markdown on the left and see clean, safely escaped HTML rendered live on the right — zero uploads.</p>
+        <div class="tool-meta-bar">
+          <span class="badge badge-live">Live &amp; Tested</span>
+          <span class="badge badge-category">Developer Tools</span>
+          <span>100% Client-Side · Zero Uploads · Free</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="tool-workspace">
+        <div class="tool-toolbar"><div class="tool-toolbar-group"><button class="btn btn-secondary btn-sm" type="button" data-md="## Heading&#10;">H2</button><button class="btn btn-secondary btn-sm" type="button" data-md="**bold**"><strong>B</strong></button><button class="btn btn-secondary btn-sm" type="button" data-md="*italic*"><em>I</em></button><button class="btn btn-secondary btn-sm" type="button" data-md="~~strike~~"><s>S</s></button><button class="btn btn-secondary btn-sm" type="button" data-md="[link](https://example.com)">Link</button><button class="btn btn-secondary btn-sm" type="button" data-md="`code`">Code</button><button class="btn btn-secondary btn-sm" type="button" data-md="&#10;```js&#10;// code&#10;```&#10;">Block</button><button class="btn btn-secondary btn-sm" type="button" data-md="- List item&#10;">List</button><button class="btn btn-secondary btn-sm" type="button" data-md="- [ ] Task item&#10;">Task</button><button class="btn btn-secondary btn-sm" type="button" data-md="&#10;| Column A | Column B |&#10;|---|---|&#10;| Value 1 | Value 2 |&#10;">Table</button><button class="btn btn-secondary btn-sm" type="button" data-md="&#10;---&#10;">HR</button></div><div class="tool-toolbar-group"><input type="file" id="md-file" accept=".md,.markdown,.txt" style="max-width:190px;"><button class="btn btn-secondary btn-sm" id="btn-sample" type="button">Load Sample</button><button class="btn btn-primary btn-sm" id="btn-copy-html" type="button">Copy HTML</button><button class="btn btn-secondary btn-sm" id="btn-download" type="button">Download .md</button><button class="btn btn-secondary btn-sm" id="btn-download-html" type="button">Download .html</button><button class="btn btn-danger-ghost btn-sm" id="btn-clear" type="button">Clear</button></div></div><div class="tool-body"><div class="tool-panes"><div class="tool-pane"><label class="tool-label" for="md-input"><span>Markdown</span></label><textarea class="tool-textarea mono" id="md-input" spellcheck="false" style="min-height:320px;" placeholder="# Hello Markdown&#10;&#10;Start writing **here**..."></textarea></div><div class="tool-pane"><div class="tool-label"><span>Live Preview</span><div class="seg-control" role="tablist" aria-label="Preview view" style="margin-left:auto;"><button class="seg-btn active" id="tab-md-preview" type="button" role="tab" aria-selected="true">Preview</button><button class="seg-btn" id="tab-md-toc" type="button" role="tab" aria-selected="false">Table of Contents</button></div></div><div class="tool-output-box prose" id="md-preview" style="min-height:320px;font-family:var(--font-sans);white-space:normal;" aria-live="polite"></div><div class="tool-output-box" id="md-toc" style="display:none;min-height:320px;font-family:var(--font-sans);white-space:normal;"></div></div></div><div class="tool-stats-grid" id="md-stats"></div></div>
+      </div>
+
+      <div class="ad-slot" data-ad-slot="afterTool" aria-label="Advertisement placeholder">
+  <span class="ad-slot-label">Advertisement Placeholder</span>
+  <span>AdSense placeholder — disabled until publisher approval. Never placed inside tool inputs.</span>
+</div>
+
+      <article class="prose" style="padding:var(--space-6) 0 var(--space-16);">
+        <div class="quick-answer-box">
+          <strong>Quick Answer</strong>
+          <p>A Markdown Previewer converts plain-text Markdown syntax (headings, bold, italic, links, lists, blockquotes, and code blocks) into formatted HTML instantly as you type.</p>
+        </div>
+
+        <h2>What Is the Markdown Previewer?</h2>
+        <p>Markdown is the standard format for README files, technical docs, and blog drafts. Seeing the rendered result immediately helps catch broken links or formatting mistakes before committing.</p>
+
+        <h2>How to Use This Tool</h2>
+        <ol><li>Type or paste Markdown in the left pane.</li><li>Inspect the rendered HTML preview on the right.</li><li>Click <strong>Copy HTML</strong> or <strong>Download .md</strong> when finished.</li></ol>
+
+        <h2>How Does It Work?</h2>
+        <p>Fenced code blocks are extracted and HTML-escaped first, followed by headings, emphasis, links, lists, and blockquotes so raw HTML tags cannot execute scripts.</p>
+
+        <h2>Practical Example</h2>
+        <p><strong>Input:</strong></p>
+        <pre><code># Hello
+
+Write **bold** and `code`.</code></pre>
+        <p><strong>Output:</strong></p>
+        <pre><code>&lt;h1&gt;Hello&lt;/h1&gt;&lt;p&gt;Write &lt;strong&gt;bold&lt;/strong&gt; and &lt;code&gt;code&lt;/code&gt;.&lt;/p&gt;</code></pre>
+
+        <h2>Common Problems and Solutions</h2>
+        <ul><li><strong>Raw HTML tags escaped:</strong> For security, raw HTML inside Markdown is escaped and displayed literally.</li></ul>
+
+        <h2>Practical Use Cases</h2>
+        <ul><li>Drafting GitHub README files.</li><li>Writing technical blog posts.</li><li>Checking documentation formatting before publishing.</li></ul>
+
+        <!-- tooljiva-enriched-v2 -->
+<h2>Features and Capabilities</h2>
+        <ul>
+          <li><strong>GFM-Compatible Live Rendering:</strong> Renders headings, bold/italic/strikethrough, fenced code blocks, task checklists (<code>- [x]</code>), blockquotes, tables, and horizontal rules instantaneously.</li>
+          <li><strong>XSS-Sanitized HTML Export:</strong> Strips dangerous <code>&lt;script&gt;</code> tags and <code>javascript:</code> links before rendering or exporting clean HTML.</li>
+          <li><strong>Writing Toolbar &amp; Telemetry:</strong> Insert headings, links, code blocks, tables, and checklists in one click while tracking live Words, Headings, Links, and Estimated Read Time.</li>
+        </ul>
+
+        <h2>Additional Practical Examples</h2>
+        <p><strong>Example 2 — GitHub-Flavored Markdown Table &amp; Task List:</strong></p>
+        <pre><code>| Task | Status |
+| --- | --- |
+| Write docs | Done |
+
+- [x] Preview live HTML
+- [ ] Export clean markup</code></pre>
+
+        <h2>Tips and Best Practices</h2>
+        <ul>
+          <li><strong>Use a single <code># H1</code> per document:</strong> Keep <code>## H2</code> and <code>### H3</code> nested sequentially for clean table-of-contents generation and screen-reader navigation.</li>
+          <li><strong>Always specify language tags on fenced code blocks:</strong> Writing <code>```json</code> or <code>```js</code> enables syntax highlighting in GitHub, static site generators, and documentation portals.</li>
+        </ul>
+
+        <h2>Markdown Syntax Quick Reference</h2>
+        <div class="data-table-wrap"><table class="data-table"><thead><tr><th>Element</th><th>Markdown Syntax</th><th>Rendered HTML</th></tr></thead><tbody>
+        <tr><td><strong>Heading</strong></td><td><code>## Section</code></td><td><code>&lt;h2&gt;Section&lt;/h2&gt;</code></td></tr>
+        <tr><td><strong>Link</strong></td><td><code>[ToolJiva](https://tooljiva.com/)</code></td><td><code>&lt;a href="..."&gt;ToolJiva&lt;/a&gt;</code></td></tr>
+        <tr><td><strong>Inline Code</strong></td><td><code>`npm test`</code></td><td><code>&lt;code&gt;npm test&lt;/code&gt;</code></td></tr>
+        </tbody></table></div>
+
+        <!-- tooljiva-enriched-v3 -->
+        <h2>Technical Implementation &amp; Limitations</h2>
+        <p>Under the hood, this utility runs on Client-side Markdown parser with sanitized HTML rendering, GFM tables, fenced code blocks, task lists, word/reading-time stats, and HTML export. Because execution happens 100% locally in your browser's JavaScript runtime, response times are instantaneous with zero network latency.</p>
+        <ul>
+          <li><strong>Key Technical Limitation:</strong> Unsafe raw HTML tags or <code>javascript:</code> links are sanitized out of the preview for XSS safety rather than executed.</li>
+          <li><strong>Edge-Case Handling:</strong> Handles nested lists, blockquotes, inline code, tables, and headings in real time.</li>
+        </ul>
+
+        <h2>Practical Workflow &amp; Pro Tip</h2>
+        <p>Draft README files, documentation sections, or blog outlines locally and copy clean HTML in one click. Use the <strong>Copy</strong>, <strong>Download</strong>, and <strong>Reset</strong> toolbar actions—or press <code>Expand</code> for a wider workspace—whenever you are working with multi-line inputs or larger files.</p>
+
+        <h2>Privacy and Security</h2>
+        <p>All processing for the Markdown Previewer runs strictly inside your web browser using native JavaScript and Web APIs. ToolJiva does not transmit, log, or store your input data on any external server.</p>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list" style="margin:var(--space-4) 0 var(--space-8);"><details class="faq-item"><summary>Is my Markdown draft saved on a server?</summary><div class="faq-answer">No, rendering happens locally in your browser.<details class="faq-item"><summary>Does the Markdown Previewer sanitize unsafe HTML?</summary><div class="faq-answer">Yes. Dangerous tags like <code>&lt;script&gt;</code>, event-handler attributes, and <code>javascript:</code> URLs are stripped before previewing or copying HTML.</div></details><details class="faq-item"><summary>Can I export the rendered HTML instead of raw Markdown?</summary><div class="faq-answer">Yes. Click <strong>Copy HTML</strong> or <strong>Download HTML</strong> in the toolbar to export clean HTML markup.</div></details><details class="faq-item"><summary>Are GitHub-style tables and task checklists supported?</summary><div class="faq-answer">Yes, both pipe-delimited Markdown tables and <code>- [ ]</code> / <code>- [x]</code> task lists render cleanly.</div></details></div></details><details class="faq-item"><summary>Can I export the rendered HTML?</summary><div class="faq-answer">Yes, click <strong>Copy HTML</strong>.</div></details><details class="faq-item"><summary>Does it support fenced code blocks?</summary><div class="faq-answer">Yes, triple-backtick blocks render as formatted <code>&lt;pre&gt;&lt;code&gt;</code>.</div></details><details class="faq-item"><summary>Are links safe?</summary><div class="faq-answer">Only <code>http://</code>, <code>https://</code>, and relative links are rendered.</div></details><details class="faq-item"><summary>Can I download the Markdown file?</summary><div class="faq-answer">Yes, click <strong>Download .md</strong>.</div></details></div>
+
+        <h2>Related Tools</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:var(--space-6);"><a class="chip" href="/tools/word-counter">Word Counter</a><a class="chip" href="/tools/html-formatter">HTML Formatter</a><a class="chip" href="/tools/case-converter">Case Converter</a></div>
+
+        <h2>Further Reading</h2>
+        <ul><li><a href="/blog/how-to-format-json-online">How to Format JSON Online Safely</a></li></ul>
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-logo" href="/">
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+            <span>ToolJiva</span>
+          </a>
+          <p>Fast, free, privacy-first online tools for developers, writers, SEO specialists, and everyday tasks. Processing happens locally inside your browser.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="/category/developer-tools">Developer Tools</a></li>
+            <li><a href="/category/text-tools">Text Tools</a></li>
+            <li><a href="/category/image-tools">Image Tools</a></li>
+            <li><a href="/category/web-seo-tools">Web &amp; SEO Tools</a></li>
+            <li><a href="/category/security-tools">Security Tools</a></li>
+            <li><a href="/category/productivity-tools">Productivity Tools</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Popular Tools</h4>
+          <ul>
+            <li><a href="/tools/json-formatter">JSON Formatter</a></li>
+            <li><a href="/tools/jwt-decoder">JWT Decoder</a></li>
+            <li><a href="/tools/base64-encoder">Base64 Encoder</a></li>
+            <li><a href="/tools/regex-tester">Regex Tester</a></li>
+            <li><a href="/tools/password-generator">Password Generator</a></li>
+            <li><a href="/tools/meta-tag-generator">Meta Tag Generator</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="/tools/">All Tools Directory</a></li>
+            <li><a href="/blog/">Educational Blog</a></li>
+            <li><a href="/blog/how-to-format-json-online">Format JSON Guide</a></li>
+            <li><a href="/blog/json-formatter-vs-json-minifier">Formatter vs Minifier</a></li>
+            <li><a href="/blog/how-to-decode-jwt-tokens">JWT Decoding Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Trust &amp; Legal</h4>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+            <li><a href="/editorial-guidelines">Editorial Guidelines</a></li>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms &amp; Conditions</a></li>
+            <li><a href="/disclaimer">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-current-year>2026</span> ToolJiva. All rights reserved.</span>
+        <span>Built with pure HTML5, CSS3 &amp; Vanilla JavaScript · Client-side privacy by default.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/tools-data.js"></script>
+  <script src="/assets/js/theme.js"></script>
+  <script src="/assets/js/favorites.js"></script>
+  <script src="/assets/js/analytics.js"></script>
+  <script src="/assets/js/ads-config.js"></script>
+  <script src="/assets/js/search.js"></script>
+  <script src="/assets/js/app.js"></script>
+  <script src="/assets/js/tools/markdown-previewer.js"></script>
+  <script src="/assets/js/tool-ui.js"></script>
+</body>
+</html>

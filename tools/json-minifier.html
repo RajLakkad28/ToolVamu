@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JSON Minifier Online — Compress &amp; Validate JSON | ToolJiva</title>
+  <meta name="description" content="Minify JSON payloads by stripping unnecessary whitespace and line breaks while validating syntax and calculating exact byte savings.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tooljiva.com/tools/json-minifier">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ToolJiva">
+  <meta property="og:title" content="JSON Minifier Online — Compress &amp; Validate JSON | ToolJiva">
+  <meta property="og:description" content="Minify JSON payloads by stripping unnecessary whitespace and line breaks while validating syntax and calculating exact byte savings.">
+  <meta property="og:url" content="https://tooljiva.com/tools/json-minifier">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="JSON Minifier Online — Compress &amp; Validate JSON | ToolJiva">
+  <meta name="twitter:description" content="Minify JSON payloads by stripping unnecessary whitespace and line breaks while validating syntax and calculating exact byte savings.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/themes.css">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <script>(function(){try{var t=localStorage.getItem('tooljiva-theme');if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)t='dark';document.documentElement.setAttribute('data-theme',t||'light');}catch(e){}})();</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "JSON Minifier", "url": "https://tooljiva.com/tools/json-minifier", "applicationCategory": "UtilityApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Minify JSON payloads by stripping unnecessary whitespace and line breaks while validating syntax and calculating exact byte savings."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tooljiva.com/"}, {"@type": "ListItem", "position": 2, "name": "Developer Tools", "item": "https://tooljiva.com/category/developer-tools"}, {"@type": "ListItem", "position": 3, "name": "JSON Minifier", "item": "https://tooljiva.com/tools/json-minifier"}]}</script>
+
+  <meta property="og:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ToolJiva — 50 Free Client-Side Online Tools">
+  <meta name="twitter:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta name="author" content="ToolJiva">
+  <meta name="theme-color" content="#635BFF">
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does minifying JSON alter my data?", "acceptedAnswer": {"@type": "Answer", "text": "No. Keys, numbers, booleans, arrays, and spaces inside string values remain identical."}}, {"@type": "Question", "name": "How much smaller is minified JSON?", "acceptedAnswer": {"@type": "Answer", "text": "Deeply indented JSON commonly shrinks by 20% to 50% before gzip/Brotli compression."}}, {"@type": "Question", "name": "Should I still enable gzip or Brotli on my server?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Minification and HTTP compression work together for the smallest possible transfer size."}}, {"@type": "Question", "name": "Is my JSON sent anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. Minification runs completely locally inside your browser."}}, {"@type": "Question", "name": "Can I re-format minified JSON later?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Paste it into our JSON Formatter & Validator anytime to restore readable indentation."}}, {"@type": "Question", "name": "Does minifying JSON change numbers or booleans?", "acceptedAnswer": {"@type": "Answer", "text": "No. Only insignificant whitespace outside quoted strings is removed; every string, number, boolean, array, and null value remains byte-identical semantically."}}, {"@type": "Question", "name": "When should I use Escape String?", "acceptedAnswer": {"@type": "Answer", "text": "Use Escape String when pasting a JSON payload inside a JSON-in-JSON webhook config, a shell command, or a double-quoted .env value."}}, {"@type": "Question", "name": "What happens if my input JSON has a syntax error?", "acceptedAnswer": {"@type": "Answer", "text": "The minifier validates via JSON.parse() first and refuses to output corrupted data, showing the exact syntax error message instead."}}]}</script>
+  <link rel="stylesheet" href="/assets/css/tool-ui.css">
+  <link rel="stylesheet" href="/assets/css/tools/json-minifier.css">
+</head>
+<body data-tj-kind="code" data-tool-slug="json-minifier">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="/" aria-label="ToolJiva Home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+        <span>ToolJiva</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/tools/">All Tools</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">
+            Categories
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a class="dropdown-item" href="/category/developer-tools"><div><strong>Developer Tools</strong><span>Format, validate, encode, decode, and debug JSON, JWT, URLs, U…</span></div></a><a class="dropdown-item" href="/category/text-tools"><div><strong>Text Tools</strong><span>Count words and characters, convert letter casing, clean up wh…</span></div></a><a class="dropdown-item" href="/category/image-tools"><div><strong>Image Tools</strong><span>Compress, resize, crop, convert formats, encode to Base64, and…</span></div></a><a class="dropdown-item" href="/category/web-seo-tools"><div><strong>Web & SEO Tools</strong><span>Generate meta tags, robots.txt, sitemaps, Open Graph previews,…</span></div></a><a class="dropdown-item" href="/category/security-tools"><div><strong>Security & Privacy Tools</strong><span>Generate strong passwords, cryptographic hashes, random string…</span></div></a><a class="dropdown-item" href="/category/productivity-tools"><div><strong>Productivity Tools</strong><span>Convert Unix timestamps, calculate date differences, compare t…</span></div></a>
+          </div>
+        </div>
+        <a class="nav-link" href="/category/developer-tools" aria-current="page">Developer</a>
+        <a class="nav-link" href="/category/text-tools">Text</a>
+        <a class="nav-link" href="/category/web-seo-tools">SEO</a>
+        <a class="nav-link" href="/category/security-tools">Security</a>
+        <a class="nav-link" href="/blog/">Blog</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Search tools">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+          <span class="search-label">Search</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme"></button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <nav class="mobile-nav-list">
+      <a class="mobile-nav-link" href="/">Home</a>
+      <a class="mobile-nav-link" href="/tools/">All Tools (50)</a>
+      <a class="mobile-nav-link" href="/blog/">Educational Blog</a>
+      <div class="mobile-nav-section-label">Categories</div>
+      <a class="mobile-nav-link" href="/category/developer-tools">Developer Tools</a><a class="mobile-nav-link" href="/category/text-tools">Text Tools</a><a class="mobile-nav-link" href="/category/image-tools">Image Tools</a><a class="mobile-nav-link" href="/category/web-seo-tools">Web & SEO Tools</a><a class="mobile-nav-link" href="/category/security-tools">Security & Privacy Tools</a><a class="mobile-nav-link" href="/category/productivity-tools">Productivity Tools</a>
+      <div class="mobile-nav-section-label">Company</div>
+      <a class="mobile-nav-link" href="/about">About Us</a>
+      <a class="mobile-nav-link" href="/contact">Contact</a>
+      <a class="mobile-nav-link" href="/privacy-policy">Privacy Policy</a>
+    </nav>
+  </div>
+  <div class="search-modal-backdrop" id="search-modal-backdrop" role="dialog" aria-modal="true" aria-label="Search ToolJiva">
+    <div class="search-modal">
+      <div class="search-modal-input-wrap">
+        <svg class="hero-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input class="search-modal-input" id="search-modal-input" type="search" placeholder="Search 50 tools (JSON, Base64, JWT, Regex, Password…)" autocomplete="off">
+        <span class="hero-search-kbd">Esc</span>
+      </div>
+      <div class="search-modal-list" id="search-modal-list"></div>
+    </div>
+  </div>
+  <main id="main-content">
+
+    <section class="tool-page-header">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/category/developer-tools">Developer Tools</a><span aria-hidden="true">/</span><span aria-current="page">JSON Minifier</span></nav>
+        <h1>JSON Minifier</h1>
+        <p class="tool-page-intro">Strip unnecessary spaces, tabs, and line breaks from JSON while verifying syntax validity and measuring exact byte savings.</p>
+        <div class="tool-meta-bar">
+          <span class="badge badge-live">Live &amp; Tested</span>
+          <span class="badge badge-category">Developer Tools</span>
+          <span>100% Client-Side · Zero Uploads · Free</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="tool-workspace">
+        
+        <div class="tool-toolbar">
+          <div class="tool-toolbar-group">
+            <button class="btn btn-primary btn-sm" id="btn-minify" type="button">Minify JSON</button>
+            <button class="btn btn-secondary btn-sm" id="btn-escape-json" type="button" title="Escape minified JSON into a string literal">Escape String</button>
+            <button class="btn btn-secondary btn-sm" id="btn-unescape-json" type="button" title="Unescape a stringified JSON payload">Unescape</button>
+            <label class="checkbox-label" style="font-size:0.84rem;" title="Strips // comments, /* */ comments, and trailing commas safely before minifying"><input type="checkbox" id="min-strip-comments" checked> Strip comments &amp; trailing commas</label>
+          </div>
+          <div class="tool-toolbar-group">
+            <input type="file" id="min-file" accept=".json,.txt,application/json" style="max-width:190px;">
+            <a class="btn btn-ghost btn-sm" href="/tools/json-formatter">Format Instead →</a>
+            <button class="btn btn-secondary btn-sm" id="btn-sample" type="button">Load Sample</button>
+            <button class="btn btn-secondary btn-sm" id="btn-copy" type="button">Copy Minified</button>
+            <button class="btn btn-secondary btn-sm" id="btn-download" type="button">Download</button>
+            <button class="btn btn-danger-ghost btn-sm" id="btn-clear" type="button">Clear</button>
+          </div>
+        </div>
+        <div class="tool-body">
+          <div class="tool-panes">
+            <div class="tool-pane">
+              <label class="tool-label" for="min-input"><span>Pretty / Indented JSON</span><span class="font-mono" style="font-weight:400;color:var(--color-text-muted);text-transform:none;">Ctrl+Enter · Drop .json file</span></label>
+              <textarea class="tool-textarea mono" id="min-input" placeholder="Paste formatted JSON here…" spellcheck="false" style="min-height:280px;"></textarea>
+            </div>
+            <div class="tool-pane">
+              <div class="tool-label"><span>Minified Output</span></div>
+              <pre class="tool-output-box" id="min-output" aria-live="polite" style="min-height:280px;"></pre>
+            </div>
+          </div>
+          <div class="savings-bar-wrap" aria-label="Compression savings bar">
+            <div class="savings-bar-fill" id="min-savings-bar" style="width:0%;"></div>
+          </div>
+          <div class="tool-status" id="tool-status" role="status"></div>
+          <div class="tool-stats-grid" id="min-stats"></div>
+        </div>
+      </div>
+
+      <div class="ad-slot" data-ad-slot="afterTool" aria-label="Advertisement placeholder">
+  <span class="ad-slot-label">Advertisement Placeholder</span>
+  <span>AdSense placeholder — disabled until publisher approval. Never placed inside tool inputs.</span>
+</div>
+
+      <article class="prose" style="padding:var(--space-6) 0 var(--space-16);">
+        <div class="quick-answer-box">
+          <strong>Quick Answer</strong>
+          <p>A JSON Minifier compacts valid JSON onto a single line by removing non-essential whitespace outside quoted strings, shrinking payload size for APIs, cookies, environment variables, and static configs.</p>
+        </div>
+
+        <h2>What Is the JSON Minifier?</h2>
+        <p>Minifying JSON removes all formatting whitespace (spaces, indentation, and newlines) that exists purely for human readability. Values inside double-quoted strings remain completely untouched, preserving exact data integrity.</p>
+
+        <h2>How to Use This Tool</h2>
+        <ol><li>Paste formatted or indented JSON into the left input box.</li><li>Click <strong>Minify JSON</strong>.</li><li>Review the original size, minified size, bytes saved, and reduction percentage.</li><li>Copy the compact string or download it as <code>minified.json</code>.</li></ol>
+
+        <h2>How Does It Work?</h2>
+        <p>The tool validates the input via <code>JSON.parse()</code> and re-serializes it using <code>JSON.stringify(parsed)</code> with no indentation argument. Byte sizes are computed using UTF-8 <code>Blob</code> lengths so multi-byte Unicode characters are counted accurately.</p>
+
+        <h2>Practical Example</h2>
+        <p><strong>Input:</strong></p>
+        <pre><code>{
+  &quot;name&quot;: &quot;ToolJiva&quot;,
+  &quot;live&quot;: true
+}</code></pre>
+        <p><strong>Output:</strong></p>
+        <pre><code>{&quot;name&quot;:&quot;ToolJiva&quot;,&quot;live&quot;:true}</code></pre>
+
+        <h2>Common Problems and Solutions</h2>
+        <ul><li><strong>Whitespace inside string values:</strong> Spaces inside quotes (like <code>"hello world"</code>) are meaningful data and are never removed.</li><li><strong>Unescaped newlines or trailing commas:</strong> Invalid JSON cannot be safely minified. Fix the reported syntax error first.</li></ul>
+
+        <h2>Practical Use Cases</h2>
+        <ul><li>Embedding JSON inside <code>.env</code> files or Docker secrets.</li><li>Shrinking static JSON fixtures before committing or serving.</li><li>Preparing JSON strings for HTTP headers or CLI flags.</li></ul>
+
+        <!-- tooljiva-enriched-v2 -->
+<h2>Features and Capabilities</h2>
+        <ul>
+          <li><strong>Lossless Whitespace Removal:</strong> Strips indentation, newlines, and spaces outside string literals while preserving every key, value, escape sequence, and Unicode character.</li>
+          <li><strong>Live Byte Savings Meter:</strong> Displays exact UTF-8 byte counts before and after compression alongside percentage reduction.</li>
+          <li><strong>Escape &amp; Unescape String Helpers:</strong> Wrap minified JSON into an escaped single-line string for environment variables or SQL/curl commands, or unescape double-serialized JSON strings back into readable objects.</li>
+        </ul>
+
+        <h2>Additional Practical Examples</h2>
+        <p><strong>Example 2 — Escaping JSON for an Environment Variable:</strong></p>
+        <pre><code>// Minified:
+{"env":"prod","debug":false}
+
+// Escaped String Output:
+"{"env":"prod","debug":false}"</code></pre>
+
+        <h2>Tips and Best Practices</h2>
+        <ul>
+          <li><strong>Enable Gzip or Brotli on your server:</strong> Minifying removes whitespace (~15–35%), and pairing minified JSON with Brotli/Gzip HTTP compression cuts API transfer size by 70–85%.</li>
+          <li><strong>Avoid storing minified JSON in Git:</strong> Keep source configs formatted with 2-space indentation in version control so pull-request diffs remain readable, and minify only for transport or single-line env vars.</li>
+        </ul>
+
+        <h2>Formatter vs. Minifier Comparison</h2>
+        <div class="data-table-wrap"><table class="data-table"><thead><tr><th>Property</th><th>Pretty-Printed JSON</th><th>Minified JSON</th></tr></thead><tbody>
+        <tr><td><strong>Whitespace</strong></td><td>Newlines &amp; 2/4-space indents</td><td>Zero extraneous spaces or newlines</td></tr>
+        <tr><td><strong>Payload Size</strong></td><td>Larger (15–40% whitespace)</td><td>Smallest valid RFC 8259 representation</td></tr>
+        <tr><td><strong>Primary Role</strong></td><td>Debugging, docs, code review</td><td>API payloads, <code>.env</code> secrets, localStorage, URLs</td></tr>
+        </tbody></table></div>
+
+        <!-- tooljiva-enriched-v3 -->
+        <h2>Technical Implementation &amp; Limitations</h2>
+        <p>Under the hood, this utility runs on Spec-compliant <code>JSON.parse()</code> + <code>JSON.stringify()</code> minifier that removes structural whitespace outside string literals while validating syntax. Because execution happens 100% locally in your browser's JavaScript runtime, response times are instantaneous with zero network latency.</p>
+        <ul>
+          <li><strong>Key Technical Limitation:</strong> Rejects non-standard JSON extensions such as trailing commas, single quotes, or JavaScript comments unless repaired first in the JSON Formatter.</li>
+          <li><strong>Edge-Case Handling:</strong> Preserves spaces and escaped newlines inside string values, strips leading UTF-8 BOMs, and reports byte savings.</li>
+        </ul>
+
+        <h2>Practical Workflow &amp; Pro Tip</h2>
+        <p>Minify service-account JSON credentials onto a single line before storing them in environment variables or Docker secrets. Use the <strong>Copy</strong>, <strong>Download</strong>, and <strong>Reset</strong> toolbar actions—or press <code>Expand</code> for a wider workspace—whenever you are working with multi-line inputs or larger files.</p>
+
+        <h2>Privacy and Security</h2>
+        <p>All processing for the JSON Minifier runs strictly inside your web browser using native JavaScript and Web APIs. ToolJiva does not transmit, log, or store your input data on any external server.</p>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list" style="margin:var(--space-4) 0 var(--space-8);"><details class="faq-item"><summary>Does minifying JSON alter my data?</summary><div class="faq-answer">No. Keys, numbers, booleans, arrays, and spaces inside string values remain identical.<details class="faq-item"><summary>Does minifying JSON change numbers or booleans?</summary><div class="faq-answer">No. Only insignificant whitespace outside quoted strings is removed; every string, number, boolean, array, and null value remains byte-identical semantically.</div></details><details class="faq-item"><summary>When should I use Escape String?</summary><div class="faq-answer">Use <strong>Escape String</strong> when pasting a JSON payload inside a JSON-in-JSON webhook config, a shell command, or a double-quoted <code>.env</code> value.</div></details><details class="faq-item"><summary>What happens if my input JSON has a syntax error?</summary><div class="faq-answer">The minifier validates via <code>JSON.parse()</code> first and refuses to output corrupted data, showing the exact syntax error message instead.</div></details></div></details><details class="faq-item"><summary>How much smaller is minified JSON?</summary><div class="faq-answer">Deeply indented JSON commonly shrinks by 20% to 50% before gzip/Brotli compression.</div></details><details class="faq-item"><summary>Should I still enable gzip or Brotli on my server?</summary><div class="faq-answer">Yes. Minification and HTTP compression work together for the smallest possible transfer size.</div></details><details class="faq-item"><summary>Is my JSON sent anywhere?</summary><div class="faq-answer">No. Minification runs completely locally inside your browser.</div></details><details class="faq-item"><summary>Can I re-format minified JSON later?</summary><div class="faq-answer">Yes. Paste it into our JSON Formatter & Validator anytime to restore readable indentation.</div></details></div>
+
+        <h2>Related Tools</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:var(--space-6);"><a class="chip" href="/tools/json-formatter">JSON Formatter &amp; Validator</a><a class="chip" href="/tools/base64-encoder">Base64 Encoder &amp; Decoder</a><a class="chip" href="/tools/url-encoder">URL Encoder &amp; Decoder</a><a class="chip" href="/tools/meta-tag-generator">Meta Tag Generator</a></div>
+
+        <h2>Further Reading</h2>
+        <ul><li><a href="/blog/json-formatter-vs-json-minifier">JSON Formatter vs JSON Minifier</a></li><li><a href="/blog/how-to-format-json-online">How to Format JSON Online Safely</a></li></ul>
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-logo" href="/">
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+            <span>ToolJiva</span>
+          </a>
+          <p>Fast, free, privacy-first online tools for developers, writers, SEO specialists, and everyday tasks. Processing happens locally inside your browser.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="/category/developer-tools">Developer Tools</a></li>
+            <li><a href="/category/text-tools">Text Tools</a></li>
+            <li><a href="/category/image-tools">Image Tools</a></li>
+            <li><a href="/category/web-seo-tools">Web &amp; SEO Tools</a></li>
+            <li><a href="/category/security-tools">Security Tools</a></li>
+            <li><a href="/category/productivity-tools">Productivity Tools</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Popular Tools</h4>
+          <ul>
+            <li><a href="/tools/json-formatter">JSON Formatter</a></li>
+            <li><a href="/tools/jwt-decoder">JWT Decoder</a></li>
+            <li><a href="/tools/base64-encoder">Base64 Encoder</a></li>
+            <li><a href="/tools/regex-tester">Regex Tester</a></li>
+            <li><a href="/tools/password-generator">Password Generator</a></li>
+            <li><a href="/tools/meta-tag-generator">Meta Tag Generator</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="/tools/">All Tools Directory</a></li>
+            <li><a href="/blog/">Educational Blog</a></li>
+            <li><a href="/blog/how-to-format-json-online">Format JSON Guide</a></li>
+            <li><a href="/blog/json-formatter-vs-json-minifier">Formatter vs Minifier</a></li>
+            <li><a href="/blog/how-to-decode-jwt-tokens">JWT Decoding Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Trust &amp; Legal</h4>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+            <li><a href="/editorial-guidelines">Editorial Guidelines</a></li>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms &amp; Conditions</a></li>
+            <li><a href="/disclaimer">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-current-year>2026</span> ToolJiva. All rights reserved.</span>
+        <span>Built with pure HTML5, CSS3 &amp; Vanilla JavaScript · Client-side privacy by default.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/tools-data.js"></script>
+  <script src="/assets/js/theme.js"></script>
+  <script src="/assets/js/favorites.js"></script>
+  <script src="/assets/js/analytics.js"></script>
+  <script src="/assets/js/ads-config.js"></script>
+  <script src="/assets/js/search.js"></script>
+  <script src="/assets/js/app.js"></script>
+  <script src="/assets/js/tools/json-minifier.js"></script>
+  <script src="/assets/js/tool-ui.js"></script>
+</body>
+</html>

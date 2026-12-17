@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Formatter &amp; Minifier Online | ToolJiva</title>
+  <meta name="description" content="Format minified CSS stylesheets for editing or minify CSS rules by removing comments and whitespace locally in your browser.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tooljiva.com/tools/css-formatter">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ToolJiva">
+  <meta property="og:title" content="CSS Formatter &amp; Minifier Online | ToolJiva">
+  <meta property="og:description" content="Format minified CSS stylesheets for editing or minify CSS rules by removing comments and whitespace locally in your browser.">
+  <meta property="og:url" content="https://tooljiva.com/tools/css-formatter">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CSS Formatter &amp; Minifier Online | ToolJiva">
+  <meta name="twitter:description" content="Format minified CSS stylesheets for editing or minify CSS rules by removing comments and whitespace locally in your browser.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/themes.css">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <script>(function(){try{var t=localStorage.getItem('tooljiva-theme');if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)t='dark';document.documentElement.setAttribute('data-theme',t||'light');}catch(e){}})();</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "CSS Formatter & Minifier", "url": "https://tooljiva.com/tools/css-formatter", "applicationCategory": "UtilityApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Format minified CSS stylesheets for editing or minify CSS rules by removing comments and whitespace locally in your browser."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tooljiva.com/"}, {"@type": "ListItem", "position": 2, "name": "Developer Tools", "item": "https://tooljiva.com/category/developer-tools"}, {"@type": "ListItem", "position": 3, "name": "CSS Formatter & Minifier", "item": "https://tooljiva.com/tools/css-formatter"}]}</script>
+
+  <meta property="og:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ToolJiva — 50 Free Client-Side Online Tools">
+  <meta name="twitter:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta name="author" content="ToolJiva">
+  <meta name="theme-color" content="#635BFF">
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does minifying CSS change how pages look?", "acceptedAnswer": {"@type": "Answer", "text": "No, valid CSS rules behave identically without comments and whitespace."}}, {"@type": "Question", "name": "Is my stylesheet uploaded?", "acceptedAnswer": {"@type": "Answer", "text": "No, everything runs locally in your browser."}}, {"@type": "Question", "name": "Can I switch back from minified to formatted?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, click Format CSS anytime."}}, {"@type": "Question", "name": "Are UTF-8 byte sizes shown?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, exact input and output byte counts appear below the editor."}}, {"@type": "Question", "name": "Does it support CSS custom properties?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, variables like --color-primary pass through intact."}}, {"@type": "Question", "name": "Why did my old CSS minifier break calc(100% - 20px)?", "acceptedAnswer": {"@type": "Answer", "text": "Naive regex minifiers remove spaces around minus signs. Our CSS lexer captures parenthesized calc() / clamp() groups intact so arithmetic operators remain valid."}}, {"@type": "Question", "name": "How does the Extracted Colors palette work?", "acceptedAnswer": {"@type": "Answer", "text": "It scans your processed CSS for unique hex, rgb() , rgba() , and hsl() tokens and renders clickable swatches you can copy in one click."}}, {"@type": "Question", "name": "Are CSS variables (--color-primary) preserved?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, custom properties and modern CSS nesting/media queries pass through unchanged."}}]}</script>
+  <link rel="stylesheet" href="/assets/css/tool-ui.css">
+  <link rel="stylesheet" href="/assets/css/tools/css-formatter.css">
+</head>
+<body data-tj-kind="code" data-tool-slug="css-formatter">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="/" aria-label="ToolJiva Home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+        <span>ToolJiva</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/tools/">All Tools</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">
+            Categories
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a class="dropdown-item" href="/category/developer-tools"><div><strong>Developer Tools</strong><span>Format, validate, encode, decode, and debug JSON, JWT, URLs, U…</span></div></a><a class="dropdown-item" href="/category/text-tools"><div><strong>Text Tools</strong><span>Count words and characters, convert letter casing, clean up wh…</span></div></a><a class="dropdown-item" href="/category/image-tools"><div><strong>Image Tools</strong><span>Compress, resize, crop, convert formats, encode to Base64, and…</span></div></a><a class="dropdown-item" href="/category/web-seo-tools"><div><strong>Web & SEO Tools</strong><span>Generate meta tags, robots.txt, sitemaps, Open Graph previews,…</span></div></a><a class="dropdown-item" href="/category/security-tools"><div><strong>Security & Privacy Tools</strong><span>Generate strong passwords, cryptographic hashes, random string…</span></div></a><a class="dropdown-item" href="/category/productivity-tools"><div><strong>Productivity Tools</strong><span>Convert Unix timestamps, calculate date differences, compare t…</span></div></a>
+          </div>
+        </div>
+        <a class="nav-link" href="/category/developer-tools" aria-current="page">Developer</a>
+        <a class="nav-link" href="/category/text-tools">Text</a>
+        <a class="nav-link" href="/category/web-seo-tools">SEO</a>
+        <a class="nav-link" href="/category/security-tools">Security</a>
+        <a class="nav-link" href="/blog/">Blog</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Search tools">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+          <span class="search-label">Search</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme"></button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <nav class="mobile-nav-list">
+      <a class="mobile-nav-link" href="/">Home</a>
+      <a class="mobile-nav-link" href="/tools/">All Tools (50)</a>
+      <a class="mobile-nav-link" href="/blog/">Educational Blog</a>
+      <div class="mobile-nav-section-label">Categories</div>
+      <a class="mobile-nav-link" href="/category/developer-tools">Developer Tools</a><a class="mobile-nav-link" href="/category/text-tools">Text Tools</a><a class="mobile-nav-link" href="/category/image-tools">Image Tools</a><a class="mobile-nav-link" href="/category/web-seo-tools">Web & SEO Tools</a><a class="mobile-nav-link" href="/category/security-tools">Security & Privacy Tools</a><a class="mobile-nav-link" href="/category/productivity-tools">Productivity Tools</a>
+      <div class="mobile-nav-section-label">Company</div>
+      <a class="mobile-nav-link" href="/about">About Us</a>
+      <a class="mobile-nav-link" href="/contact">Contact</a>
+      <a class="mobile-nav-link" href="/privacy-policy">Privacy Policy</a>
+    </nav>
+  </div>
+  <div class="search-modal-backdrop" id="search-modal-backdrop" role="dialog" aria-modal="true" aria-label="Search ToolJiva">
+    <div class="search-modal">
+      <div class="search-modal-input-wrap">
+        <svg class="hero-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input class="search-modal-input" id="search-modal-input" type="search" placeholder="Search 50 tools (JSON, Base64, JWT, Regex, Password…)" autocomplete="off">
+        <span class="hero-search-kbd">Esc</span>
+      </div>
+      <div class="search-modal-list" id="search-modal-list"></div>
+    </div>
+  </div>
+  <main id="main-content">
+
+    <section class="tool-page-header">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/category/developer-tools">Developer Tools</a><span aria-hidden="true">/</span><span aria-current="page">CSS Formatter &amp; Minifier</span></nav>
+        <h1>CSS Formatter &amp; Minifier</h1>
+        <p class="tool-page-intro">Switch effortlessly between readable beautified CSS and compact minified stylesheets right inside your browser.</p>
+        <div class="tool-meta-bar">
+          <span class="badge badge-live">Live &amp; Tested</span>
+          <span class="badge badge-category">Developer Tools</span>
+          <span>100% Client-Side · Zero Uploads · Free</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="tool-workspace">
+        <div class="tool-toolbar"><div class="tool-toolbar-group"><button class="btn btn-primary btn-sm" id="btn-format" type="button">Format CSS</button><button class="btn btn-secondary btn-sm" id="btn-minify" type="button">Minify CSS</button><select class="tool-select" id="css-indent" aria-label="Indentation" style="width:auto;padding:5px 10px;font-size:0.84rem;"><option value="2">2 Spaces</option><option value="4">4 Spaces</option><option value="tab">Tabs</option></select><label class="checkbox-label" style="font-size:0.84rem;"><input type="checkbox" id="css-short-hex" checked> Shorten hex</label><label class="checkbox-label" style="font-size:0.84rem;"><input type="checkbox" id="css-strip-comments"> Strip comments</label></div><div class="tool-toolbar-group"><input type="file" id="css-file" accept=".css,.txt,text/css" style="max-width:190px;" aria-label="Upload CSS file"><button class="btn btn-secondary btn-sm" id="btn-sample" type="button">Load Sample</button><button class="btn btn-secondary btn-sm" id="btn-copy" type="button">Copy</button><button class="btn btn-secondary btn-sm" id="btn-download" type="button">Download</button><button class="btn btn-danger-ghost btn-sm" id="btn-clear" type="button">Clear</button></div></div><div class="tool-body"><div class="tool-panes"><div class="tool-pane"><label class="tool-label" for="css-input"><span>Input CSS</span><span class="font-mono" style="font-weight:400;color:var(--color-text-muted);text-transform:none;">Ctrl+Enter · Drop .css</span></label><textarea class="tool-textarea mono" id="css-input" spellcheck="false" placeholder=".btn{color:#fff;background:#635bff}"></textarea></div><div class="tool-pane"><div class="tool-label"><span>Output CSS</span></div><pre class="tool-output-box" id="css-output" aria-live="polite"></pre></div></div><div class="savings-bar-wrap" aria-label="Minification savings bar"><div class="savings-bar-fill" id="css-savings-bar" style="width:0%;"></div></div><div class="tool-status" id="tool-status" role="status"></div><div class="tool-stats-grid" id="css-stats"></div><div class="sub-panel" id="css-palette-wrap" style="display:none;margin-top:var(--space-3);"><div class="tool-label" style="margin-bottom:8px;"><span>Extracted Colors (Click to Copy)</span></div><div class="chip-bar" id="css-palette"></div></div></div>
+      </div>
+
+      <div class="ad-slot" data-ad-slot="afterTool" aria-label="Advertisement placeholder">
+  <span class="ad-slot-label">Advertisement Placeholder</span>
+  <span>AdSense placeholder — disabled until publisher approval. Never placed inside tool inputs.</span>
+</div>
+
+      <article class="prose" style="padding:var(--space-6) 0 var(--space-16);">
+        <div class="quick-answer-box">
+          <strong>Quick Answer</strong>
+          <p>CSS formatting adds clear line breaks and indentation around selectors and declarations; CSS minification strips comments and unnecessary whitespace to shrink file size.</p>
+        </div>
+
+        <h2>What Is the CSS Formatter &amp; Minifier?</h2>
+        <p>Readable CSS helps debug layout and specificity issues, while minified CSS reduces transfer size for faster page rendering.</p>
+
+        <h2>How to Use This Tool</h2>
+        <ol><li>Paste CSS rules into the input box.</li><li>Click <strong>Format CSS</strong> to beautify or <strong>Minify CSS</strong> to compress.</li><li>Compare byte sizes and copy or download the result.</li></ol>
+
+        <h2>How Does It Work?</h2>
+        <p>Minification strips block comments (<code>/* */</code>), collapses whitespace around punctuation, and trims redundant trailing semicolons before closing braces.</p>
+
+        <h2>Practical Example</h2>
+        <p><strong>Input:</strong></p>
+        <pre><code>.card { padding: 16px; color: #111; }</code></pre>
+        <p><strong>Output:</strong></p>
+        <pre><code>.card{padding:16px;color:#111}</code></pre>
+
+        <h2>Common Problems and Solutions</h2>
+        <ul><li><strong>Comments removed in minify mode:</strong> Keep an unminified source copy if you need comments for future maintenance.</li></ul>
+
+        <h2>Practical Use Cases</h2>
+        <ul><li>Inspecting minified production stylesheets.</li><li>Shrinking inline critical CSS.</li><li>Cleaning copied component styles.</li></ul>
+
+        <!-- tooljiva-enriched-v2 -->
+<h2>Features and Capabilities</h2>
+        <ul>
+          <li><strong>Lexer-Accurate CSS Formatting &amp; Minification:</strong> Preserves quoted strings, <code>url(...)</code> data URIs, custom properties (<code>--var</code>), media queries, and nested <code>calc()</code>/<code>clamp()</code> spacing (never breaking <code>100% - 32px</code>).</li>
+          <li><strong>Hex Color Shortening &amp; Comment Stripping:</strong> Converts 6-digit repeating hex codes like <code>#ffffff</code> to <code>#fff</code> during minification and optionally removes <code>/* ... */</code> comments when formatting.</li>
+          <li><strong>Extracted Color Palette Swatches:</strong> Automatically lists every unique hex, RGB, and HSL color found in your stylesheet as click-to-copy swatches below the editor.</li>
+        </ul>
+
+        <h2>Additional Practical Examples</h2>
+        <p><strong>Example 2 — Safe <code>calc()</code> &amp; Custom Property Minification:</strong></p>
+        <pre><code>.panel {
+  width: calc(100% - 2rem);
+  color: #111111;
+  background: #ffffff;
+}</code></pre>
+        <p><strong>Minified Output:</strong></p>
+        <pre><code>.panel{width:calc(100% - 2rem);color:#111;background:#fff}</code></pre>
+
+        <h2>Tips and Best Practices</h2>
+        <ul>
+          <li><strong>Never strip spaces around <code>+</code> and <code>-</code> in <code>calc()</code>:</strong> CSS syntax strictly requires whitespace around addition and subtraction operators inside <code>calc()</code> expressions.</li>
+          <li><strong>Audit your color palette:</strong> Use the extracted color swatches below the editor to spot near-duplicate hex codes that should be consolidated into CSS custom properties.</li>
+        </ul>
+
+        <h2>CSS Formatter vs. CSS Minifier</h2>
+        <div class="data-table-wrap"><table class="data-table"><thead><tr><th>Feature</th><th>Format CSS</th><th>Minify CSS</th></tr></thead><tbody>
+        <tr><td><strong>Whitespace &amp; Newlines</strong></td><td>Expanded with 2/4-space or tab indent</td><td>Collapsed to minimum valid tokens</td></tr>
+        <tr><td><strong>Trailing Semicolons</strong></td><td>Kept for clean editing</td><td>Dropped right before closing <code>}</code></td></tr>
+        <tr><td><strong>Hex Shortening</strong></td><td>Preserved</td><td>Optional <code>#aabbcc</code> → <code>#abc</code></td></tr>
+        </tbody></table></div>
+
+        <!-- tooljiva-enriched-v3 -->
+        <h2>Technical Implementation &amp; Limitations</h2>
+        <p>Under the hood, this utility runs on CSS beautifier and minifier formatting selectors, nested media queries, custom properties (<code>--var</code>), and comments cleanly. Because execution happens 100% locally in your browser's JavaScript runtime, response times are instantaneous with zero network latency.</p>
+        <ul>
+          <li><strong>Key Technical Limitation:</strong> Strips whitespace and comments in Minify mode without performing vendor-prefixing or unused-CSS purging.</li>
+          <li><strong>Edge-Case Handling:</strong> Preserves quoted <code>url(...)</code> data URIs, pseudo-selectors, and CSS variables.</li>
+        </ul>
+
+        <h2>Practical Workflow &amp; Pro Tip</h2>
+        <p>Beautify minified production stylesheets temporarily when debugging layout or specificity issues. Use the <strong>Copy</strong>, <strong>Download</strong>, and <strong>Reset</strong> toolbar actions—or press <code>Expand</code> for a wider workspace—whenever you are working with multi-line inputs or larger files.</p>
+
+        <h2>Privacy and Security</h2>
+        <p>All processing for the CSS Formatter &amp; Minifier runs strictly inside your web browser using native JavaScript and Web APIs. ToolJiva does not transmit, log, or store your input data on any external server.</p>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list" style="margin:var(--space-4) 0 var(--space-8);"><details class="faq-item"><summary>Does minifying CSS change how pages look?</summary><div class="faq-answer">No, valid CSS rules behave identically without comments and whitespace.<details class="faq-item"><summary>Why did my old CSS minifier break calc(100% - 20px)?</summary><div class="faq-answer">Naive regex minifiers remove spaces around minus signs. Our CSS lexer captures parenthesized <code>calc()</code>/<code>clamp()</code> groups intact so arithmetic operators remain valid.</div></details><details class="faq-item"><summary>How does the Extracted Colors palette work?</summary><div class="faq-answer">It scans your processed CSS for unique hex, <code>rgb()</code>, <code>rgba()</code>, and <code>hsl()</code> tokens and renders clickable swatches you can copy in one click.</div></details><details class="faq-item"><summary>Are CSS variables (--color-primary) preserved?</summary><div class="faq-answer">Yes, custom properties and modern CSS nesting/media queries pass through unchanged.</div></details></div></details><details class="faq-item"><summary>Is my stylesheet uploaded?</summary><div class="faq-answer">No, everything runs locally in your browser.</div></details><details class="faq-item"><summary>Can I switch back from minified to formatted?</summary><div class="faq-answer">Yes, click <strong>Format CSS</strong> anytime.</div></details><details class="faq-item"><summary>Are UTF-8 byte sizes shown?</summary><div class="faq-answer">Yes, exact input and output byte counts appear below the editor.</div></details><details class="faq-item"><summary>Does it support CSS custom properties?</summary><div class="faq-answer">Yes, variables like <code>--color-primary</code> pass through intact.</div></details></div>
+
+        <h2>Related Tools</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:var(--space-6);"><a class="chip" href="/tools/html-formatter">HTML Formatter</a><a class="chip" href="/tools/json-minifier">JSON Minifier</a><a class="chip" href="/tools/image-compressor">Image Compressor</a></div>
+
+        <h2>Further Reading</h2>
+        <ul><li><a href="/blog/json-formatter-vs-json-minifier">JSON Formatter vs JSON Minifier</a></li></ul>
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-logo" href="/">
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+            <span>ToolJiva</span>
+          </a>
+          <p>Fast, free, privacy-first online tools for developers, writers, SEO specialists, and everyday tasks. Processing happens locally inside your browser.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="/category/developer-tools">Developer Tools</a></li>
+            <li><a href="/category/text-tools">Text Tools</a></li>
+            <li><a href="/category/image-tools">Image Tools</a></li>
+            <li><a href="/category/web-seo-tools">Web &amp; SEO Tools</a></li>
+            <li><a href="/category/security-tools">Security Tools</a></li>
+            <li><a href="/category/productivity-tools">Productivity Tools</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Popular Tools</h4>
+          <ul>
+            <li><a href="/tools/json-formatter">JSON Formatter</a></li>
+            <li><a href="/tools/jwt-decoder">JWT Decoder</a></li>
+            <li><a href="/tools/base64-encoder">Base64 Encoder</a></li>
+            <li><a href="/tools/regex-tester">Regex Tester</a></li>
+            <li><a href="/tools/password-generator">Password Generator</a></li>
+            <li><a href="/tools/meta-tag-generator">Meta Tag Generator</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="/tools/">All Tools Directory</a></li>
+            <li><a href="/blog/">Educational Blog</a></li>
+            <li><a href="/blog/how-to-format-json-online">Format JSON Guide</a></li>
+            <li><a href="/blog/json-formatter-vs-json-minifier">Formatter vs Minifier</a></li>
+            <li><a href="/blog/how-to-decode-jwt-tokens">JWT Decoding Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Trust &amp; Legal</h4>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+            <li><a href="/editorial-guidelines">Editorial Guidelines</a></li>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms &amp; Conditions</a></li>
+            <li><a href="/disclaimer">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-current-year>2026</span> ToolJiva. All rights reserved.</span>
+        <span>Built with pure HTML5, CSS3 &amp; Vanilla JavaScript · Client-side privacy by default.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/tools-data.js"></script>
+  <script src="/assets/js/theme.js"></script>
+  <script src="/assets/js/favorites.js"></script>
+  <script src="/assets/js/analytics.js"></script>
+  <script src="/assets/js/ads-config.js"></script>
+  <script src="/assets/js/search.js"></script>
+  <script src="/assets/js/app.js"></script>
+  <script src="/assets/js/tools/css-formatter.js"></script>
+  <script src="/assets/js/tool-ui.js"></script>
+</body>
+</html>

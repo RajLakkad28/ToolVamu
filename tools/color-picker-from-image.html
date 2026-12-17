@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Color Picker from Image | ToolJiva</title>
+  <meta name="description" content="Click any pixel on a local image to extract exact HEX, RGB, and HSL color values without uploading the image.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tooljiva.com/tools/color-picker-from-image">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ToolJiva">
+  <meta property="og:title" content="Color Picker from Image | ToolJiva">
+  <meta property="og:description" content="Click any pixel on a local image to extract exact HEX, RGB, and HSL color values without uploading the image.">
+  <meta property="og:url" content="https://tooljiva.com/tools/color-picker-from-image">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Color Picker from Image | ToolJiva">
+  <meta name="twitter:description" content="Click any pixel on a local image to extract exact HEX, RGB, and HSL color values without uploading the image.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/themes.css">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <script>(function(){try{var t=localStorage.getItem('tooljiva-theme');if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)t='dark';document.documentElement.setAttribute('data-theme',t||'light');}catch(e){}})();</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Color Picker from Image", "url": "https://tooljiva.com/tools/color-picker-from-image", "applicationCategory": "UtilityApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Click any pixel on a local image to extract exact HEX, RGB, and HSL color values without uploading the image."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tooljiva.com/"}, {"@type": "ListItem", "position": 2, "name": "Image Tools", "item": "https://tooljiva.com/category/image-tools"}, {"@type": "ListItem", "position": 3, "name": "Color Picker from Image", "item": "https://tooljiva.com/tools/color-picker-from-image"}]}</script>
+
+  <meta property="og:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ToolJiva — 50 Free Client-Side Online Tools">
+  <meta name="twitter:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta name="author" content="ToolJiva">
+  <meta name="theme-color" content="#635BFF">
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Are images uploaded?", "acceptedAnswer": {"@type": "Answer", "text": "No, sampling happens strictly in browser memory."}}, {"@type": "Question", "name": "Does it give HSL values too?", "acceptedAnswer": {"@type": "Answer", "text": "Yes."}}, {"@type": "Question", "name": "Is it accurate?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, it reads exact rendered pixel channels."}}, {"@type": "Question", "name": "Can I click multiple times?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, sample as many pixels as you like."}}, {"@type": "Question", "name": "Works offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes."}}, {"@type": "Question", "name": "How are the 8 Dominant Palette colors extracted?", "acceptedAnswer": {"@type": "Answer", "text": "The tool samples pixels across a scaled Canvas buffer, clusters nearby RGB colors via quantization, and ranks the most prominent distinct shades."}}, {"@type": "Question", "name": "Can I export the extracted palette as CSS variables?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Click Copy CSS Vars to copy a complete :root { --palette-1: ...; } block."}}, {"@type": "Question", "name": "Is there a built-in sample image to test?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Click Try Sample Gradient in the toolbar to load a multi-color canvas immediately."}}]}</script>
+  <link rel="stylesheet" href="/assets/css/tool-ui.css">
+  <link rel="stylesheet" href="/assets/css/tools/color-picker-from-image.css">
+</head>
+<body data-tj-kind="image" data-tool-slug="color-picker-from-image">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="/" aria-label="ToolJiva Home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+        <span>ToolJiva</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/tools/">All Tools</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">
+            Categories
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a class="dropdown-item" href="/category/developer-tools"><div><strong>Developer Tools</strong><span>Format, validate, encode, decode, and debug JSON, JWT, URLs, U…</span></div></a><a class="dropdown-item" href="/category/text-tools"><div><strong>Text Tools</strong><span>Count words and characters, convert letter casing, clean up wh…</span></div></a><a class="dropdown-item" href="/category/image-tools"><div><strong>Image Tools</strong><span>Compress, resize, crop, convert formats, encode to Base64, and…</span></div></a><a class="dropdown-item" href="/category/web-seo-tools"><div><strong>Web & SEO Tools</strong><span>Generate meta tags, robots.txt, sitemaps, Open Graph previews,…</span></div></a><a class="dropdown-item" href="/category/security-tools"><div><strong>Security & Privacy Tools</strong><span>Generate strong passwords, cryptographic hashes, random string…</span></div></a><a class="dropdown-item" href="/category/productivity-tools"><div><strong>Productivity Tools</strong><span>Convert Unix timestamps, calculate date differences, compare t…</span></div></a>
+          </div>
+        </div>
+        <a class="nav-link" href="/category/developer-tools">Developer</a>
+        <a class="nav-link" href="/category/text-tools">Text</a>
+        <a class="nav-link" href="/category/web-seo-tools">SEO</a>
+        <a class="nav-link" href="/category/security-tools">Security</a>
+        <a class="nav-link" href="/blog/">Blog</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Search tools">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+          <span class="search-label">Search</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme"></button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <nav class="mobile-nav-list">
+      <a class="mobile-nav-link" href="/">Home</a>
+      <a class="mobile-nav-link" href="/tools/">All Tools (50)</a>
+      <a class="mobile-nav-link" href="/blog/">Educational Blog</a>
+      <div class="mobile-nav-section-label">Categories</div>
+      <a class="mobile-nav-link" href="/category/developer-tools">Developer Tools</a><a class="mobile-nav-link" href="/category/text-tools">Text Tools</a><a class="mobile-nav-link" href="/category/image-tools">Image Tools</a><a class="mobile-nav-link" href="/category/web-seo-tools">Web & SEO Tools</a><a class="mobile-nav-link" href="/category/security-tools">Security & Privacy Tools</a><a class="mobile-nav-link" href="/category/productivity-tools">Productivity Tools</a>
+      <div class="mobile-nav-section-label">Company</div>
+      <a class="mobile-nav-link" href="/about">About Us</a>
+      <a class="mobile-nav-link" href="/contact">Contact</a>
+      <a class="mobile-nav-link" href="/privacy-policy">Privacy Policy</a>
+    </nav>
+  </div>
+  <div class="search-modal-backdrop" id="search-modal-backdrop" role="dialog" aria-modal="true" aria-label="Search ToolJiva">
+    <div class="search-modal">
+      <div class="search-modal-input-wrap">
+        <svg class="hero-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input class="search-modal-input" id="search-modal-input" type="search" placeholder="Search 50 tools (JSON, Base64, JWT, Regex, Password…)" autocomplete="off">
+        <span class="hero-search-kbd">Esc</span>
+      </div>
+      <div class="search-modal-list" id="search-modal-list"></div>
+    </div>
+  </div>
+  <main id="main-content">
+
+    <section class="tool-page-header">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/category/image-tools">Image Tools</a><span aria-hidden="true">/</span><span aria-current="page">Color Picker from Image</span></nav>
+        <h1>Color Picker from Image</h1>
+        <p class="tool-page-intro">Open any local image and click any pixel to copy its exact HEX, RGB, and HSL color values.</p>
+        <div class="tool-meta-bar">
+          <span class="badge badge-live">Live &amp; Tested</span>
+          <span class="badge badge-category">Image Tools</span>
+          <span>100% Client-Side · Zero Uploads · Free</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="tool-workspace">
+        <div class="tool-toolbar"><div class="tool-toolbar-group"><input type="file" id="cp-file" accept="image/*" style="font-size:0.84rem;max-width:220px;"><button class="btn btn-secondary btn-sm" id="btn-sample-img" type="button">Load Gradient Sample</button></div><div class="tool-toolbar-group"><button class="btn btn-primary btn-sm" id="btn-copy-hex" type="button">Copy HEX</button><button class="btn btn-secondary btn-sm" id="btn-copy-rgb" type="button">Copy RGB</button><button class="btn btn-secondary btn-sm" id="btn-copy-hsl" type="button">Copy HSL</button><button class="btn btn-secondary btn-sm" id="btn-copy-css" type="button">Copy CSS Var</button></div></div><div class="tool-body"><div class="upload-dropzone" data-drop-trigger="cp-file" role="button" tabindex="0" aria-label="Drop an image here or click to sample colors"><span class="upload-dropzone-title">Drop an image here or click to sample pixel colors</span><span class="upload-dropzone-hint">Hover for 15×15 loupe · Click any pixel for HEX, RGB, HSL, CMYK &amp; WCAG contrast</span></div><div class="tool-stats-grid" style="grid-template-columns:80px repeat(4, minmax(0, 1fr));margin-bottom:var(--space-3);align-items:center;"><div id="cp-swatch" style="height:64px;border-radius:var(--radius-sm);border:1px solid var(--color-border);background:#635BFF;"></div><div class="stat-card"><div class="stat-label">HEX</div><div class="font-mono" id="cp-hex" style="font-weight:700;">#635BFF</div></div><div class="stat-card"><div class="stat-label">RGB</div><div class="font-mono" id="cp-rgb" style="font-weight:700;font-size:0.84rem;">rgb(99, 91, 255)</div></div><div class="stat-card"><div class="stat-label">HSL</div><div class="font-mono" id="cp-hsl" style="font-weight:700;font-size:0.84rem;">hsl(243, 100%, 68%)</div></div><div class="stat-card"><div class="stat-label">CMYK</div><div class="font-mono" id="cp-cmyk" style="font-weight:700;font-size:0.82rem;">cmyk(61%, 64%, 0%, 0%)</div></div></div><div id="cp-contrast" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:var(--space-3);font-size:0.82rem;"></div><div id="cp-history" style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:var(--space-4);"></div><div style="border:1px solid var(--color-border);border-radius:var(--radius-sm);padding:var(--space-3);background:var(--color-bg-secondary);text-align:center;position:relative;"><canvas id="cp-canvas" style="display:none;max-width:100%;margin:0 auto;cursor:crosshair;border-radius:4px;"></canvas><canvas id="cp-loupe" width="90" height="90" aria-hidden="true" style="display:none;position:absolute;top:14px;right:14px;border-radius:50%;border:2px solid var(--color-surface);box-shadow:var(--shadow-md);image-rendering:pixelated;pointer-events:none;"></canvas><p style="margin:var(--space-2) 0 0;font-size:0.85rem;color:var(--color-text-secondary);">Choose an image (or load sample), hover for pixel loupe, and click any pixel to sample + check WCAG contrast.</p></div></div>
+      </div>
+
+      <div class="ad-slot" data-ad-slot="afterTool" aria-label="Advertisement placeholder">
+  <span class="ad-slot-label">Advertisement Placeholder</span>
+  <span>AdSense placeholder — disabled until publisher approval. Never placed inside tool inputs.</span>
+</div>
+
+      <article class="prose" style="padding:var(--space-6) 0 var(--space-16);">
+        <div class="quick-answer-box">
+          <strong>Quick Answer</strong>
+          <p>An Image Color Picker draws your file onto an HTML5 Canvas and reads the exact RGBA pixel under your cursor via getImageData(), converting it into HEX, RGB, and HSL codes.</p>
+        </div>
+
+        <h2>What Is the Color Picker from Image?</h2>
+        <p>Designers and frontend developers frequently need exact brand colors from a screenshot, logo, or photograph.</p>
+
+        <h2>How to Use This Tool</h2>
+        <ol><li>Select an image file.</li><li>Click anywhere on the image canvas.</li><li>Copy the extracted HEX or RGB code.</li></ol>
+
+        <h2>How Does It Work?</h2>
+        <p>Uses <code>CanvasRenderingContext2D.getImageData(x, y, 1, 1)</code> locally to read pixel channel values.</p>
+
+        <h2>Practical Example</h2>
+        <p><strong>Input:</strong></p>
+        <pre><code>Click a pixel on a brand logo</code></pre>
+        <p><strong>Output:</strong></p>
+        <pre><code>HEX: #635BFF · RGB: rgb(99, 91, 255) · HSL: hsl(243, 100%, 68%)</code></pre>
+
+        <h2>Common Problems and Solutions</h2>
+        <ul><li><strong>Compression artifacts:</strong> JPEG photos can vary slightly by pixel; click a flat area for clean color values.</li></ul>
+
+        <h2>Practical Use Cases</h2>
+        <ul><li>Matching UI tokens to brand logos.</li><li>Building CSS color palettes from photography.</li></ul>
+
+        <!-- tooljiva-enriched-v2 -->
+<h2>Features and Capabilities</h2>
+        <ul>
+          <li><strong>15×15 Magnified Pixel Loupe:</strong> Hover anywhere over your image to inspect individual zoomed pixels with a live crosshair before clicking to sample.</li>
+          <li><strong>Full Color Format Readout &amp; WCAG Contrast Check:</strong> Displays <code>HEX</code>, <code>RGB</code>, <code>HSL</code>, and approximate <code>CMYK</code> alongside live WCAG 2.1 contrast ratios against White (<code>#FFFFFF</code>) and Black (<code>#000000</code>) with AA/Large badges.</li>
+          <li><strong>Automatic Dominant Palette &amp; CSS Variables Export:</strong> Extracts the top 8 quantized colors from your photo and exports them as ready-to-paste <code>:root</code> CSS custom properties.</li>
+        </ul>
+
+        <h2>Additional Practical Examples</h2>
+        <p><strong>Example 2 — Checking Accessibility Contrast for Extracted Brand Indigo:</strong></p>
+        <pre><code>Sampled: #635BFF | RGB: rgb(99, 91, 255) | HSL: hsl(243, 100%, 68%)
+Contrast vs #FFF: 4.53:1 (WCAG AA Pass) · vs #000: 4.63:1 (WCAG AA Pass)</code></pre>
+
+        <h2>Tips and Best Practices</h2>
+        <ul>
+          <li><strong>Verify AA contrast before using sampled colors for body text:</strong> Normal text requires at least <code>4.5:1</code> contrast against its background; large headings (18pt+ or 14pt bold) require <code>3.0:1</code>.</li>
+          <li><strong>Use the 15×15 loupe on anti-aliased logos:</strong> Sampling the solid interior of a letter or shape avoids blended edge pixels.</li>
+        </ul>
+
+        <h2>Color Model Reference</h2>
+        <div class="data-table-wrap"><table class="data-table"><thead><tr><th>Model</th><th>Example</th><th>Primary Use</th></tr></thead><tbody>
+        <tr><td><strong>HEX / RGB</strong></td><td><code>#635BFF</code> / <code>rgb(99, 91, 255)</code></td><td>CSS styles, design tokens, SVG attributes</td></tr>
+        <tr><td><strong>HSL</strong></td><td><code>hsl(243, 100%, 68%)</code></td><td>Adjusting lightness/saturation in design systems</td></tr>
+        <tr><td><strong>CMYK</strong></td><td><code>cmyk(61%, 64%, 0%, 0%)</code></td><td>Print design estimation</td></tr>
+        </tbody></table></div>
+
+        <!-- tooljiva-enriched-v3 -->
+        <h2>Technical Implementation &amp; Limitations</h2>
+        <p>Under the hood, this utility runs on HTML5 <code>&lt;canvas&gt;</code> 2D pixel sampling (<code>getImageData</code>) with median-cut/quantized dominant palette extraction. Because execution happens 100% locally in your browser's JavaScript runtime, response times are instantaneous with zero network latency.</p>
+        <ul>
+          <li><strong>Key Technical Limitation:</strong> Colors sampled from compressed JPEGs reflect compression artifacts and sRGB canvas color profiles rather than wide-gamut Display P3 print swatches.</li>
+          <li><strong>Edge-Case Handling:</strong> Works cleanly with transparent PNGs, high-DPI Retina screenshots, and WebP assets, while releasing object URLs to prevent memory bloat.</li>
+        </ul>
+
+        <h2>Practical Workflow &amp; Pro Tip</h2>
+        <p>Click anywhere on the zoomed preview to copy exact HEX, RGB, or HSL values, then build harmonious UI tokens from the extracted dominant palette. Use the <strong>Copy</strong>, <strong>Download</strong>, and <strong>Reset</strong> toolbar actions—or press <code>Expand</code> for a wider workspace—whenever you are working with multi-line inputs or larger files.</p>
+
+        <h2>Privacy and Security</h2>
+        <p>All processing for the Color Picker from Image runs strictly inside your web browser using native JavaScript and Web APIs. ToolJiva does not transmit, log, or store your input data on any external server.</p>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list" style="margin:var(--space-4) 0 var(--space-8);"><details class="faq-item"><summary>Are images uploaded?</summary><div class="faq-answer">No, sampling happens strictly in browser memory.<details class="faq-item"><summary>How are the 8 Dominant Palette colors extracted?</summary><div class="faq-answer">The tool samples pixels across a scaled Canvas buffer, clusters nearby RGB colors via quantization, and ranks the most prominent distinct shades.</div></details><details class="faq-item"><summary>Can I export the extracted palette as CSS variables?</summary><div class="faq-answer">Yes. Click <strong>Copy CSS Vars</strong> to copy a complete <code>:root { --palette-1: ...; }</code> block.</div></details><details class="faq-item"><summary>Is there a built-in sample image to test?</summary><div class="faq-answer">Yes. Click <strong>Try Sample Gradient</strong> in the toolbar to load a multi-color canvas immediately.</div></details></div></details><details class="faq-item"><summary>Does it give HSL values too?</summary><div class="faq-answer">Yes.</div></details><details class="faq-item"><summary>Is it accurate?</summary><div class="faq-answer">Yes, it reads exact rendered pixel channels.</div></details><details class="faq-item"><summary>Can I click multiple times?</summary><div class="faq-answer">Yes, sample as many pixels as you like.</div></details><details class="faq-item"><summary>Works offline?</summary><div class="faq-answer">Yes.</div></details></div>
+
+        <h2>Related Tools</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:var(--space-6);"><a class="chip" href="/tools/image-compressor">Image Compressor</a><a class="chip" href="/tools/image-to-base64">Image to Base64 Converter</a><a class="chip" href="/tools/css-formatter">CSS Formatter &amp; Minifier</a></div>
+
+        <h2>Further Reading</h2>
+        <ul><li><a href="/blog/how-to-format-json-online">How to Format JSON Online Safely</a></li></ul>
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-logo" href="/">
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+            <span>ToolJiva</span>
+          </a>
+          <p>Fast, free, privacy-first online tools for developers, writers, SEO specialists, and everyday tasks. Processing happens locally inside your browser.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="/category/developer-tools">Developer Tools</a></li>
+            <li><a href="/category/text-tools">Text Tools</a></li>
+            <li><a href="/category/image-tools">Image Tools</a></li>
+            <li><a href="/category/web-seo-tools">Web &amp; SEO Tools</a></li>
+            <li><a href="/category/security-tools">Security Tools</a></li>
+            <li><a href="/category/productivity-tools">Productivity Tools</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Popular Tools</h4>
+          <ul>
+            <li><a href="/tools/json-formatter">JSON Formatter</a></li>
+            <li><a href="/tools/jwt-decoder">JWT Decoder</a></li>
+            <li><a href="/tools/base64-encoder">Base64 Encoder</a></li>
+            <li><a href="/tools/regex-tester">Regex Tester</a></li>
+            <li><a href="/tools/password-generator">Password Generator</a></li>
+            <li><a href="/tools/meta-tag-generator">Meta Tag Generator</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="/tools/">All Tools Directory</a></li>
+            <li><a href="/blog/">Educational Blog</a></li>
+            <li><a href="/blog/how-to-format-json-online">Format JSON Guide</a></li>
+            <li><a href="/blog/json-formatter-vs-json-minifier">Formatter vs Minifier</a></li>
+            <li><a href="/blog/how-to-decode-jwt-tokens">JWT Decoding Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Trust &amp; Legal</h4>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+            <li><a href="/editorial-guidelines">Editorial Guidelines</a></li>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms &amp; Conditions</a></li>
+            <li><a href="/disclaimer">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-current-year>2026</span> ToolJiva. All rights reserved.</span>
+        <span>Built with pure HTML5, CSS3 &amp; Vanilla JavaScript · Client-side privacy by default.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/tools-data.js"></script>
+  <script src="/assets/js/theme.js"></script>
+  <script src="/assets/js/favorites.js"></script>
+  <script src="/assets/js/analytics.js"></script>
+  <script src="/assets/js/ads-config.js"></script>
+  <script src="/assets/js/search.js"></script>
+  <script src="/assets/js/app.js"></script>
+  <script src="/assets/js/tools/color-picker-from-image.js"></script>
+  <script src="/assets/js/tool-ui.js"></script>
+</body>
+</html>

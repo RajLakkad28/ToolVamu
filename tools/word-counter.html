@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Word Counter Online | ToolJiva</title>
+  <meta name="description" content="Count words, characters (with and without spaces), sentences, paragraphs, and estimated reading time in real time.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tooljiva.com/tools/word-counter">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ToolJiva">
+  <meta property="og:title" content="Word Counter Online | ToolJiva">
+  <meta property="og:description" content="Count words, characters (with and without spaces), sentences, paragraphs, and estimated reading time in real time.">
+  <meta property="og:url" content="https://tooljiva.com/tools/word-counter">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Word Counter Online | ToolJiva">
+  <meta name="twitter:description" content="Count words, characters (with and without spaces), sentences, paragraphs, and estimated reading time in real time.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/themes.css">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <script>(function(){try{var t=localStorage.getItem('tooljiva-theme');if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)t='dark';document.documentElement.setAttribute('data-theme',t||'light');}catch(e){}})();</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Word Counter", "url": "https://tooljiva.com/tools/word-counter", "applicationCategory": "UtilityApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Count words, characters (with and without spaces), sentences, paragraphs, and estimated reading time in real time."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tooljiva.com/"}, {"@type": "ListItem", "position": 2, "name": "Text Tools", "item": "https://tooljiva.com/category/text-tools"}, {"@type": "ListItem", "position": 3, "name": "Word Counter", "item": "https://tooljiva.com/tools/word-counter"}]}</script>
+
+  <meta property="og:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ToolJiva — 50 Free Client-Side Online Tools">
+  <meta name="twitter:image" content="https://tooljiva.com/assets/images/og-default.svg">
+  <meta name="author" content="ToolJiva">
+  <meta name="theme-color" content="#635BFF">
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How is reading time estimated?", "acceptedAnswer": {"@type": "Answer", "text": "Based on an average adult silent reading speed of about 225 words per minute."}}, {"@type": "Question", "name": "Are my drafts saved on a server?", "acceptedAnswer": {"@type": "Answer", "text": "No. Everything is calculated locally in browser memory."}}, {"@type": "Question", "name": "Does it count numbers as words?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, whitespace-separated tokens like numbers and abbreviations count as words."}}, {"@type": "Question", "name": "Does it handle multilingual text?", "acceptedAnswer": {"@type": "Answer", "text": "Character and paragraph counts handle full Unicode text accurately."}}, {"@type": "Question", "name": "Is there a maximum text length?", "acceptedAnswer": {"@type": "Answer", "text": "No hard limit is enforced; modern browsers easily handle tens of thousands of words."}}, {"@type": "Question", "name": "How is Flesch Reading Ease calculated?", "acceptedAnswer": {"@type": "Answer", "text": "It uses the standard formula 206.835 - 1.015 × (words / sentences) - 84.6 × (syllables / words) , estimating syllables per English word locally."}}, {"@type": "Question", "name": "Are hyphenated words and numbers counted accurately?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. When supported by your browser, Intl.Segmenter tokenizes Unicode words cleanly, including contractions and hyphenated terms."}}, {"@type": "Question", "name": "Can I upload a .txt or .md file directly?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Click the file picker in the toolbar or drag and drop a text file onto the editor."}}]}</script>
+  <link rel="stylesheet" href="/assets/css/tool-ui.css">
+  <link rel="stylesheet" href="/assets/css/tools/word-counter.css">
+</head>
+<body data-tj-kind="text" data-tool-slug="word-counter">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="/" aria-label="ToolJiva Home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+        <span>ToolJiva</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/tools/">All Tools</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">
+            Categories
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a class="dropdown-item" href="/category/developer-tools"><div><strong>Developer Tools</strong><span>Format, validate, encode, decode, and debug JSON, JWT, URLs, U…</span></div></a><a class="dropdown-item" href="/category/text-tools"><div><strong>Text Tools</strong><span>Count words and characters, convert letter casing, clean up wh…</span></div></a><a class="dropdown-item" href="/category/image-tools"><div><strong>Image Tools</strong><span>Compress, resize, crop, convert formats, encode to Base64, and…</span></div></a><a class="dropdown-item" href="/category/web-seo-tools"><div><strong>Web & SEO Tools</strong><span>Generate meta tags, robots.txt, sitemaps, Open Graph previews,…</span></div></a><a class="dropdown-item" href="/category/security-tools"><div><strong>Security & Privacy Tools</strong><span>Generate strong passwords, cryptographic hashes, random string…</span></div></a><a class="dropdown-item" href="/category/productivity-tools"><div><strong>Productivity Tools</strong><span>Convert Unix timestamps, calculate date differences, compare t…</span></div></a>
+          </div>
+        </div>
+        <a class="nav-link" href="/category/developer-tools">Developer</a>
+        <a class="nav-link" href="/category/text-tools" aria-current="page">Text</a>
+        <a class="nav-link" href="/category/web-seo-tools">SEO</a>
+        <a class="nav-link" href="/category/security-tools">Security</a>
+        <a class="nav-link" href="/blog/">Blog</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Search tools">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+          <span class="search-label">Search</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme"></button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <nav class="mobile-nav-list">
+      <a class="mobile-nav-link" href="/">Home</a>
+      <a class="mobile-nav-link" href="/tools/">All Tools (50)</a>
+      <a class="mobile-nav-link" href="/blog/">Educational Blog</a>
+      <div class="mobile-nav-section-label">Categories</div>
+      <a class="mobile-nav-link" href="/category/developer-tools">Developer Tools</a><a class="mobile-nav-link" href="/category/text-tools">Text Tools</a><a class="mobile-nav-link" href="/category/image-tools">Image Tools</a><a class="mobile-nav-link" href="/category/web-seo-tools">Web & SEO Tools</a><a class="mobile-nav-link" href="/category/security-tools">Security & Privacy Tools</a><a class="mobile-nav-link" href="/category/productivity-tools">Productivity Tools</a>
+      <div class="mobile-nav-section-label">Company</div>
+      <a class="mobile-nav-link" href="/about">About Us</a>
+      <a class="mobile-nav-link" href="/contact">Contact</a>
+      <a class="mobile-nav-link" href="/privacy-policy">Privacy Policy</a>
+    </nav>
+  </div>
+  <div class="search-modal-backdrop" id="search-modal-backdrop" role="dialog" aria-modal="true" aria-label="Search ToolJiva">
+    <div class="search-modal">
+      <div class="search-modal-input-wrap">
+        <svg class="hero-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input class="search-modal-input" id="search-modal-input" type="search" placeholder="Search 50 tools (JSON, Base64, JWT, Regex, Password…)" autocomplete="off">
+        <span class="hero-search-kbd">Esc</span>
+      </div>
+      <div class="search-modal-list" id="search-modal-list"></div>
+    </div>
+  </div>
+  <main id="main-content">
+
+    <section class="tool-page-header">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/category/text-tools">Text Tools</a><span aria-hidden="true">/</span><span aria-current="page">Word Counter</span></nav>
+        <h1>Word Counter</h1>
+        <p class="tool-page-intro">Count words, characters, sentences, paragraphs, and estimated reading time instantly as you type or paste your draft.</p>
+        <div class="tool-meta-bar">
+          <span class="badge badge-live">Live &amp; Tested</span>
+          <span class="badge badge-category">Text Tools</span>
+          <span>100% Client-Side · Zero Uploads · Free</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="tool-workspace">
+        
+        <div class="tool-toolbar">
+          <div class="tool-toolbar-group"><span style="font-size:0.85rem;color:var(--color-text-secondary);">Live counts &amp; readability update as you type</span></div>
+          <div class="tool-toolbar-group">
+            <input type="file" id="wc-file" accept=".txt,.md,.csv,text/plain" style="max-width:190px;" aria-label="Upload text file">
+            <button class="btn btn-secondary btn-sm" id="btn-sample" type="button">Load Sample</button>
+            <button class="btn btn-secondary btn-sm" id="btn-copy" type="button">Copy Text</button>
+            <button class="btn btn-secondary btn-sm" id="btn-download" type="button">Download</button>
+            <button class="btn btn-danger-ghost btn-sm" id="btn-clear" type="button">Clear</button>
+          </div>
+        </div>
+        <div class="tool-body">
+          <div class="tool-stats-grid" style="grid-template-columns:repeat(4,minmax(0,1fr));margin-top:0;margin-bottom:var(--space-4);">
+            <div class="stat-card"><div class="stat-value" id="wc-words">0</div><div class="stat-label">Words</div></div>
+            <div class="stat-card"><div class="stat-value" id="wc-chars">0</div><div class="stat-label">Characters</div></div>
+            <div class="stat-card"><div class="stat-value" id="wc-sentences">0</div><div class="stat-label">Sentences</div></div>
+            <div class="stat-card"><div class="stat-value" id="wc-read">0 min</div><div class="stat-label">Reading (~225 wpm)</div></div>
+          </div>
+          <textarea class="tool-textarea" id="wc-input" placeholder="Start typing or paste your article, essay, or meta description here…" style="min-height:240px;margin-bottom:var(--space-4);"></textarea>
+          <div class="tool-stats-grid" style="grid-template-columns:repeat(4,minmax(0,1fr));">
+            <div class="stat-card"><div class="stat-value" id="wc-chars-nospace">0</div><div class="stat-label">Chars (No Spaces)</div></div>
+            <div class="stat-card"><div class="stat-value" id="wc-unique">0</div><div class="stat-label">Unique Words</div></div>
+            <div class="stat-card"><div class="stat-value" id="wc-paragraphs">0</div><div class="stat-label">Paragraphs</div></div>
+            <div class="stat-card"><div class="stat-value" id="wc-speak">0 min</div><div class="stat-label">Speaking (~130 wpm)</div></div>
+            <div class="stat-card"><div class="stat-value" id="wc-readability">—</div><div class="stat-label">Flesch Reading Ease</div></div>
+            <div class="stat-card"><div class="stat-value" id="wc-avg-sent">0</div><div class="stat-label">Avg Words / Sent</div></div>
+            <div class="stat-card"><div class="stat-value" id="wc-lines">0</div><div class="stat-label">Lines</div></div>
+            <div class="stat-card"><div class="stat-value" id="wc-longest" style="font-size:1.1rem;word-break:break-all;">—</div><div class="stat-label">Longest Word</div></div>
+          </div>
+          <div id="wc-keywords" style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:var(--space-4);"></div>
+        </div>
+      </div>
+
+      <div class="ad-slot" data-ad-slot="afterTool" aria-label="Advertisement placeholder">
+  <span class="ad-slot-label">Advertisement Placeholder</span>
+  <span>AdSense placeholder — disabled until publisher approval. Never placed inside tool inputs.</span>
+</div>
+
+      <article class="prose" style="padding:var(--space-6) 0 var(--space-16);">
+        <div class="quick-answer-box">
+          <strong>Quick Answer</strong>
+          <p>A Word Counter splits text on whitespace to measure total words while also tracking characters, sentences, paragraphs, and approximate reading time (at ~225 words per minute).</p>
+        </div>
+
+        <h2>What Is the Word Counter?</h2>
+        <p>Whether you are writing an SEO meta description, a blog post, an academic essay, or a social update, exact word and character metrics help you edit cleanly and hit publication limits.</p>
+
+        <h2>How to Use This Tool</h2>
+        <ol><li>Type directly in the editor or paste your text.</li><li>Read real-time counts below the text area.</li><li>Click <strong>Copy Text</strong> when your draft is ready or <strong>Clear</strong> to start fresh.</li></ol>
+
+        <h2>How Does It Work?</h2>
+        <p>Words are tokenized on Unicode whitespace runs, sentences are split on sentence-ending punctuation (<code>. ! ?</code>), and paragraphs are delimited by blank lines.</p>
+
+        <h2>Practical Example</h2>
+        <p><strong>Input:</strong></p>
+        <pre><code>Fast online tools save time. Privacy matters too.</code></pre>
+        <p><strong>Output:</strong></p>
+        <pre><code>8 words · 48 characters · 2 sentences · 1 min reading time</code></pre>
+
+        <h2>Common Problems and Solutions</h2>
+        <ul><li><strong>Hidden double spaces or line breaks:</strong> Extra spaces inflate character counts even though word counts remain unaffected.</li></ul>
+
+        <h2>Practical Use Cases</h2>
+        <ul><li>Checking blog article length and estimated reading time.</li><li>Meeting essay and grant word limits.</li><li>Trimming SEO titles and meta descriptions.</li></ul>
+
+        <!-- tooljiva-enriched-v2 -->
+<h2>Features and Capabilities</h2>
+        <ul>
+          <li><strong>12 Live Writing Metrics:</strong> Tracks Words, Characters, Characters Without Spaces, Unique Words, Sentences, Paragraphs, Reading Time (~225 wpm), Speaking Time (~130 wpm), Flesch Reading Ease, Average Words/Sentence, Lines, and Longest Word.</li>
+          <li><strong>Top Keyword Extraction:</strong> Filters out common stop words and highlights your 5 most frequent content terms to spot unintended repetition or check topical focus.</li>
+          <li><strong>Local File Import &amp; Export:</strong> Upload <code>.txt</code>, <code>.md</code>, or <code>.csv</code> drafts directly (or drag and drop onto the editor) and download updated drafts anytime.</li>
+        </ul>
+
+        <h2>Additional Practical Examples</h2>
+        <p><strong>Example 2 — Evaluating Readability on Technical Copy:</strong></p>
+        <pre><code>Input:  Short, direct sentences keep readers engaged. Break long explanations into clear steps.
+Result: 13 words · 2 sentences · Avg 6.5 words/sent · Flesch Reading Ease: ~74 (Easy)</code></pre>
+
+        <h2>Tips and Best Practices</h2>
+        <ul>
+          <li><strong>Aim for 14–18 words per sentence on web copy:</strong> High average sentence length drags down Flesch Reading Ease and makes mobile scanning harder.</li>
+          <li><strong>Check Top Keywords for natural balance:</strong> If one filler noun dominates your top-5 chips, consider varying your phrasing with clearer synonyms.</li>
+        </ul>
+
+        <h2>Flesch Reading Ease Score Guide</h2>
+        <div class="data-table-wrap"><table class="data-table"><thead><tr><th>Score Range</th><th>Difficulty Band</th><th>Typical Audience</th></tr></thead><tbody>
+        <tr><td><strong>70 – 100</strong></td><td>Easy</td><td>General web copy, tutorials, FAQs</td></tr>
+        <tr><td><strong>50 – 69</strong></td><td>Standard</td><td>Editorial articles, SaaS documentation, news</td></tr>
+        <tr><td><strong>0 – 49</strong></td><td>Difficult / Academic</td><td>Legal contracts, academic papers, dense specs</td></tr>
+        </tbody></table></div>
+
+        <!-- tooljiva-enriched-v3 -->
+        <h2>Technical Implementation &amp; Limitations</h2>
+        <p>Under the hood, this utility runs on Real-time text analyzer computing words, characters (with and without spaces), sentences, paragraphs, estimated reading/speaking time, and top keyword density. Because execution happens 100% locally in your browser's JavaScript runtime, response times are instantaneous with zero network latency.</p>
+        <ul>
+          <li><strong>Key Technical Limitation:</strong> Reading time (~200–225 WPM) and speaking time (~130 WPM) are averages; dense technical documentation takes longer to read.</li>
+          <li><strong>Edge-Case Handling:</strong> Handles hyphenated words, smart quotes, multiple blank lines, and non-English Unicode scripts cleanly.</li>
+        </ul>
+
+        <h2>Practical Workflow &amp; Pro Tip</h2>
+        <p>Check keyword density and sentence counts while editing blog drafts or meta descriptions for natural readability. Use the <strong>Copy</strong>, <strong>Download</strong>, and <strong>Reset</strong> toolbar actions—or press <code>Expand</code> for a wider workspace—whenever you are working with multi-line inputs or larger files.</p>
+
+        <h2>Privacy and Security</h2>
+        <p>All processing for the Word Counter runs strictly inside your web browser using native JavaScript and Web APIs. ToolJiva does not transmit, log, or store your input data on any external server.</p>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list" style="margin:var(--space-4) 0 var(--space-8);"><details class="faq-item"><summary>How is reading time estimated?</summary><div class="faq-answer">Based on an average adult silent reading speed of about 225 words per minute.<details class="faq-item"><summary>How is Flesch Reading Ease calculated?</summary><div class="faq-answer">It uses the standard formula <code>206.835 - 1.015 × (words / sentences) - 84.6 × (syllables / words)</code>, estimating syllables per English word locally.</div></details><details class="faq-item"><summary>Are hyphenated words and numbers counted accurately?</summary><div class="faq-answer">Yes. When supported by your browser, <code>Intl.Segmenter</code> tokenizes Unicode words cleanly, including contractions and hyphenated terms.</div></details><details class="faq-item"><summary>Can I upload a .txt or .md file directly?</summary><div class="faq-answer">Yes. Click the file picker in the toolbar or drag and drop a text file onto the editor.</div></details></div></details><details class="faq-item"><summary>Are my drafts saved on a server?</summary><div class="faq-answer">No. Everything is calculated locally in browser memory.</div></details><details class="faq-item"><summary>Does it count numbers as words?</summary><div class="faq-answer">Yes, whitespace-separated tokens like numbers and abbreviations count as words.</div></details><details class="faq-item"><summary>Does it handle multilingual text?</summary><div class="faq-answer">Character and paragraph counts handle full Unicode text accurately.</div></details><details class="faq-item"><summary>Is there a maximum text length?</summary><div class="faq-answer">No hard limit is enforced; modern browsers easily handle tens of thousands of words.</div></details></div>
+
+        <h2>Related Tools</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:var(--space-6);"><a class="chip" href="/tools/case-converter">Case Converter</a><a class="chip" href="/tools/meta-tag-generator">Meta Tag Generator</a><a class="chip" href="/tools/regex-tester">Regex Tester</a></div>
+
+        <h2>Further Reading</h2>
+        <ul><li><a href="/blog/how-to-format-json-online">How to Format JSON Online Safely</a></li></ul>
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-logo" href="/">
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="M20 7l-8 5-8-5"/></svg></span>
+            <span>ToolJiva</span>
+          </a>
+          <p>Fast, free, privacy-first online tools for developers, writers, SEO specialists, and everyday tasks. Processing happens locally inside your browser.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="/category/developer-tools">Developer Tools</a></li>
+            <li><a href="/category/text-tools">Text Tools</a></li>
+            <li><a href="/category/image-tools">Image Tools</a></li>
+            <li><a href="/category/web-seo-tools">Web &amp; SEO Tools</a></li>
+            <li><a href="/category/security-tools">Security Tools</a></li>
+            <li><a href="/category/productivity-tools">Productivity Tools</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Popular Tools</h4>
+          <ul>
+            <li><a href="/tools/json-formatter">JSON Formatter</a></li>
+            <li><a href="/tools/jwt-decoder">JWT Decoder</a></li>
+            <li><a href="/tools/base64-encoder">Base64 Encoder</a></li>
+            <li><a href="/tools/regex-tester">Regex Tester</a></li>
+            <li><a href="/tools/password-generator">Password Generator</a></li>
+            <li><a href="/tools/meta-tag-generator">Meta Tag Generator</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="/tools/">All Tools Directory</a></li>
+            <li><a href="/blog/">Educational Blog</a></li>
+            <li><a href="/blog/how-to-format-json-online">Format JSON Guide</a></li>
+            <li><a href="/blog/json-formatter-vs-json-minifier">Formatter vs Minifier</a></li>
+            <li><a href="/blog/how-to-decode-jwt-tokens">JWT Decoding Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Trust &amp; Legal</h4>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+            <li><a href="/editorial-guidelines">Editorial Guidelines</a></li>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms &amp; Conditions</a></li>
+            <li><a href="/disclaimer">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-current-year>2026</span> ToolJiva. All rights reserved.</span>
+        <span>Built with pure HTML5, CSS3 &amp; Vanilla JavaScript · Client-side privacy by default.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/tools-data.js"></script>
+  <script src="/assets/js/theme.js"></script>
+  <script src="/assets/js/favorites.js"></script>
+  <script src="/assets/js/analytics.js"></script>
+  <script src="/assets/js/ads-config.js"></script>
+  <script src="/assets/js/search.js"></script>
+  <script src="/assets/js/app.js"></script>
+  <script src="/assets/js/tools/word-counter.js"></script>
+  <script src="/assets/js/tool-ui.js"></script>
+</body>
+</html>
